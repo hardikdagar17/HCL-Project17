@@ -1,0 +1,3013 @@
+StudentID,SubjectCode,SubjectName,Credits,InternalMarks,MidtermMarks,EndSemMarks,TotalMarks
+STU2024001,CS301,Database Management Systems,4,27,18,45,90
+STU2024001,CS302,Data Structures & Algorithms,4,27,18,45,90
+STU2024001,CS303,Operating Systems,3,27,18,45,90
+STU2024001,CS304,Software Engineering,3,27,18,45,90
+STU2024001,CS305,Computer Networks,3,27,18,45,90
+STU2024001,CS306,Cloud Computing,3,27,18,45,90
+STU2024002,CS301,Database Management Systems,4,24,16,40,80
+STU2024002,CS302,Data Structures & Algorithms,4,24,16,40,80
+STU2024002,CS303,Operating Systems,3,24,16,40,80
+STU2024002,CS304,Software Engineering,3,24,16,40,80
+STU2024002,CS305,Computer Networks,3,24,16,40,80
+STU2024002,CS306,Cloud Computing,3,24,16,40,80
+STU2024003,CS301,Database Management Systems,4,21,14,35,70
+STU2024003,CS302,Data Structures & Algorithms,4,21,14,35,70
+STU2024003,CS303,Operating Systems,3,21,14,35,70
+STU2024003,CS304,Software Engineering,3,21,14,35,70
+STU2024003,CS305,Computer Networks,3,21,14,35,70
+STU2024003,CS306,Cloud Computing,3,21,14,35,70
+STU2024004,CS301,Database Management Systems,4,18,12,30,60
+STU2024004,CS302,Data Structures & Algorithms,4,18,12,30,60
+STU2024004,CS303,Operating Systems,3,18,12,30,60
+STU2024004,CS304,Software Engineering,3,18,12,30,60
+STU2024004,CS305,Computer Networks,3,18,12,30,60
+STU2024004,CS306,Cloud Computing,3,18,12,30,60
+STU2024005,CS301,Database Management Systems,4,15,10,25,50
+STU2024005,CS302,Data Structures & Algorithms,4,15,10,25,50
+STU2024005,CS303,Operating Systems,3,15,10,25,50
+STU2024005,CS304,Software Engineering,3,15,10,25,50
+STU2024005,CS305,Computer Networks,3,15,10,25,50
+STU2024005,CS306,Cloud Computing,3,15,10,25,50
+STU2024006,CS301,Database Management Systems,4,12,8,20,40
+STU2024006,CS302,Data Structures & Algorithms,4,12,8,20,40
+STU2024006,CS303,Operating Systems,3,12,8,20,40
+STU2024006,CS304,Software Engineering,3,12,8,20,40
+STU2024006,CS305,Computer Networks,3,12,8,20,40
+STU2024006,CS306,Cloud Computing,3,12,8,20,40
+STU2024007,CS301,Database Management Systems,4,11,7,21,39
+STU2024007,CS302,Data Structures & Algorithms,4,19,13,33,65
+STU2024007,CS303,Operating Systems,3,21,14,35,70
+STU2024007,CS304,Software Engineering,3,20,13,35,68
+STU2024007,CS305,Computer Networks,3,21,14,37,72
+STU2024007,CS306,Cloud Computing,3,22,15,38,75
+STU2024008,CS301,Database Management Systems,4,24,16,42,82
+STU2024008,CS302,Data Structures & Algorithms,4,23,15,40,78
+STU2024008,CS303,Operating Systems,3,24,16,40,80
+STU2024008,CS304,Software Engineering,3,24,16,40,80
+STU2024008,CS305,Computer Networks,3,24,16,40,80
+STU2024008,CS306,Cloud Computing,3,24,16,40,80
+STU2024009,CS301,Database Management Systems,4,24,16,40,80
+STU2024009,CS302,Data Structures & Algorithms,4,24,16,40,80
+STU2024009,CS303,Operating Systems,3,24,16,42,82
+STU2024009,CS304,Software Engineering,3,23,15,40,78
+STU2024009,CS305,Computer Networks,3,24,16,40,80
+STU2024009,CS306,Cloud Computing,3,24,16,40,80
+STU2024010,CS301,Database Management Systems,4,22,15,38,75
+STU2024010,CS302,Data Structures & Algorithms,4,21,14,37,72
+STU2024010,CS303,Operating Systems,3,23,15,40,78
+STU2024010,CS304,Software Engineering,3,21,14,35,70
+STU2024010,CS305,Computer Networks,3,22,14,38,74
+STU2024010,CS306,Cloud Computing,3,22,15,39,76
+STU2024011,CS301,Database Management Systems,4,22,14,AB,AB
+STU2024011,CS302,Data Structures & Algorithms,4,19,13,33,65
+STU2024011,CS303,Operating Systems,3,18,12,30,60
+STU2024011,CS304,Software Engineering,3,18,12,32,62
+STU2024011,CS305,Computer Networks,3,17,11,30,58
+STU2024011,CS306,Cloud Computing,3,19,12,33,64
+STU2024012,CS301,Database Management Systems,4,10,7,18,35
+STU2024012,CS302,Data Structures & Algorithms,4,11,7,20,38
+STU2024012,CS303,Operating Systems,3,12,8,22,42
+STU2024012,CS304,Software Engineering,3,13,9,23,45
+STU2024012,CS305,Computer Networks,3,10,7,19,36
+STU2024012,CS306,Cloud Computing,3,12,8,20,40
+STU2024013,CS301,Database Management Systems,4,25,17,43,85
+STU2024013,CS302,Data Structures & Algorithms,4,26,17,45,88
+STU2024013,CS303,Operating Systems,3,27,18,47,92
+STU2024013,CS304,Software Engineering,3,25,17,44,86
+STU2024013,CS305,Computer Networks,3,26,17,46,89
+STU2024013,CS306,Cloud Computing,3,27,18,45,90
+STU2024014,CS301,Database Management Systems,4,11,7,20,38
+STU2024014,CS302,Data Structures & Algorithms,4,12,8,22,42
+STU2024014,CS303,Operating Systems,3,12,8,20,40
+STU2024014,CS304,Software Engineering,3,13,8,23,44
+STU2024014,CS305,Computer Networks,3,12,8,22,42
+STU2024014,CS306,Cloud Computing,3,13,9,23,45
+STU2024015,CS301,Database Management Systems,4,24,16,40,80
+STU2024015,CS302,Data Structures & Algorithms,4,24,16,40,80
+STU2024015,CS303,Operating Systems,3,24,16,40,80
+STU2024015,CS304,Software Engineering,3,24,16,40,80
+STU2024015,CS305,Computer Networks,3,24,16,40,80
+STU2024015,CS306,Cloud Computing,3,23,15,41,79
+STU2024016,CS301,Database Management Systems,4,28,19,48,95
+STU2024016,CS302,Data Structures & Algorithms,4,28,19,49,96
+STU2024016,CS303,Operating Systems,3,28,18,48,94
+STU2024016,CS304,Software Engineering,3,28,19,48,95
+STU2024016,CS305,Computer Networks,3,28,19,49,96
+STU2024016,CS306,Cloud Computing,3,28,18,48,94
+STU2024017,CS301,Database Management Systems,4,27,18,45,90
+STU2024017,CS302,Data Structures & Algorithms,4,27,18,45,90
+STU2024017,CS303,Operating Systems,3,27,18,45,90
+STU2024017,CS304,Software Engineering,3,27,18,45,90
+STU2024017,CS305,Computer Networks,3,27,18,45,90
+STU2024017,CS306,Cloud Computing,3,26,17,46,89
+STU2024018,CS301,Database Management Systems,4,19,13,33,65
+STU2024018,CS302,Data Structures & Algorithms,4,20,13,35,68
+STU2024018,CS303,Operating Systems,3,21,14,35,70
+STU2024018,CS304,Software Engineering,3,19,13,34,66
+STU2024018,CS305,Computer Networks,3,20,13,35,68
+STU2024018,CS306,Cloud Computing,3,21,14,37,72
+STU2024019,CS301,Database Management Systems,4,19,13,33,65
+STU2024019,CS302,Data Structures & Algorithms,4,20,13,35,68
+STU2024019,CS303,Operating Systems,3,21,14,35,70
+STU2024019,CS304,Software Engineering,3,19,13,34,66
+STU2024019,CS305,Computer Networks,3,20,13,35,68
+STU2024019,CS306,Cloud Computing,3,21,14,37,72
+STU2024020,CS301,Database Management Systems,4,9,6,17,32
+STU2024020,CS302,Data Structures & Algorithms,4,10,7,18,35
+STU2024020,CS303,Operating Systems,3,11,7,20,38
+STU2024020,CS304,Software Engineering,3,16,11,28,55
+STU2024020,CS305,Computer Networks,3,18,12,30,60
+STU2024020,CS306,Cloud Computing,3,17,11,30,58
+STU2024021,CS301,Database Management Systems,4,17,10,44,71
+STU2024021,CS302,Data Structures & Algorithms,4,22,13,42,77
+STU2024021,CS303,Operating Systems,3,20,10,43,73
+STU2024021,CS304,Software Engineering,3,21,10,31,62
+STU2024021,CS305,Computer Networks,3,17,9,39,65
+STU2024021,CS306,Cloud Computing,3,25,9,36,70
+STU2024022,CS301,Database Management Systems,4,18,11,27,56
+STU2024022,CS302,Data Structures & Algorithms,4,14,10,34,58
+STU2024022,CS303,Operating Systems,3,19,9,30,58
+STU2024022,CS304,Software Engineering,3,20,7,32,59
+STU2024022,CS305,Computer Networks,3,15,13,24,52
+STU2024022,CS306,Cloud Computing,3,11,7,29,47
+STU2024023,CS301,Database Management Systems,4,19,14,30,63
+STU2024023,CS302,Data Structures & Algorithms,4,20,17,32,69
+STU2024023,CS303,Operating Systems,3,24,11,39,74
+STU2024023,CS304,Software Engineering,3,26,7,30,63
+STU2024023,CS305,Computer Networks,3,23,13,38,74
+STU2024023,CS306,Cloud Computing,3,19,14,34,67
+STU2024024,CS301,Database Management Systems,4,26,15,44,85
+STU2024024,CS302,Data Structures & Algorithms,4,30,19,40,89
+STU2024024,CS303,Operating Systems,3,29,15,28,72
+STU2024024,CS304,Software Engineering,3,22,11,39,72
+STU2024024,CS305,Computer Networks,3,25,20,44,89
+STU2024024,CS306,Cloud Computing,3,24,19,27,70
+STU2024025,CS301,Database Management Systems,4,23,20,36,79
+STU2024025,CS302,Data Structures & Algorithms,4,22,12,30,64
+STU2024025,CS303,Operating Systems,3,24,11,36,71
+STU2024025,CS304,Software Engineering,3,19,15,37,71
+STU2024025,CS305,Computer Networks,3,24,12,33,69
+STU2024025,CS306,Cloud Computing,3,18,13,38,69
+STU2024026,CS301,Database Management Systems,4,21,12,27,60
+STU2024026,CS302,Data Structures & Algorithms,4,28,17,38,83
+STU2024026,CS303,Operating Systems,3,24,12,50,86
+STU2024026,CS304,Software Engineering,3,23,16,44,83
+STU2024026,CS305,Computer Networks,3,25,16,34,75
+STU2024026,CS306,Cloud Computing,3,25,20,48,93
+STU2024027,CS301,Database Management Systems,4,21,20,44,85
+STU2024027,CS302,Data Structures & Algorithms,4,25,15,34,74
+STU2024027,CS303,Operating Systems,3,29,18,36,83
+STU2024027,CS304,Software Engineering,3,22,17,50,89
+STU2024027,CS305,Computer Networks,3,26,13,43,82
+STU2024027,CS306,Cloud Computing,3,26,10,44,80
+STU2024028,CS301,Database Management Systems,4,27,13,32,72
+STU2024028,CS302,Data Structures & Algorithms,4,19,13,31,63
+STU2024028,CS303,Operating Systems,3,17,11,32,60
+STU2024028,CS304,Software Engineering,3,17,10,33,60
+STU2024028,CS305,Computer Networks,3,18,17,15,50
+STU2024028,CS306,Cloud Computing,3,22,16,18,56
+STU2024029,CS301,Database Management Systems,4,21,16,36,73
+STU2024029,CS302,Data Structures & Algorithms,4,15,11,34,60
+STU2024029,CS303,Operating Systems,3,15,14,30,59
+STU2024029,CS304,Software Engineering,3,17,14,34,65
+STU2024029,CS305,Computer Networks,3,17,15,24,56
+STU2024029,CS306,Cloud Computing,3,20,14,29,63
+STU2024030,CS301,Database Management Systems,4,19,10,26,55
+STU2024030,CS302,Data Structures & Algorithms,4,23,10,47,80
+STU2024030,CS303,Operating Systems,3,15,19,37,71
+STU2024030,CS304,Software Engineering,3,21,12,38,71
+STU2024030,CS305,Computer Networks,3,21,17,37,75
+STU2024030,CS306,Cloud Computing,3,22,13,35,70
+STU2024031,CS301,Database Management Systems,4,21,15,32,68
+STU2024031,CS302,Data Structures & Algorithms,4,19,15,29,63
+STU2024031,CS303,Operating Systems,3,22,9,42,73
+STU2024031,CS304,Software Engineering,3,23,15,42,80
+STU2024031,CS305,Computer Networks,3,27,17,24,68
+STU2024031,CS306,Cloud Computing,3,17,12,36,65
+STU2024032,CS301,Database Management Systems,4,19,11,31,61
+STU2024032,CS302,Data Structures & Algorithms,4,25,12,50,87
+STU2024032,CS303,Operating Systems,3,24,15,32,71
+STU2024032,CS304,Software Engineering,3,24,13,38,75
+STU2024032,CS305,Computer Networks,3,30,14,45,89
+STU2024032,CS306,Cloud Computing,3,20,14,49,83
+STU2024033,CS301,Database Management Systems,4,19,7,24,50
+STU2024033,CS302,Data Structures & Algorithms,4,16,11,33,60
+STU2024033,CS303,Operating Systems,3,18,8,32,58
+STU2024033,CS304,Software Engineering,3,19,13,36,68
+STU2024033,CS305,Computer Networks,3,20,13,29,62
+STU2024033,CS306,Cloud Computing,3,12,13,30,55
+STU2024034,CS301,Database Management Systems,4,21,14,41,76
+STU2024034,CS302,Data Structures & Algorithms,4,19,14,32,65
+STU2024034,CS303,Operating Systems,3,20,13,AB,AB
+STU2024034,CS304,Software Engineering,3,20,17,30,67
+STU2024034,CS305,Computer Networks,3,20,13,45,78
+STU2024034,CS306,Cloud Computing,3,22,17,,
+STU2024035,CS301,Database Management Systems,4,28,13,32,73
+STU2024035,CS302,Data Structures & Algorithms,4,26,18,32,76
+STU2024035,CS303,Operating Systems,3,20,13,AB,AB
+STU2024035,CS304,Software Engineering,3,18,11,30,59
+STU2024035,CS305,Computer Networks,3,21,15,45,81
+STU2024035,CS306,Cloud Computing,3,18,17,,
+STU2024036,CS301,Database Management Systems,4,21,20,29,70
+STU2024036,CS302,Data Structures & Algorithms,4,18,11,30,59
+STU2024036,CS303,Operating Systems,3,18,16,AB,AB
+STU2024036,CS304,Software Engineering,3,18,11,36,65
+STU2024036,CS305,Computer Networks,3,18,15,34,67
+STU2024036,CS306,Cloud Computing,3,15,17,,
+STU2024037,CS301,Database Management Systems,4,17,9,20,46
+STU2024037,CS302,Data Structures & Algorithms,4,15,11,41,67
+STU2024037,CS303,Operating Systems,3,16,12,AB,AB
+STU2024037,CS304,Software Engineering,3,21,18,26,65
+STU2024037,CS305,Computer Networks,3,16,14,34,64
+STU2024037,CS306,Cloud Computing,3,23,13,,
+STU2024038,CS301,Database Management Systems,4,27,17,37,81
+STU2024038,CS302,Data Structures & Algorithms,4,23,18,32,73
+STU2024038,CS303,Operating Systems,3,24,14,AB,AB
+STU2024038,CS304,Software Engineering,3,26,15,38,79
+STU2024038,CS305,Computer Networks,3,18,17,42,77
+STU2024038,CS306,Cloud Computing,3,29,14,,
+STU2024039,CS301,Database Management Systems,4,20,14,42,76
+STU2024039,CS302,Data Structures & Algorithms,4,18,14,31,63
+STU2024039,CS303,Operating Systems,3,25,10,AB,AB
+STU2024039,CS304,Software Engineering,3,22,18,35,75
+STU2024039,CS305,Computer Networks,3,19,19,26,64
+STU2024039,CS306,Cloud Computing,3,14,15,,
+STU2024040,CS301,Database Management Systems,4,18,10,38,66
+STU2024040,CS302,Data Structures & Algorithms,4,12,6,22,40
+STU2024040,CS303,Operating Systems,3,15,11,AB,AB
+STU2024040,CS304,Software Engineering,3,17,7,36,60
+STU2024040,CS305,Computer Networks,3,15,13,29,57
+STU2024040,CS306,Cloud Computing,3,17,12,,
+STU2024041,CS301,Database Management Systems,4,20,20,38,78
+STU2024041,CS302,Data Structures & Algorithms,4,18,15,34,67
+STU2024041,CS303,Operating Systems,3,25,13,35,73
+STU2024041,CS304,Software Engineering,3,17,14,22,53
+STU2024041,CS305,Computer Networks,3,18,17,43,78
+STU2024041,CS306,Cloud Computing,3,24,12,38,74
+STU2024042,CS301,Database Management Systems,4,21,7,32,60
+STU2024042,CS302,Data Structures & Algorithms,4,18,10,32,60
+STU2024042,CS303,Operating Systems,3,26,15,30,71
+STU2024042,CS304,Software Engineering,3,22,17,39,78
+STU2024042,CS305,Computer Networks,3,,11,38,69
+STU2024042,CS306,Cloud Computing,3,21,16,38,75
+STU2024043,CS301,Database Management Systems,4,30,17,37,84
+STU2024043,CS302,Data Structures & Algorithms,4,23,15,44,82
+STU2024043,CS303,Operating Systems,3,26,14,41,81
+STU2024043,CS304,Software Engineering,3,30,20,44,94
+STU2024043,CS305,Computer Networks,3,24,16,45,85
+STU2024043,CS306,Cloud Computing,3,21,15,30,66
+STU2024044,CS301,Database Management Systems,4,22,17,47,86
+STU2024044,CS302,Data Structures & Algorithms,4,20,17,36,73
+STU2024044,CS303,Operating Systems,3,,17,41,79
+STU2024044,CS304,Software Engineering,3,17,18,45,80
+STU2024044,CS305,Computer Networks,3,20,15,40,75
+STU2024044,CS306,Cloud Computing,3,22,13,32,67
+STU2024045,CS301,Database Management Systems,4,23,8,31,62
+STU2024045,CS302,Data Structures & Algorithms,4,16,9,41,66
+STU2024045,CS303,Operating Systems,3,18,14,33,65
+STU2024045,CS304,Software Engineering,3,21,13,25,59
+STU2024045,CS305,Computer Networks,3,23,12,23,58
+STU2024045,CS306,Cloud Computing,3,18,17,39,74
+STU2024046,CS301,Database Management Systems,4,,13,29,64
+STU2024046,CS302,Data Structures & Algorithms,4,18,12,31,61
+STU2024046,CS303,Operating Systems,3,21,12,36,69
+STU2024046,CS304,Software Engineering,3,18,12,18,48
+STU2024046,CS305,Computer Networks,3,21,13,38,72
+STU2024046,CS306,Cloud Computing,3,9,18,30,57
+STU2024047,CS301,Database Management Systems,4,24,17,47,88
+STU2024047,CS302,Data Structures & Algorithms,4,26,17,44,87
+STU2024047,CS303,Operating Systems,3,30,16,43,89
+STU2024047,CS304,Software Engineering,3,28,19,49,96
+STU2024047,CS305,Computer Networks,3,27,13,50,
+STU2024047,CS306,Cloud Computing,3,21,17,36,74
+STU2024048,CS301,Database Management Systems,4,19,16,41,76
+STU2024048,CS302,Data Structures & Algorithms,4,16,15,38,69
+STU2024048,CS303,Operating Systems,3,19,17,32,68
+STU2024048,CS304,Software Engineering,3,20,12,33,65
+STU2024048,CS305,Computer Networks,3,16,9,43,68
+STU2024048,CS306,Cloud Computing,3,17,10,19,46
+STU2024049,CS301,Database Management Systems,4,20,10,13,43
+STU2024049,CS302,Data Structures & Algorithms,4,25,7,18,50
+STU2024049,CS303,Operating Systems,3,20,18,38,
+STU2024049,CS304,Software Engineering,3,19,13,35,67
+STU2024049,CS305,Computer Networks,3,20,12,30,62
+STU2024049,CS306,Cloud Computing,3,17,9,27,53
+STU2024050,CS301,Database Management Systems,4,16,4,15,35
+STU2024050,CS302,Data Structures & Algorithms,4,16,6,20,42
+STU2024050,CS303,Operating Systems,3,15,6,22,43
+STU2024050,CS304,Software Engineering,3,9,7,24,40
+STU2024050,CS305,Computer Networks,3,8,10,22,40
+STU2024050,CS306,Cloud Computing,3,15,9,31,55
+STU2024051,CS301,Database Management Systems,4,18,12,25,55
+STU2024051,CS302,Data Structures & Algorithms,4,26,10,30,66
+STU2024051,CS303,Operating Systems,3,18,16,32,66
+STU2024051,CS304,Software Engineering,3,24,12,36,72
+STU2024051,CS305,Computer Networks,3,18,19,27,64
+STU2024051,CS306,Cloud Computing,3,21,15,37,73
+STU2024052,CS301,Database Management Systems,4,17,9,32,58
+STU2024052,CS302,Data Structures & Algorithms,4,27,10,43,80
+STU2024052,CS303,Operating Systems,3,24,11,36,71
+STU2024052,CS304,Software Engineering,3,24,12,31,67
+STU2024052,CS305,Computer Networks,3,-5,10,28,55
+STU2024052,CS306,Cloud Computing,3,15,13,27,-10
+STU2024053,CS301,Database Management Systems,4,25,10,46,81
+STU2024053,CS302,Data Structures & Algorithms,4,22,12,35,69
+STU2024053,CS303,Operating Systems,3,23,14,39,76
+STU2024053,CS304,Software Engineering,3,18,14,26,58
+STU2024053,CS305,Computer Networks,3,21,11,30,62
+STU2024053,CS306,Cloud Computing,3,25,17,39,81
+STU2024054,CS301,Database Management Systems,4,16,9,27,52
+STU2024054,CS302,Data Structures & Algorithms,4,15,12,32,59
+STU2024054,CS303,Operating Systems,3,38,6,14,33
+STU2024054,CS304,Software Engineering,3,17,26,12,36
+STU2024054,CS305,Computer Networks,3,17,17,62,60
+STU2024054,CS306,Cloud Computing,3,18,10,25,118
+STU2024055,CS301,Database Management Systems,4,23,14,43,80
+STU2024055,CS302,Data Structures & Algorithms,4,21,16,40,77
+STU2024055,CS303,Operating Systems,3,27,17,40,84
+STU2024055,CS304,Software Engineering,3,26,20,44,90
+STU2024055,CS305,Computer Networks,3,24,12,33,69
+STU2024055,CS306,Cloud Computing,3,23,14,39,76
+STU2024056,CS301,Database Management Systems,4,17,13,26,56
+STU2024056,CS302,Data Structures & Algorithms,4,22,18,42,82
+STU2024056,CS303,Operating Systems,3,19,17,35,71
+STU2024056,CS304,Software Engineering,3,19,12,32,63
+STU2024056,CS305,Computer Networks,3,19,14,35,68
+STU2024056,CS306,Cloud Computing,3,20,14,42,76
+STU2024057,CS301,Database Management Systems,4,20,11,44,75
+STU2024057,CS302,Data Structures & Algorithms,4,26,14,23,63
+STU2024057,CS303,Operating Systems,3,22,17,31,70
+STU2024057,CS304,Software Engineering,3,24,16,44,84
+STU2024057,CS305,Computer Networks,3,24,13,48,85
+STU2024057,CS306,Cloud Computing,3,23,16,34,73
+STU2024058,CS301,Database Management Systems,4,23,11,26,60
+STU2024058,CS302,Data Structures & Algorithms,4,21,10,42,73
+STU2024058,CS303,Operating Systems,3,20,10,44,74
+STU2024058,CS304,Software Engineering,3,16,14,32,62
+STU2024058,CS305,Computer Networks,3,22,16,31,69
+STU2024058,CS306,Cloud Computing,3,16,13,26,55
+STU2024059,CS301,Database Management Systems,4,30,17,41,88
+STU2024059,CS302,Data Structures & Algorithms,4,30,20,50,100
+STU2024059,CS303,Operating Systems,3,30,17,38,85
+STU2024059,CS304,Software Engineering,3,30,18,46,94
+STU2024059,CS305,Computer Networks,3,30,20,50,100
+STU2024059,CS306,Cloud Computing,3,30,17,50,97
+STU2024060,CS301,Database Management Systems,4,19,11,27,57
+STU2024060,CS302,Data Structures & Algorithms,4,14,19,27,60
+STU2024060,CS303,Operating Systems,3,19,12,36,67
+STU2024060,CS304,Software Engineering,3,23,16,30,69
+STU2024060,CS305,Computer Networks,3,20,14,32,66
+STU2024060,CS306,Cloud Computing,3,25,15,39,79
+STU2024061,CS301,Database Management Systems,4,21,17,46,84
+STU2024061,CS302,Data Structures & Algorithms,4,23,16,49,88
+STU2024061,CS303,Operating Systems,3,23,20,42,85
+STU2024061,CS304,Software Engineering,3,17,17,41,75
+STU2024061,CS305,Computer Networks,3,27,17,37,81
+STU2024061,CS306,Cloud Computing,3,19,14,33,66
+STU2024062,CS301,Database Management Systems,4,21,10,29,60
+STU2024062,CS302,Data Structures & Algorithms,4,18,9,34,61
+STU2024062,CS303,Operating Systems,3,17,13,24,54
+STU2024062,CS304,Software Engineering,3,16,13,27,56
+STU2024062,CS305,Computer Networks,3,23,10,31,64
+STU2024062,CS306,Cloud Computing,3,20,8,18,46
+STU2024063,CS301,Database Management Systems,4,18,14,36,68
+STU2024063,CS302,Data Structures & Algorithms,4,17,12,27,56
+STU2024063,CS303,Operating Systems,3,16,7,18,41
+STU2024063,CS304,Software Engineering,3,13,8,20,41
+STU2024063,CS305,Computer Networks,3,16,12,23,51
+STU2024063,CS306,Cloud Computing,3,18,6,22,46
+STU2024064,CS301,Database Management Systems,4,14,16,36,66
+STU2024064,CS302,Data Structures & Algorithms,4,19,10,22,51
+STU2024064,CS303,Operating Systems,3,16,14,41,71
+STU2024064,CS304,Software Engineering,3,22,10,21,53
+STU2024064,CS305,Computer Networks,3,17,6,31,54
+STU2024064,CS306,Cloud Computing,3,16,10,18,44
+STU2024065,CS301,Database Management Systems,4,27,13,33,73
+STU2024065,CS302,Data Structures & Algorithms,4,24,12,39,75
+STU2024065,CS303,Operating Systems,3,25,18,36,79
+STU2024065,CS304,Software Engineering,3,21,12,32,65
+STU2024065,CS305,Computer Networks,3,21,16,43,80
+STU2024065,CS306,Cloud Computing,3,19,19,35,73
+STU2024066,CS301,Database Management Systems,4,20,14,23,57
+STU2024066,CS302,Data Structures & Algorithms,4,18,15,25,58
+STU2024066,CS303,Operating Systems,3,21,9,36,66
+STU2024066,CS304,Software Engineering,3,20,9,41,70
+STU2024066,CS305,Computer Networks,3,17,11,35,63
+STU2024066,CS306,Cloud Computing,3,23,10,34,67
+STU2024067,CS301,Database Management Systems,4,18,6,39,63
+STU2024067,CS302,Data Structures & Algorithms,4,25,8,30,63
+STU2024067,CS303,Operating Systems,3,24,20,37,81
+STU2024067,CS304,Software Engineering,3,19,14,45,78
+STU2024067,CS305,Computer Networks,3,20,12,33,65
+STU2024067,CS306,Cloud Computing,3,19,15,47,81
+STU2024068,CS301,Database Management Systems,4,21,20,38,79
+STU2024068,CS302,Data Structures & Algorithms,4,19,13,43,75
+STU2024068,CS303,Operating Systems,3,22,10,42,74
+STU2024068,CS304,Software Engineering,3,19,19,43,81
+STU2024068,CS305,Computer Networks,3,20,18,36,74
+STU2024068,CS306,Cloud Computing,3,24,15,30,69
+STU2024069,CS301,Database Management Systems,4,24,8,29,61
+STU2024069,CS302,Data Structures & Algorithms,4,22,11,32,65
+STU2024069,CS303,Operating Systems,3,14,12,28,54
+STU2024069,CS304,Software Engineering,3,20,15,46,81
+STU2024069,CS305,Computer Networks,3,19,12,30,61
+STU2024069,CS306,Cloud Computing,3,16,12,27,55
+STU2024070,CS301,Database Management Systems,4,14,12,43,69
+STU2024070,CS302,Data Structures & Algorithms,4,21,11,31,63
+STU2024070,CS303,Operating Systems,3,23,15,33,71
+STU2024070,CS304,Software Engineering,3,19,12,29,60
+STU2024070,CS305,Computer Networks,3,26,13,43,82
+STU2024070,CS306,Cloud Computing,3,25,16,32,73
+STU2024071,CS301,Database Management Systems,4,20,15,38,73
+STU2024071,CS302,Data Structures & Algorithms,4,21,16,33,70
+STU2024071,CS303,Operating Systems,3,24,10,37,71
+STU2024071,CS304,Software Engineering,3,28,11,32,71
+STU2024071,CS305,Computer Networks,3,23,15,39,77
+STU2024071,CS306,Cloud Computing,3,23,16,44,83
+STU2024072,CS301,Database Management Systems,4,25,14,22,61
+STU2024072,CS302,Data Structures & Algorithms,4,24,13,36,73
+STU2024072,CS303,Operating Systems,3,23,15,41,79
+STU2024072,CS304,Software Engineering,3,20,16,35,71
+STU2024072,CS305,Computer Networks,3,24,16,30,70
+STU2024072,CS306,Cloud Computing,3,25,13,42,80
+STU2024073,CS301,Database Management Systems,4,24,10,29,63
+STU2024073,CS302,Data Structures & Algorithms,4,18,17,47,82
+STU2024073,CS303,Operating Systems,3,21,14,37,72
+STU2024073,CS304,Software Engineering,3,25,12,38,75
+STU2024073,CS305,Computer Networks,3,25,16,37,78
+STU2024073,CS306,Cloud Computing,3,25,7,40,72
+STU2024074,CS301,Database Management Systems,4,22,15,40,77
+STU2024074,CS302,Data Structures & Algorithms,4,20,11,19,50
+STU2024074,CS303,Operating Systems,3,16,9,43,68
+STU2024074,CS304,Software Engineering,3,17,12,33,62
+STU2024074,CS305,Computer Networks,3,17,16,25,58
+STU2024074,CS306,Cloud Computing,3,18,9,20,47
+STU2024075,CS301,Database Management Systems,4,13,14,30,57
+STU2024075,CS302,Data Structures & Algorithms,4,13,11,24,48
+STU2024075,CS303,Operating Systems,3,18,15,17,50
+STU2024075,CS304,Software Engineering,3,18,11,34,63
+STU2024075,CS305,Computer Networks,3,18,9,27,54
+STU2024075,CS306,Cloud Computing,3,15,14,29,58
+STU2024076,CS301,Database Management Systems,4,29,20,37,86
+STU2024076,CS302,Data Structures & Algorithms,4,30,17,48,95
+STU2024076,CS303,Operating Systems,3,30,20,45,95
+STU2024076,CS304,Software Engineering,3,25,12,42,79
+STU2024076,CS305,Computer Networks,3,27,16,46,89
+STU2024076,CS306,Cloud Computing,3,28,18,43,89
+STU2024077,CS301,Database Management Systems,4,23,14,41,78
+STU2024077,CS302,Data Structures & Algorithms,4,22,12,37,71
+STU2024077,CS303,Operating Systems,3,17,14,34,65
+STU2024077,CS304,Software Engineering,3,20,13,22,55
+STU2024077,CS305,Computer Networks,3,19,14,36,69
+STU2024077,CS306,Cloud Computing,3,17,17,29,63
+STU2024078,CS301,Database Management Systems,4,27,14,49,90
+STU2024078,CS302,Data Structures & Algorithms,4,23,17,42,82
+STU2024078,CS303,Operating Systems,3,24,18,45,87
+STU2024078,CS304,Software Engineering,3,18,19,29,66
+STU2024078,CS305,Computer Networks,3,27,19,33,79
+STU2024078,CS306,Cloud Computing,3,23,13,39,75
+STU2024079,CS301,Database Management Systems,4,13,10,38,61
+STU2024079,CS302,Data Structures & Algorithms,4,24,9,27,60
+STU2024079,CS303,Operating Systems,3,19,13,26,58
+STU2024079,CS304,Software Engineering,3,20,11,31,62
+STU2024079,CS305,Computer Networks,3,20,12,29,61
+STU2024079,CS306,Cloud Computing,3,18,12,29,59
+STU2024080,CS301,Database Management Systems,4,23,13,31,67
+STU2024080,CS302,Data Structures & Algorithms,4,20,8,24,52
+STU2024080,CS303,Operating Systems,3,15,13,43,71
+STU2024080,CS304,Software Engineering,3,26,14,35,75
+STU2024080,CS305,Computer Networks,3,13,11,27,51
+STU2024080,CS306,Cloud Computing,3,17,12,29,58
+STU2024081,CS301,Database Management Systems,4,6,7,27,40
+STU2024081,CS302,Data Structures & Algorithms,4,18,4,23,45
+STU2024081,CS303,Operating Systems,3,10,7,37,54
+STU2024081,CS304,Software Engineering,3,7,8,23,38
+STU2024081,CS305,Computer Networks,3,15,8,22,45
+STU2024081,CS306,Cloud Computing,3,10,8,17,35
+STU2024082,CS301,Database Management Systems,4,17,18,32,67
+STU2024082,CS302,Data Structures & Algorithms,4,20,13,47,80
+STU2024082,CS303,Operating Systems,3,16,20,45,81
+STU2024082,CS304,Software Engineering,3,23,15,40,78
+STU2024082,CS305,Computer Networks,3,24,17,41,82
+STU2024082,CS306,Cloud Computing,3,23,14,37,74
+STU2024083,CS301,Database Management Systems,4,19,11,39,69
+STU2024083,CS302,Data Structures & Algorithms,4,22,10,35,67
+STU2024083,CS303,Operating Systems,3,16,9,28,53
+STU2024083,CS304,Software Engineering,3,22,15,35,72
+STU2024083,CS305,Computer Networks,3,21,14,28,63
+STU2024083,CS306,Cloud Computing,3,20,15,37,72
+STU2024084,CS301,Database Management Systems,4,24,14,37,75
+STU2024084,CS302,Data Structures & Algorithms,4,24,14,40,78
+STU2024084,CS303,Operating Systems,3,19,17,42,78
+STU2024084,CS304,Software Engineering,3,22,18,48,88
+STU2024084,CS305,Computer Networks,3,20,14,37,71
+STU2024084,CS306,Cloud Computing,3,22,19,41,82
+STU2024085,CS301,Database Management Systems,4,23,9,12,44
+STU2024085,CS302,Data Structures & Algorithms,4,19,17,40,76
+STU2024085,CS303,Operating Systems,3,19,11,37,67
+STU2024085,CS304,Software Engineering,3,16,14,35,65
+STU2024085,CS305,Computer Networks,3,22,20,34,76
+STU2024085,CS306,Cloud Computing,3,17,12,20,49
+STU2024086,CS301,Database Management Systems,4,17,11,27,55
+STU2024086,CS302,Data Structures & Algorithms,4,17,13,23,53
+STU2024086,CS303,Operating Systems,3,15,10,20,45
+STU2024086,CS304,Software Engineering,3,14,10,34,58
+STU2024086,CS305,Computer Networks,3,18,12,34,64
+STU2024086,CS306,Cloud Computing,3,17,12,28,57
+STU2024087,CS301,Database Management Systems,4,24,17,36,77
+STU2024087,CS302,Data Structures & Algorithms,4,22,12,33,67
+STU2024087,CS303,Operating Systems,3,23,17,34,74
+STU2024087,CS304,Software Engineering,3,20,14,39,73
+STU2024087,CS305,Computer Networks,3,16,7,32,55
+STU2024087,CS306,Cloud Computing,3,17,12,34,63
+STU2024088,CS301,Database Management Systems,4,21,12,35,68
+STU2024088,CS302,Data Structures & Algorithms,4,15,7,36,58
+STU2024088,CS303,Operating Systems,3,19,9,25,53
+STU2024088,CS304,Software Engineering,3,22,9,41,72
+STU2024088,CS305,Computer Networks,3,15,14,28,57
+STU2024088,CS306,Cloud Computing,3,20,10,29,59
+STU2024089,CS301,Database Management Systems,4,12,13,49,74
+STU2024089,CS302,Data Structures & Algorithms,4,23,13,32,68
+STU2024089,CS303,Operating Systems,3,20,15,26,61
+STU2024089,CS304,Software Engineering,3,24,15,38,77
+STU2024089,CS305,Computer Networks,3,21,13,38,72
+STU2024089,CS306,Cloud Computing,3,22,12,30,64
+STU2024090,CS301,Database Management Systems,4,21,14,33,68
+STU2024090,CS302,Data Structures & Algorithms,4,25,9,29,63
+STU2024090,CS303,Operating Systems,3,20,9,33,62
+STU2024090,CS304,Software Engineering,3,26,13,36,75
+STU2024090,CS305,Computer Networks,3,16,12,32,60
+STU2024090,CS306,Cloud Computing,3,19,17,38,74
+STU2024091,CS301,Database Management Systems,4,13,6,24,43
+STU2024091,CS302,Data Structures & Algorithms,4,17,13,25,55
+STU2024091,CS303,Operating Systems,3,14,10,20,44
+STU2024091,CS304,Software Engineering,3,22,5,27,54
+STU2024091,CS305,Computer Networks,3,22,10,24,56
+STU2024091,CS306,Cloud Computing,3,14,9,35,58
+STU2024092,CS301,Database Management Systems,4,6,8,31,45
+STU2024092,CS302,Data Structures & Algorithms,4,6,7,14,27
+STU2024092,CS303,Operating Systems,3,12,7,14,33
+STU2024092,CS304,Software Engineering,3,12,12,17,41
+STU2024092,CS305,Computer Networks,3,13,4,12,29
+STU2024092,CS306,Cloud Computing,3,12,11,20,43
+STU2024093,CS301,Database Management Systems,4,17,13,28,58
+STU2024093,CS302,Data Structures & Algorithms,4,18,18,30,66
+STU2024093,CS303,Operating Systems,3,17,10,36,63
+STU2024093,CS304,Software Engineering,3,18,10,40,68
+STU2024093,CS305,Computer Networks,3,23,11,19,53
+STU2024093,CS306,Cloud Computing,3,22,10,36,68
+STU2024094,CS301,Database Management Systems,4,10,10,20,40
+STU2024094,CS302,Data Structures & Algorithms,4,13,13,10,36
+STU2024094,CS303,Operating Systems,3,17,8,14,39
+STU2024094,CS304,Software Engineering,3,7,7,26,40
+STU2024094,CS305,Computer Networks,3,11,12,10,33
+STU2024094,CS306,Cloud Computing,3,12,4,22,38
+STU2024095,CS301,Database Management Systems,4,28,13,44,85
+STU2024095,CS302,Data Structures & Algorithms,4,27,11,42,80
+STU2024095,CS303,Operating Systems,3,22,15,42,79
+STU2024095,CS304,Software Engineering,3,22,14,40,76
+STU2024095,CS305,Computer Networks,3,20,13,44,77
+STU2024095,CS306,Cloud Computing,3,20,17,43,80
+STU2024096,CS301,Database Management Systems,4,15,8,18,41
+STU2024096,CS302,Data Structures & Algorithms,4,17,13,28,58
+STU2024096,CS303,Operating Systems,3,13,6,16,35
+STU2024096,CS304,Software Engineering,3,14,9,31,54
+STU2024096,CS305,Computer Networks,3,15,4,28,47
+STU2024096,CS306,Cloud Computing,3,9,7,23,39
+STU2024097,CS301,Database Management Systems,4,27,20,49,96
+STU2024097,CS302,Data Structures & Algorithms,4,30,20,50,100
+STU2024097,CS303,Operating Systems,3,30,17,44,91
+STU2024097,CS304,Software Engineering,3,25,20,50,95
+STU2024097,CS305,Computer Networks,3,30,20,47,97
+STU2024097,CS306,Cloud Computing,3,30,16,45,91
+STU2024098,CS301,Database Management Systems,4,26,17,42,85
+STU2024098,CS302,Data Structures & Algorithms,4,23,15,34,72
+STU2024098,CS303,Operating Systems,3,25,16,42,83
+STU2024098,CS304,Software Engineering,3,21,9,46,76
+STU2024098,CS305,Computer Networks,3,21,13,43,77
+STU2024098,CS306,Cloud Computing,3,22,18,42,82
+STU2024099,CS301,Database Management Systems,4,17,16,32,65
+STU2024099,CS302,Data Structures & Algorithms,4,18,11,46,75
+STU2024099,CS303,Operating Systems,3,21,19,35,75
+STU2024099,CS304,Software Engineering,3,17,12,46,75
+STU2024099,CS305,Computer Networks,3,22,13,39,74
+STU2024099,CS306,Cloud Computing,3,24,18,48,90
+STU2024100,CS301,Database Management Systems,4,19,12,31,62
+STU2024100,CS302,Data Structures & Algorithms,4,16,11,25,52
+STU2024100,CS303,Operating Systems,3,21,15,19,55
+STU2024100,CS304,Software Engineering,3,15,8,27,50
+STU2024100,CS305,Computer Networks,3,18,8,25,51
+STU2024100,CS306,Cloud Computing,3,15,13,31,59
+STU2024101,CS301,Database Management Systems,4,13,13,34,60
+STU2024101,CS302,Data Structures & Algorithms,4,13,13,38,64
+STU2024101,CS303,Operating Systems,3,13,9,35,57
+STU2024101,CS304,Software Engineering,3,18,13,31,62
+STU2024101,CS305,Computer Networks,3,18,7,35,60
+STU2024101,CS306,Cloud Computing,3,21,10,28,59
+STU2024102,CS301,Database Management Systems,4,15,6,23,44
+STU2024102,CS302,Data Structures & Algorithms,4,13,9,20,42
+STU2024102,CS303,Operating Systems,3,13,11,20,44
+STU2024102,CS304,Software Engineering,3,8,14,32,54
+STU2024102,CS305,Computer Networks,3,9,11,20,40
+STU2024102,CS306,Cloud Computing,3,14,10,21,45
+STU2024103,CS301,Database Management Systems,4,19,15,24,58
+STU2024103,CS302,Data Structures & Algorithms,4,17,12,31,60
+STU2024103,CS303,Operating Systems,3,17,13,31,61
+STU2024103,CS304,Software Engineering,3,13,13,34,60
+STU2024103,CS305,Computer Networks,3,14,11,32,57
+STU2024103,CS306,Cloud Computing,3,16,14,43,73
+STU2024104,CS301,Database Management Systems,4,12,13,24,49
+STU2024104,CS302,Data Structures & Algorithms,4,22,16,23,61
+STU2024104,CS303,Operating Systems,3,15,13,25,53
+STU2024104,CS304,Software Engineering,3,16,11,16,43
+STU2024104,CS305,Computer Networks,3,17,9,25,51
+STU2024104,CS306,Cloud Computing,3,21,7,33,61
+STU2024105,CS301,Database Management Systems,4,18,11,24,53
+STU2024105,CS302,Data Structures & Algorithms,4,16,20,40,76
+STU2024105,CS303,Operating Systems,3,14,9,35,58
+STU2024105,CS304,Software Engineering,3,20,14,30,64
+STU2024105,CS305,Computer Networks,3,18,13,32,63
+STU2024105,CS306,Cloud Computing,3,12,12,26,50
+STU2024106,CS301,Database Management Systems,4,22,15,48,85
+STU2024106,CS302,Data Structures & Algorithms,4,17,15,29,61
+STU2024106,CS303,Operating Systems,3,22,11,32,65
+STU2024106,CS304,Software Engineering,3,20,16,41,77
+STU2024106,CS305,Computer Networks,3,17,14,30,61
+STU2024106,CS306,Cloud Computing,3,17,13,33,63
+STU2024107,CS301,Database Management Systems,4,24,14,50,88
+STU2024107,CS302,Data Structures & Algorithms,4,30,16,50,96
+STU2024107,CS303,Operating Systems,3,20,19,50,89
+STU2024107,CS304,Software Engineering,3,30,16,49,95
+STU2024107,CS305,Computer Networks,3,26,20,42,88
+STU2024107,CS306,Cloud Computing,3,27,16,50,93
+STU2024108,CS301,Database Management Systems,4,30,12,49,91
+STU2024108,CS302,Data Structures & Algorithms,4,27,16,50,93
+STU2024108,CS303,Operating Systems,3,25,17,39,81
+STU2024108,CS304,Software Engineering,3,27,19,35,81
+STU2024108,CS305,Computer Networks,3,19,15,34,68
+STU2024108,CS306,Cloud Computing,3,23,19,37,79
+STU2024109,CS301,Database Management Systems,4,24,12,21,57
+STU2024109,CS302,Data Structures & Algorithms,4,22,11,25,58
+STU2024109,CS303,Operating Systems,3,18,12,29,59
+STU2024109,CS304,Software Engineering,3,13,15,41,69
+STU2024109,CS305,Computer Networks,3,22,10,32,64
+STU2024109,CS306,Cloud Computing,3,20,15,38,73
+STU2024110,CS301,Database Management Systems,4,17,15,31,63
+STU2024110,CS302,Data Structures & Algorithms,4,14,15,33,62
+STU2024110,CS303,Operating Systems,3,15,10,30,55
+STU2024110,CS304,Software Engineering,3,18,12,30,60
+STU2024110,CS305,Computer Networks,3,22,14,30,66
+STU2024110,CS306,Cloud Computing,3,20,8,31,59
+STU2024111,CS301,Database Management Systems,4,26,14,46,86
+STU2024111,CS302,Data Structures & Algorithms,4,30,16,50,96
+STU2024111,CS303,Operating Systems,3,29,20,42,91
+STU2024111,CS304,Software Engineering,3,30,15,50,95
+STU2024111,CS305,Computer Networks,3,28,20,39,87
+STU2024111,CS306,Cloud Computing,3,25,20,40,85
+STU2024112,CS301,Database Management Systems,4,20,16,38,74
+STU2024112,CS302,Data Structures & Algorithms,4,20,12,24,56
+STU2024112,CS303,Operating Systems,3,23,10,37,70
+STU2024112,CS304,Software Engineering,3,21,16,35,72
+STU2024112,CS305,Computer Networks,3,21,16,39,76
+STU2024112,CS306,Cloud Computing,3,23,16,27,66
+STU2024113,CS301,Database Management Systems,4,24,19,46,89
+STU2024113,CS302,Data Structures & Algorithms,4,19,17,47,83
+STU2024113,CS303,Operating Systems,3,24,18,50,92
+STU2024113,CS304,Software Engineering,3,26,16,46,88
+STU2024113,CS305,Computer Networks,3,24,15,37,76
+STU2024113,CS306,Cloud Computing,3,28,13,49,90
+STU2024114,CS301,Database Management Systems,4,20,15,50,85
+STU2024114,CS302,Data Structures & Algorithms,4,20,12,47,79
+STU2024114,CS303,Operating Systems,3,28,15,44,87
+STU2024114,CS304,Software Engineering,3,26,12,34,72
+STU2024114,CS305,Computer Networks,3,26,19,41,86
+STU2024114,CS306,Cloud Computing,3,19,20,34,73
+STU2024115,CS301,Database Management Systems,4,19,14,15,48
+STU2024115,CS302,Data Structures & Algorithms,4,18,13,24,55
+STU2024115,CS303,Operating Systems,3,20,12,43,75
+STU2024115,CS304,Software Engineering,3,24,11,30,65
+STU2024115,CS305,Computer Networks,3,18,11,32,61
+STU2024115,CS306,Cloud Computing,3,16,9,35,60
+STU2024116,CS301,Database Management Systems,4,22,16,35,73
+STU2024116,CS302,Data Structures & Algorithms,4,22,14,33,69
+STU2024116,CS303,Operating Systems,3,22,11,35,68
+STU2024116,CS304,Software Engineering,3,22,14,36,72
+STU2024116,CS305,Computer Networks,3,22,16,44,82
+STU2024116,CS306,Cloud Computing,3,20,11,31,62
+STU2024117,CS301,Database Management Systems,4,20,10,27,57
+STU2024117,CS302,Data Structures & Algorithms,4,15,12,25,52
+STU2024117,CS303,Operating Systems,3,20,7,28,55
+STU2024117,CS304,Software Engineering,3,19,12,48,79
+STU2024117,CS305,Computer Networks,3,19,9,29,57
+STU2024117,CS306,Cloud Computing,3,12,12,25,49
+STU2024118,CS301,Database Management Systems,4,30,18,43,91
+STU2024118,CS302,Data Structures & Algorithms,4,25,17,27,69
+STU2024118,CS303,Operating Systems,3,23,18,40,81
+STU2024118,CS304,Software Engineering,3,19,16,50,85
+STU2024118,CS305,Computer Networks,3,28,15,46,89
+STU2024118,CS306,Cloud Computing,3,23,11,34,68
+STU2024119,CS301,Database Management Systems,4,30,17,46,93
+STU2024119,CS302,Data Structures & Algorithms,4,22,20,37,79
+STU2024119,CS303,Operating Systems,3,27,14,41,82
+STU2024119,CS304,Software Engineering,3,24,16,41,81
+STU2024119,CS305,Computer Networks,3,25,20,37,82
+STU2024119,CS306,Cloud Computing,3,27,20,41,88
+STU2024120,CS301,Database Management Systems,4,13,13,31,57
+STU2024120,CS302,Data Structures & Algorithms,4,16,9,23,48
+STU2024120,CS303,Operating Systems,3,19,15,24,58
+STU2024120,CS304,Software Engineering,3,18,5,25,48
+STU2024120,CS305,Computer Networks,3,17,9,22,48
+STU2024120,CS306,Cloud Computing,3,15,12,27,54
+STU2024121,CS301,Database Management Systems,4,9,11,15,35
+STU2024121,CS302,Data Structures & Algorithms,4,12,7,10,29
+STU2024121,CS303,Operating Systems,3,13,7,21,41
+STU2024121,CS304,Software Engineering,3,23,4,29,56
+STU2024121,CS305,Computer Networks,3,10,8,18,36
+STU2024121,CS306,Cloud Computing,3,9,5,20,34
+STU2024122,CS301,Database Management Systems,4,12,10,18,40
+STU2024122,CS302,Data Structures & Algorithms,4,16,11,35,62
+STU2024122,CS303,Operating Systems,3,13,11,24,48
+STU2024122,CS304,Software Engineering,3,18,7,28,53
+STU2024122,CS305,Computer Networks,3,13,9,23,45
+STU2024122,CS306,Cloud Computing,3,14,9,24,47
+STU2024123,CS301,Database Management Systems,4,29,20,41,90
+STU2024123,CS302,Data Structures & Algorithms,4,26,13,42,81
+STU2024123,CS303,Operating Systems,3,30,16,49,95
+STU2024123,CS304,Software Engineering,3,26,18,37,81
+STU2024123,CS305,Computer Networks,3,27,9,43,79
+STU2024123,CS306,Cloud Computing,3,21,20,50,91
+STU2024124,CS301,Database Management Systems,4,25,11,31,67
+STU2024124,CS302,Data Structures & Algorithms,4,20,13,30,63
+STU2024124,CS303,Operating Systems,3,26,14,39,79
+STU2024124,CS304,Software Engineering,3,20,9,39,68
+STU2024124,CS305,Computer Networks,3,16,14,28,58
+STU2024124,CS306,Cloud Computing,3,28,17,37,82
+STU2024125,CS301,Database Management Systems,4,28,17,32,77
+STU2024125,CS302,Data Structures & Algorithms,4,22,16,43,81
+STU2024125,CS303,Operating Systems,3,22,20,50,92
+STU2024125,CS304,Software Engineering,3,27,17,41,85
+STU2024125,CS305,Computer Networks,3,22,17,44,83
+STU2024125,CS306,Cloud Computing,3,21,18,41,80
+STU2024126,CS301,Database Management Systems,4,13,4,27,44
+STU2024126,CS302,Data Structures & Algorithms,4,10,7,29,46
+STU2024126,CS303,Operating Systems,3,8,4,16,28
+STU2024126,CS304,Software Engineering,3,15,4,10,29
+STU2024126,CS305,Computer Networks,3,10,9,28,47
+STU2024126,CS306,Cloud Computing,3,10,7,28,45
+STU2024127,CS301,Database Management Systems,4,6,6,23,35
+STU2024127,CS302,Data Structures & Algorithms,4,9,8,23,40
+STU2024127,CS303,Operating Systems,3,11,8,14,33
+STU2024127,CS304,Software Engineering,3,11,10,21,42
+STU2024127,CS305,Computer Networks,3,10,8,25,43
+STU2024127,CS306,Cloud Computing,3,6,11,18,35
+STU2024128,CS301,Database Management Systems,4,27,12,33,72
+STU2024128,CS302,Data Structures & Algorithms,4,22,11,34,67
+STU2024128,CS303,Operating Systems,3,23,13,36,72
+STU2024128,CS304,Software Engineering,3,20,10,39,69
+STU2024128,CS305,Computer Networks,3,27,14,38,79
+STU2024128,CS306,Cloud Computing,3,24,11,48,83
+STU2024129,CS301,Database Management Systems,4,21,13,43,77
+STU2024129,CS302,Data Structures & Algorithms,4,21,8,28,57
+STU2024129,CS303,Operating Systems,3,20,15,35,70
+STU2024129,CS304,Software Engineering,3,25,8,36,69
+STU2024129,CS305,Computer Networks,3,15,16,34,65
+STU2024129,CS306,Cloud Computing,3,22,11,43,76
+STU2024130,CS301,Database Management Systems,4,30,19,36,85
+STU2024130,CS302,Data Structures & Algorithms,4,25,12,45,82
+STU2024130,CS303,Operating Systems,3,26,11,33,70
+STU2024130,CS304,Software Engineering,3,23,15,33,71
+STU2024130,CS305,Computer Networks,3,26,17,40,83
+STU2024130,CS306,Cloud Computing,3,22,19,50,91
+STU2024131,CS301,Database Management Systems,4,12,15,31,58
+STU2024131,CS302,Data Structures & Algorithms,4,17,11,30,58
+STU2024131,CS303,Operating Systems,3,12,16,30,58
+STU2024131,CS304,Software Engineering,3,19,14,23,56
+STU2024131,CS305,Computer Networks,3,19,11,36,66
+STU2024131,CS306,Cloud Computing,3,11,11,26,48
+STU2024132,CS301,Database Management Systems,4,24,13,18,55
+STU2024132,CS302,Data Structures & Algorithms,4,21,11,26,58
+STU2024132,CS303,Operating Systems,3,18,15,45,78
+STU2024132,CS304,Software Engineering,3,23,13,39,75
+STU2024132,CS305,Computer Networks,3,20,12,29,61
+STU2024132,CS306,Cloud Computing,3,16,13,38,67
+STU2024133,CS301,Database Management Systems,4,16,11,23,50
+STU2024133,CS302,Data Structures & Algorithms,4,18,16,36,70
+STU2024133,CS303,Operating Systems,3,23,14,26,63
+STU2024133,CS304,Software Engineering,3,18,11,41,70
+STU2024133,CS305,Computer Networks,3,16,15,39,70
+STU2024133,CS306,Cloud Computing,3,25,12,37,74
+STU2024134,CS301,Database Management Systems,4,27,20,49,96
+STU2024134,CS302,Data Structures & Algorithms,4,30,20,50,100
+STU2024134,CS303,Operating Systems,3,26,17,43,86
+STU2024134,CS304,Software Engineering,3,30,20,50,100
+STU2024134,CS305,Computer Networks,3,30,16,50,96
+STU2024134,CS306,Cloud Computing,3,30,20,50,100
+STU2024135,CS301,Database Management Systems,4,17,10,24,51
+STU2024135,CS302,Data Structures & Algorithms,4,10,6,30,46
+STU2024135,CS303,Operating Systems,3,15,8,19,42
+STU2024135,CS304,Software Engineering,3,6,5,34,45
+STU2024135,CS305,Computer Networks,3,9,9,28,46
+STU2024135,CS306,Cloud Computing,3,9,9,28,46
+STU2024136,CS301,Database Management Systems,4,21,11,35,67
+STU2024136,CS302,Data Structures & Algorithms,4,14,15,36,65
+STU2024136,CS303,Operating Systems,3,22,16,36,74
+STU2024136,CS304,Software Engineering,3,20,11,29,60
+STU2024136,CS305,Computer Networks,3,24,17,32,73
+STU2024136,CS306,Cloud Computing,3,20,11,41,72
+STU2024137,CS301,Database Management Systems,4,22,13,44,79
+STU2024137,CS302,Data Structures & Algorithms,4,25,12,47,84
+STU2024137,CS303,Operating Systems,3,26,15,39,80
+STU2024137,CS304,Software Engineering,3,24,13,38,75
+STU2024137,CS305,Computer Networks,3,16,17,28,61
+STU2024137,CS306,Cloud Computing,3,28,14,37,79
+STU2024138,CS301,Database Management Systems,4,13,8,40,61
+STU2024138,CS302,Data Structures & Algorithms,4,14,8,36,58
+STU2024138,CS303,Operating Systems,3,18,9,31,58
+STU2024138,CS304,Software Engineering,3,14,14,36,64
+STU2024138,CS305,Computer Networks,3,19,12,41,72
+STU2024138,CS306,Cloud Computing,3,17,8,32,57
+STU2024139,CS301,Database Management Systems,4,30,20,49,99
+STU2024139,CS302,Data Structures & Algorithms,4,26,15,50,91
+STU2024139,CS303,Operating Systems,3,30,20,48,98
+STU2024139,CS304,Software Engineering,3,27,16,50,93
+STU2024139,CS305,Computer Networks,3,30,15,50,95
+STU2024139,CS306,Cloud Computing,3,30,20,39,89
+STU2024140,CS301,Database Management Systems,4,11,13,18,42
+STU2024140,CS302,Data Structures & Algorithms,4,19,8,34,61
+STU2024140,CS303,Operating Systems,3,16,9,21,46
+STU2024140,CS304,Software Engineering,3,13,10,24,47
+STU2024140,CS305,Computer Networks,3,12,9,24,45
+STU2024140,CS306,Cloud Computing,3,7,11,18,36
+STU2024141,CS301,Database Management Systems,4,13,10,28,51
+STU2024141,CS302,Data Structures & Algorithms,4,15,10,18,43
+STU2024141,CS303,Operating Systems,3,20,15,14,49
+STU2024141,CS304,Software Engineering,3,12,9,19,40
+STU2024141,CS305,Computer Networks,3,17,8,39,64
+STU2024141,CS306,Cloud Computing,3,19,10,32,61
+STU2024142,CS301,Database Management Systems,4,19,14,41,74
+STU2024142,CS302,Data Structures & Algorithms,4,24,20,32,76
+STU2024142,CS303,Operating Systems,3,26,20,50,96
+STU2024142,CS304,Software Engineering,3,23,18,45,86
+STU2024142,CS305,Computer Networks,3,25,16,44,85
+STU2024142,CS306,Cloud Computing,3,16,18,42,76
+STU2024143,CS301,Database Management Systems,4,17,12,37,66
+STU2024143,CS302,Data Structures & Algorithms,4,20,9,28,57
+STU2024143,CS303,Operating Systems,3,17,12,35,64
+STU2024143,CS304,Software Engineering,3,20,8,39,67
+STU2024143,CS305,Computer Networks,3,20,16,35,71
+STU2024143,CS306,Cloud Computing,3,22,14,41,77
+STU2024144,CS301,Database Management Systems,4,18,15,38,71
+STU2024144,CS302,Data Structures & Algorithms,4,20,15,47,82
+STU2024144,CS303,Operating Systems,3,24,11,36,71
+STU2024144,CS304,Software Engineering,3,20,13,34,67
+STU2024144,CS305,Computer Networks,3,21,11,36,68
+STU2024144,CS306,Cloud Computing,3,20,6,50,76
+STU2024145,CS301,Database Management Systems,4,25,19,42,86
+STU2024145,CS302,Data Structures & Algorithms,4,20,15,42,77
+STU2024145,CS303,Operating Systems,3,23,16,41,80
+STU2024145,CS304,Software Engineering,3,24,16,34,74
+STU2024145,CS305,Computer Networks,3,22,13,47,82
+STU2024145,CS306,Cloud Computing,3,18,19,50,87
+STU2024146,CS301,Database Management Systems,4,24,14,25,63
+STU2024146,CS302,Data Structures & Algorithms,4,14,11,30,55
+STU2024146,CS303,Operating Systems,3,20,11,35,66
+STU2024146,CS304,Software Engineering,3,25,15,31,71
+STU2024146,CS305,Computer Networks,3,18,11,39,68
+STU2024146,CS306,Cloud Computing,3,17,12,32,61
+STU2024147,CS301,Database Management Systems,4,22,9,41,72
+STU2024147,CS302,Data Structures & Algorithms,4,12,13,33,58
+STU2024147,CS303,Operating Systems,3,15,13,38,66
+STU2024147,CS304,Software Engineering,3,11,13,14,38
+STU2024147,CS305,Computer Networks,3,15,16,26,57
+STU2024147,CS306,Cloud Computing,3,14,11,43,68
+STU2024148,CS301,Database Management Systems,4,19,12,25,56
+STU2024148,CS302,Data Structures & Algorithms,4,10,8,20,38
+STU2024148,CS303,Operating Systems,3,13,12,26,51
+STU2024148,CS304,Software Engineering,3,9,12,23,44
+STU2024148,CS305,Computer Networks,3,14,12,13,39
+STU2024148,CS306,Cloud Computing,3,12,6,10,28
+STU2024149,CS301,Database Management Systems,4,21,10,37,68
+STU2024149,CS302,Data Structures & Algorithms,4,19,8,44,71
+STU2024149,CS303,Operating Systems,3,24,14,37,75
+STU2024149,CS304,Software Engineering,3,25,15,42,82
+STU2024149,CS305,Computer Networks,3,20,18,38,76
+STU2024149,CS306,Cloud Computing,3,22,11,38,71
+STU2024150,CS301,Database Management Systems,4,23,7,28,58
+STU2024150,CS302,Data Structures & Algorithms,4,12,9,22,43
+STU2024150,CS303,Operating Systems,3,20,10,35,65
+STU2024150,CS304,Software Engineering,3,18,17,18,53
+STU2024150,CS305,Computer Networks,3,20,14,21,55
+STU2024150,CS306,Cloud Computing,3,20,12,26,58
+STU2024151,CS301,Database Management Systems,4,14,14,19,47
+STU2024151,CS302,Data Structures & Algorithms,4,15,11,28,54
+STU2024151,CS303,Operating Systems,3,16,12,32,60
+STU2024151,CS304,Software Engineering,3,19,8,26,53
+STU2024151,CS305,Computer Networks,3,20,13,19,52
+STU2024151,CS306,Cloud Computing,3,18,5,28,51
+STU2024152,CS301,Database Management Systems,4,30,17,45,92
+STU2024152,CS302,Data Structures & Algorithms,4,30,20,49,99
+STU2024152,CS303,Operating Systems,3,27,19,46,92
+STU2024152,CS304,Software Engineering,3,29,17,46,92
+STU2024152,CS305,Computer Networks,3,25,18,42,85
+STU2024152,CS306,Cloud Computing,3,24,19,48,91
+STU2024153,CS301,Database Management Systems,4,24,16,39,79
+STU2024153,CS302,Data Structures & Algorithms,4,17,16,50,83
+STU2024153,CS303,Operating Systems,3,22,13,41,76
+STU2024153,CS304,Software Engineering,3,24,19,31,74
+STU2024153,CS305,Computer Networks,3,26,17,38,81
+STU2024153,CS306,Cloud Computing,3,24,18,45,87
+STU2024154,CS301,Database Management Systems,4,19,10,18,47
+STU2024154,CS302,Data Structures & Algorithms,4,14,10,33,57
+STU2024154,CS303,Operating Systems,3,17,8,42,67
+STU2024154,CS304,Software Engineering,3,16,13,25,54
+STU2024154,CS305,Computer Networks,3,17,12,33,62
+STU2024154,CS306,Cloud Computing,3,18,12,23,53
+STU2024155,CS301,Database Management Systems,4,15,9,29,53
+STU2024155,CS302,Data Structures & Algorithms,4,18,10,38,66
+STU2024155,CS303,Operating Systems,3,19,12,20,51
+STU2024155,CS304,Software Engineering,3,13,12,16,41
+STU2024155,CS305,Computer Networks,3,21,11,50,82
+STU2024155,CS306,Cloud Computing,3,25,11,29,65
+STU2024156,CS301,Database Management Systems,4,26,19,33,78
+STU2024156,CS302,Data Structures & Algorithms,4,17,18,35,70
+STU2024156,CS303,Operating Systems,3,18,16,46,80
+STU2024156,CS304,Software Engineering,3,24,15,39,78
+STU2024156,CS305,Computer Networks,3,23,12,36,71
+STU2024156,CS306,Cloud Computing,3,26,17,42,85
+STU2024157,CS301,Database Management Systems,4,14,11,35,60
+STU2024157,CS302,Data Structures & Algorithms,4,14,8,14,36
+STU2024157,CS303,Operating Systems,3,16,16,28,60
+STU2024157,CS304,Software Engineering,3,16,11,26,53
+STU2024157,CS305,Computer Networks,3,13,13,28,54
+STU2024157,CS306,Cloud Computing,3,16,8,35,59
+STU2024158,CS301,Database Management Systems,4,17,16,26,59
+STU2024158,CS302,Data Structures & Algorithms,4,19,9,38,66
+STU2024158,CS303,Operating Systems,3,22,14,31,67
+STU2024158,CS304,Software Engineering,3,19,16,35,70
+STU2024158,CS305,Computer Networks,3,24,12,39,75
+STU2024158,CS306,Cloud Computing,3,27,17,35,79
+STU2024159,CS301,Database Management Systems,4,18,11,26,55
+STU2024159,CS302,Data Structures & Algorithms,4,16,10,36,62
+STU2024159,CS303,Operating Systems,3,18,15,36,69
+STU2024159,CS304,Software Engineering,3,15,16,41,72
+STU2024159,CS305,Computer Networks,3,18,15,30,63
+STU2024159,CS306,Cloud Computing,3,21,10,24,55
+STU2024160,CS301,Database Management Systems,4,18,13,26,57
+STU2024160,CS302,Data Structures & Algorithms,4,22,9,34,65
+STU2024160,CS303,Operating Systems,3,22,13,30,65
+STU2024160,CS304,Software Engineering,3,17,15,22,54
+STU2024160,CS305,Computer Networks,3,15,11,39,65
+STU2024160,CS306,Cloud Computing,3,20,9,29,58
+STU2024161,CS301,Database Management Systems,4,21,10,28,59
+STU2024161,CS302,Data Structures & Algorithms,4,13,10,32,55
+STU2024161,CS303,Operating Systems,3,21,8,27,56
+STU2024161,CS304,Software Engineering,3,17,7,33,57
+STU2024161,CS305,Computer Networks,3,15,11,26,52
+STU2024161,CS306,Cloud Computing,3,15,11,28,54
+STU2024162,CS301,Database Management Systems,4,14,13,24,51
+STU2024162,CS302,Data Structures & Algorithms,4,14,10,39,63
+STU2024162,CS303,Operating Systems,3,21,13,21,55
+STU2024162,CS304,Software Engineering,3,18,13,32,63
+STU2024162,CS305,Computer Networks,3,12,10,30,52
+STU2024162,CS306,Cloud Computing,3,20,6,30,56
+STU2024163,CS301,Database Management Systems,4,19,16,44,79
+STU2024163,CS302,Data Structures & Algorithms,4,23,15,37,75
+STU2024163,CS303,Operating Systems,3,19,13,45,77
+STU2024163,CS304,Software Engineering,3,17,18,32,67
+STU2024163,CS305,Computer Networks,3,25,10,38,73
+STU2024163,CS306,Cloud Computing,3,18,10,36,64
+STU2024164,CS301,Database Management Systems,4,27,16,50,93
+STU2024164,CS302,Data Structures & Algorithms,4,25,15,30,70
+STU2024164,CS303,Operating Systems,3,23,15,47,85
+STU2024164,CS304,Software Engineering,3,26,13,42,81
+STU2024164,CS305,Computer Networks,3,26,20,46,92
+STU2024164,CS306,Cloud Computing,3,27,16,43,86
+STU2024165,CS301,Database Management Systems,4,23,10,40,73
+STU2024165,CS302,Data Structures & Algorithms,4,28,18,45,91
+STU2024165,CS303,Operating Systems,3,24,13,46,83
+STU2024165,CS304,Software Engineering,3,22,20,46,88
+STU2024165,CS305,Computer Networks,3,23,15,42,80
+STU2024165,CS306,Cloud Computing,3,24,20,43,87
+STU2024166,CS301,Database Management Systems,4,18,6,41,65
+STU2024166,CS302,Data Structures & Algorithms,4,21,10,21,52
+STU2024166,CS303,Operating Systems,3,18,11,31,60
+STU2024166,CS304,Software Engineering,3,17,12,38,67
+STU2024166,CS305,Computer Networks,3,19,8,37,64
+STU2024166,CS306,Cloud Computing,3,22,20,21,63
+STU2024167,CS301,Database Management Systems,4,16,12,22,50
+STU2024167,CS302,Data Structures & Algorithms,4,23,8,35,66
+STU2024167,CS303,Operating Systems,3,14,13,46,73
+STU2024167,CS304,Software Engineering,3,22,11,35,68
+STU2024167,CS305,Computer Networks,3,21,15,26,62
+STU2024167,CS306,Cloud Computing,3,23,6,31,60
+STU2024168,CS301,Database Management Systems,4,18,10,27,55
+STU2024168,CS302,Data Structures & Algorithms,4,20,10,30,60
+STU2024168,CS303,Operating Systems,3,25,8,18,51
+STU2024168,CS304,Software Engineering,3,20,10,28,58
+STU2024168,CS305,Computer Networks,3,15,11,40,66
+STU2024168,CS306,Cloud Computing,3,20,14,21,55
+STU2024169,CS301,Database Management Systems,4,15,8,27,50
+STU2024169,CS302,Data Structures & Algorithms,4,18,5,27,50
+STU2024169,CS303,Operating Systems,3,18,9,30,57
+STU2024169,CS304,Software Engineering,3,24,10,28,62
+STU2024169,CS305,Computer Networks,3,13,10,28,51
+STU2024169,CS306,Cloud Computing,3,16,7,27,50
+STU2024170,CS301,Database Management Systems,4,23,18,37,78
+STU2024170,CS302,Data Structures & Algorithms,4,24,18,46,88
+STU2024170,CS303,Operating Systems,3,22,20,47,89
+STU2024170,CS304,Software Engineering,3,24,13,43,80
+STU2024170,CS305,Computer Networks,3,25,18,41,84
+STU2024170,CS306,Cloud Computing,3,20,16,42,78
+STU2024171,CS301,Database Management Systems,4,25,15,45,85
+STU2024171,CS302,Data Structures & Algorithms,4,21,12,47,80
+STU2024171,CS303,Operating Systems,3,22,15,46,83
+STU2024171,CS304,Software Engineering,3,19,17,34,70
+STU2024171,CS305,Computer Networks,3,22,15,28,65
+STU2024171,CS306,Cloud Computing,3,20,19,44,83
+STU2024172,CS301,Database Management Systems,4,23,11,43,77
+STU2024172,CS302,Data Structures & Algorithms,4,15,17,31,63
+STU2024172,CS303,Operating Systems,3,19,8,30,57
+STU2024172,CS304,Software Engineering,3,16,11,32,59
+STU2024172,CS305,Computer Networks,3,23,14,35,72
+STU2024172,CS306,Cloud Computing,3,16,10,45,71
+STU2024173,CS301,Database Management Systems,4,16,10,28,54
+STU2024173,CS302,Data Structures & Algorithms,4,18,14,28,60
+STU2024173,CS303,Operating Systems,3,19,16,31,66
+STU2024173,CS304,Software Engineering,3,18,7,11,36
+STU2024173,CS305,Computer Networks,3,18,11,25,54
+STU2024173,CS306,Cloud Computing,3,18,11,36,65
+STU2024174,CS301,Database Management Systems,4,18,14,34,66
+STU2024174,CS302,Data Structures & Algorithms,4,22,13,22,57
+STU2024174,CS303,Operating Systems,3,19,16,32,67
+STU2024174,CS304,Software Engineering,3,19,16,29,64
+STU2024174,CS305,Computer Networks,3,15,13,31,59
+STU2024174,CS306,Cloud Computing,3,17,13,37,67
+STU2024175,CS301,Database Management Systems,4,17,11,30,58
+STU2024175,CS302,Data Structures & Algorithms,4,21,20,29,70
+STU2024175,CS303,Operating Systems,3,19,13,36,68
+STU2024175,CS304,Software Engineering,3,21,17,18,56
+STU2024175,CS305,Computer Networks,3,12,12,41,65
+STU2024175,CS306,Cloud Computing,3,15,5,37,57
+STU2024176,CS301,Database Management Systems,4,23,6,30,59
+STU2024176,CS302,Data Structures & Algorithms,4,17,13,32,62
+STU2024176,CS303,Operating Systems,3,23,9,36,68
+STU2024176,CS304,Software Engineering,3,23,19,32,74
+STU2024176,CS305,Computer Networks,3,22,9,20,51
+STU2024176,CS306,Cloud Computing,3,24,14,43,81
+STU2024177,CS301,Database Management Systems,4,9,13,20,42
+STU2024177,CS302,Data Structures & Algorithms,4,16,5,16,37
+STU2024177,CS303,Operating Systems,3,19,8,33,60
+STU2024177,CS304,Software Engineering,3,14,4,30,48
+STU2024177,CS305,Computer Networks,3,12,11,24,47
+STU2024177,CS306,Cloud Computing,3,9,10,38,57
+STU2024178,CS301,Database Management Systems,4,23,17,32,72
+STU2024178,CS302,Data Structures & Algorithms,4,27,14,31,72
+STU2024178,CS303,Operating Systems,3,25,14,42,81
+STU2024178,CS304,Software Engineering,3,21,14,40,75
+STU2024178,CS305,Computer Networks,3,23,9,30,62
+STU2024178,CS306,Cloud Computing,3,25,14,34,73
+STU2024179,CS301,Database Management Systems,4,14,10,38,62
+STU2024179,CS302,Data Structures & Algorithms,4,9,13,30,52
+STU2024179,CS303,Operating Systems,3,12,10,21,43
+STU2024179,CS304,Software Engineering,3,15,14,28,57
+STU2024179,CS305,Computer Networks,3,16,8,14,38
+STU2024179,CS306,Cloud Computing,3,14,13,14,41
+STU2024180,CS301,Database Management Systems,4,12,12,18,42
+STU2024180,CS302,Data Structures & Algorithms,4,10,8,31,49
+STU2024180,CS303,Operating Systems,3,15,9,26,50
+STU2024180,CS304,Software Engineering,3,10,12,29,51
+STU2024180,CS305,Computer Networks,3,14,13,19,46
+STU2024180,CS306,Cloud Computing,3,19,11,24,54
+STU2024181,CS301,Database Management Systems,4,18,16,44,78
+STU2024181,CS302,Data Structures & Algorithms,4,19,15,26,60
+STU2024181,CS303,Operating Systems,3,22,14,36,72
+STU2024181,CS304,Software Engineering,3,18,8,37,63
+STU2024181,CS305,Computer Networks,3,13,12,39,64
+STU2024181,CS306,Cloud Computing,3,20,18,40,78
+STU2024182,CS301,Database Management Systems,4,11,11,27,49
+STU2024182,CS302,Data Structures & Algorithms,4,12,12,34,58
+STU2024182,CS303,Operating Systems,3,18,10,33,61
+STU2024182,CS304,Software Engineering,3,19,12,24,55
+STU2024182,CS305,Computer Networks,3,18,15,25,58
+STU2024182,CS306,Cloud Computing,3,24,10,29,63
+STU2024183,CS301,Database Management Systems,4,20,13,13,46
+STU2024183,CS302,Data Structures & Algorithms,4,24,12,24,60
+STU2024183,CS303,Operating Systems,3,18,12,24,54
+STU2024183,CS304,Software Engineering,3,18,10,26,54
+STU2024183,CS305,Computer Networks,3,15,7,30,52
+STU2024183,CS306,Cloud Computing,3,19,13,34,66
+STU2024184,CS301,Database Management Systems,4,25,17,39,81
+STU2024184,CS302,Data Structures & Algorithms,4,25,12,38,75
+STU2024184,CS303,Operating Systems,3,21,16,35,72
+STU2024184,CS304,Software Engineering,3,20,16,41,77
+STU2024184,CS305,Computer Networks,3,19,14,29,62
+STU2024184,CS306,Cloud Computing,3,13,15,40,68
+STU2024185,CS301,Database Management Systems,4,25,16,29,70
+STU2024185,CS302,Data Structures & Algorithms,4,17,15,30,62
+STU2024185,CS303,Operating Systems,3,21,12,24,57
+STU2024185,CS304,Software Engineering,3,14,14,32,60
+STU2024185,CS305,Computer Networks,3,19,16,43,78
+STU2024185,CS306,Cloud Computing,3,20,13,39,72
+STU2024186,CS301,Database Management Systems,4,11,10,27,48
+STU2024186,CS302,Data Structures & Algorithms,4,19,8,21,48
+STU2024186,CS303,Operating Systems,3,18,10,32,60
+STU2024186,CS304,Software Engineering,3,15,6,15,36
+STU2024186,CS305,Computer Networks,3,9,11,32,52
+STU2024186,CS306,Cloud Computing,3,20,12,32,64
+STU2024187,CS301,Database Management Systems,4,18,15,38,71
+STU2024187,CS302,Data Structures & Algorithms,4,19,14,33,66
+STU2024187,CS303,Operating Systems,3,16,14,20,50
+STU2024187,CS304,Software Engineering,3,21,8,31,60
+STU2024187,CS305,Computer Networks,3,15,13,29,57
+STU2024187,CS306,Cloud Computing,3,12,13,26,51
+STU2024188,CS301,Database Management Systems,4,26,20,34,80
+STU2024188,CS302,Data Structures & Algorithms,4,27,9,32,68
+STU2024188,CS303,Operating Systems,3,21,12,29,62
+STU2024188,CS304,Software Engineering,3,25,15,42,82
+STU2024188,CS305,Computer Networks,3,26,16,44,86
+STU2024188,CS306,Cloud Computing,3,23,12,47,82
+STU2024189,CS301,Database Management Systems,4,19,9,26,54
+STU2024189,CS302,Data Structures & Algorithms,4,21,13,43,77
+STU2024189,CS303,Operating Systems,3,21,15,20,56
+STU2024189,CS304,Software Engineering,3,20,11,26,57
+STU2024189,CS305,Computer Networks,3,18,14,33,65
+STU2024189,CS306,Cloud Computing,3,15,14,25,54
+STU2024190,CS301,Database Management Systems,4,15,12,37,64
+STU2024190,CS302,Data Structures & Algorithms,4,23,13,35,71
+STU2024190,CS303,Operating Systems,3,22,13,44,79
+STU2024190,CS304,Software Engineering,3,23,16,29,68
+STU2024190,CS305,Computer Networks,3,21,13,28,62
+STU2024190,CS306,Cloud Computing,3,22,12,39,73
+STU2024191,CS301,Database Management Systems,4,18,7,35,60
+STU2024191,CS302,Data Structures & Algorithms,4,15,8,24,47
+STU2024191,CS303,Operating Systems,3,18,8,21,47
+STU2024191,CS304,Software Engineering,3,15,7,38,60
+STU2024191,CS305,Computer Networks,3,14,12,27,53
+STU2024191,CS306,Cloud Computing,3,12,10,31,53
+STU2024192,CS301,Database Management Systems,4,17,13,36,66
+STU2024192,CS302,Data Structures & Algorithms,4,12,13,33,58
+STU2024192,CS303,Operating Systems,3,18,16,35,69
+STU2024192,CS304,Software Engineering,3,23,12,38,73
+STU2024192,CS305,Computer Networks,3,24,16,25,65
+STU2024192,CS306,Cloud Computing,3,18,12,35,65
+STU2024193,CS301,Database Management Systems,4,23,14,46,83
+STU2024193,CS302,Data Structures & Algorithms,4,14,15,38,67
+STU2024193,CS303,Operating Systems,3,21,20,33,74
+STU2024193,CS304,Software Engineering,3,25,16,47,88
+STU2024193,CS305,Computer Networks,3,21,13,45,79
+STU2024193,CS306,Cloud Computing,3,24,11,35,70
+STU2024194,CS301,Database Management Systems,4,15,6,41,62
+STU2024194,CS302,Data Structures & Algorithms,4,22,14,45,81
+STU2024194,CS303,Operating Systems,3,24,19,27,70
+STU2024194,CS304,Software Engineering,3,21,10,35,66
+STU2024194,CS305,Computer Networks,3,21,16,37,74
+STU2024194,CS306,Cloud Computing,3,24,16,50,90
+STU2024195,CS301,Database Management Systems,4,17,11,36,64
+STU2024195,CS302,Data Structures & Algorithms,4,18,10,42,70
+STU2024195,CS303,Operating Systems,3,16,12,36,64
+STU2024195,CS304,Software Engineering,3,13,14,24,51
+STU2024195,CS305,Computer Networks,3,21,10,36,67
+STU2024195,CS306,Cloud Computing,3,22,15,33,70
+STU2024196,CS301,Database Management Systems,4,16,10,22,48
+STU2024196,CS302,Data Structures & Algorithms,4,17,12,33,62
+STU2024196,CS303,Operating Systems,3,22,14,31,67
+STU2024196,CS304,Software Engineering,3,18,14,40,72
+STU2024196,CS305,Computer Networks,3,19,11,25,55
+STU2024196,CS306,Cloud Computing,3,14,14,36,64
+STU2024197,CS301,Database Management Systems,4,20,16,40,76
+STU2024197,CS302,Data Structures & Algorithms,4,23,15,37,75
+STU2024197,CS303,Operating Systems,3,30,18,42,90
+STU2024197,CS304,Software Engineering,3,23,18,41,82
+STU2024197,CS305,Computer Networks,3,22,14,37,73
+STU2024197,CS306,Cloud Computing,3,12,15,34,61
+STU2024198,CS301,Database Management Systems,4,28,20,40,88
+STU2024198,CS302,Data Structures & Algorithms,4,27,14,49,90
+STU2024198,CS303,Operating Systems,3,28,19,45,92
+STU2024198,CS304,Software Engineering,3,28,20,43,91
+STU2024198,CS305,Computer Networks,3,27,15,39,81
+STU2024198,CS306,Cloud Computing,3,27,20,43,90
+STU2024199,CS301,Database Management Systems,4,17,14,24,55
+STU2024199,CS302,Data Structures & Algorithms,4,21,14,34,69
+STU2024199,CS303,Operating Systems,3,16,13,24,53
+STU2024199,CS304,Software Engineering,3,18,15,37,70
+STU2024199,CS305,Computer Networks,3,19,10,36,65
+STU2024199,CS306,Cloud Computing,3,19,6,37,62
+STU2024200,CS301,Database Management Systems,4,14,10,50,74
+STU2024200,CS302,Data Structures & Algorithms,4,19,15,29,63
+STU2024200,CS303,Operating Systems,3,13,13,32,58
+STU2024200,CS304,Software Engineering,3,19,13,35,67
+STU2024200,CS305,Computer Networks,3,19,9,36,64
+STU2024200,CS306,Cloud Computing,3,14,7,38,59
+STU2024201,CS301,Database Management Systems,4,20,16,46,82
+STU2024201,CS302,Data Structures & Algorithms,4,21,17,25,63
+STU2024201,CS303,Operating Systems,3,24,12,39,75
+STU2024201,CS304,Software Engineering,3,21,18,31,70
+STU2024201,CS305,Computer Networks,3,24,14,36,74
+STU2024201,CS306,Cloud Computing,3,21,12,37,70
+STU2024202,CS301,Database Management Systems,4,22,10,37,69
+STU2024202,CS302,Data Structures & Algorithms,4,22,8,34,64
+STU2024202,CS303,Operating Systems,3,18,11,42,71
+STU2024202,CS304,Software Engineering,3,18,11,34,63
+STU2024202,CS305,Computer Networks,3,22,13,41,76
+STU2024202,CS306,Cloud Computing,3,21,7,30,58
+STU2024203,CS301,Database Management Systems,4,21,18,35,74
+STU2024203,CS302,Data Structures & Algorithms,4,21,12,29,62
+STU2024203,CS303,Operating Systems,3,16,9,25,50
+STU2024203,CS304,Software Engineering,3,13,11,19,43
+STU2024203,CS305,Computer Networks,3,18,11,31,60
+STU2024203,CS306,Cloud Computing,3,16,20,38,74
+STU2024204,CS301,Database Management Systems,4,12,12,31,55
+STU2024204,CS302,Data Structures & Algorithms,4,19,7,28,54
+STU2024204,CS303,Operating Systems,3,17,8,20,45
+STU2024204,CS304,Software Engineering,3,20,10,29,59
+STU2024204,CS305,Computer Networks,3,12,6,21,39
+STU2024204,CS306,Cloud Computing,3,14,7,25,46
+STU2024205,CS301,Database Management Systems,4,10,7,26,43
+STU2024205,CS302,Data Structures & Algorithms,4,16,7,14,37
+STU2024205,CS303,Operating Systems,3,14,6,18,38
+STU2024205,CS304,Software Engineering,3,17,11,23,51
+STU2024205,CS305,Computer Networks,3,9,9,29,47
+STU2024205,CS306,Cloud Computing,3,12,12,30,54
+STU2024206,CS301,Database Management Systems,4,25,18,37,80
+STU2024206,CS302,Data Structures & Algorithms,4,26,20,31,77
+STU2024206,CS303,Operating Systems,3,30,20,42,92
+STU2024206,CS304,Software Engineering,3,29,18,50,97
+STU2024206,CS305,Computer Networks,3,30,14,49,93
+STU2024206,CS306,Cloud Computing,3,26,18,40,84
+STU2024207,CS301,Database Management Systems,4,28,20,50,98
+STU2024207,CS302,Data Structures & Algorithms,4,30,19,37,86
+STU2024207,CS303,Operating Systems,3,27,20,45,92
+STU2024207,CS304,Software Engineering,3,29,17,39,85
+STU2024207,CS305,Computer Networks,3,27,19,41,87
+STU2024207,CS306,Cloud Computing,3,26,15,50,91
+STU2024208,CS301,Database Management Systems,4,14,8,40,62
+STU2024208,CS302,Data Structures & Algorithms,4,19,13,17,49
+STU2024208,CS303,Operating Systems,3,15,15,33,63
+STU2024208,CS304,Software Engineering,3,18,14,42,74
+STU2024208,CS305,Computer Networks,3,18,12,33,63
+STU2024208,CS306,Cloud Computing,3,26,6,36,68
+STU2024209,CS301,Database Management Systems,4,22,10,30,62
+STU2024209,CS302,Data Structures & Algorithms,4,18,8,31,57
+STU2024209,CS303,Operating Systems,3,22,9,40,71
+STU2024209,CS304,Software Engineering,3,21,11,32,64
+STU2024209,CS305,Computer Networks,3,25,15,33,73
+STU2024209,CS306,Cloud Computing,3,19,13,29,61
+STU2024210,CS301,Database Management Systems,4,10,4,34,48
+STU2024210,CS302,Data Structures & Algorithms,4,7,4,16,27
+STU2024210,CS303,Operating Systems,3,15,7,11,33
+STU2024210,CS304,Software Engineering,3,15,9,22,46
+STU2024210,CS305,Computer Networks,3,13,14,33,60
+STU2024210,CS306,Cloud Computing,3,9,12,21,42
+STU2024211,CS301,Database Management Systems,4,15,14,44,73
+STU2024211,CS302,Data Structures & Algorithms,4,21,17,39,77
+STU2024211,CS303,Operating Systems,3,23,14,29,66
+STU2024211,CS304,Software Engineering,3,18,16,37,71
+STU2024211,CS305,Computer Networks,3,22,13,35,70
+STU2024211,CS306,Cloud Computing,3,25,14,28,67
+STU2024212,CS301,Database Management Systems,4,19,15,43,77
+STU2024212,CS302,Data Structures & Algorithms,4,18,16,39,73
+STU2024212,CS303,Operating Systems,3,23,18,41,82
+STU2024212,CS304,Software Engineering,3,28,12,40,80
+STU2024212,CS305,Computer Networks,3,23,12,45,80
+STU2024212,CS306,Cloud Computing,3,30,15,42,87
+STU2024213,CS301,Database Management Systems,4,20,12,40,72
+STU2024213,CS302,Data Structures & Algorithms,4,17,11,35,63
+STU2024213,CS303,Operating Systems,3,24,15,36,75
+STU2024213,CS304,Software Engineering,3,21,14,35,70
+STU2024213,CS305,Computer Networks,3,17,13,27,57
+STU2024213,CS306,Cloud Computing,3,21,12,50,83
+STU2024214,CS301,Database Management Systems,4,15,15,24,54
+STU2024214,CS302,Data Structures & Algorithms,4,18,12,33,63
+STU2024214,CS303,Operating Systems,3,22,11,31,64
+STU2024214,CS304,Software Engineering,3,20,13,34,67
+STU2024214,CS305,Computer Networks,3,21,15,36,72
+STU2024214,CS306,Cloud Computing,3,21,9,34,64
+STU2024215,CS301,Database Management Systems,4,25,13,43,81
+STU2024215,CS302,Data Structures & Algorithms,4,22,14,35,71
+STU2024215,CS303,Operating Systems,3,24,15,50,89
+STU2024215,CS304,Software Engineering,3,19,16,33,68
+STU2024215,CS305,Computer Networks,3,19,14,38,71
+STU2024215,CS306,Cloud Computing,3,30,14,30,74
+STU2024216,CS301,Database Management Systems,4,19,13,30,62
+STU2024216,CS302,Data Structures & Algorithms,4,17,15,27,59
+STU2024216,CS303,Operating Systems,3,20,11,39,70
+STU2024216,CS304,Software Engineering,3,27,10,23,60
+STU2024216,CS305,Computer Networks,3,21,14,37,72
+STU2024216,CS306,Cloud Computing,3,20,13,38,71
+STU2024217,CS301,Database Management Systems,4,22,16,44,82
+STU2024217,CS302,Data Structures & Algorithms,4,22,11,38,71
+STU2024217,CS303,Operating Systems,3,28,15,35,78
+STU2024217,CS304,Software Engineering,3,27,15,37,79
+STU2024217,CS305,Computer Networks,3,25,18,50,93
+STU2024217,CS306,Cloud Computing,3,27,19,37,83
+STU2024218,CS301,Database Management Systems,4,17,12,28,57
+STU2024218,CS302,Data Structures & Algorithms,4,14,9,19,42
+STU2024218,CS303,Operating Systems,3,21,10,25,56
+STU2024218,CS304,Software Engineering,3,13,18,19,50
+STU2024218,CS305,Computer Networks,3,14,11,30,55
+STU2024218,CS306,Cloud Computing,3,19,15,30,64
+STU2024219,CS301,Database Management Systems,4,16,12,25,53
+STU2024219,CS302,Data Structures & Algorithms,4,13,12,30,55
+STU2024219,CS303,Operating Systems,3,19,10,22,51
+STU2024219,CS304,Software Engineering,3,10,12,29,51
+STU2024219,CS305,Computer Networks,3,12,9,23,44
+STU2024219,CS306,Cloud Computing,3,11,8,19,38
+STU2024220,CS301,Database Management Systems,4,19,13,38,70
+STU2024220,CS302,Data Structures & Algorithms,4,16,15,27,58
+STU2024220,CS303,Operating Systems,3,14,14,39,67
+STU2024220,CS304,Software Engineering,3,26,9,35,70
+STU2024220,CS305,Computer Networks,3,17,14,21,52
+STU2024220,CS306,Cloud Computing,3,14,10,31,55
+STU2024221,CS301,Database Management Systems,4,13,15,25,53
+STU2024221,CS302,Data Structures & Algorithms,4,20,16,32,68
+STU2024221,CS303,Operating Systems,3,12,9,38,59
+STU2024221,CS304,Software Engineering,3,17,12,34,63
+STU2024221,CS305,Computer Networks,3,19,12,28,59
+STU2024221,CS306,Cloud Computing,3,16,14,33,63
+STU2024222,CS301,Database Management Systems,4,18,16,26,60
+STU2024222,CS302,Data Structures & Algorithms,4,19,11,30,60
+STU2024222,CS303,Operating Systems,3,14,12,30,56
+STU2024222,CS304,Software Engineering,3,21,13,24,58
+STU2024222,CS305,Computer Networks,3,22,13,33,68
+STU2024222,CS306,Cloud Computing,3,19,11,33,63
+STU2024223,CS301,Database Management Systems,4,19,13,33,65
+STU2024223,CS302,Data Structures & Algorithms,4,19,13,42,74
+STU2024223,CS303,Operating Systems,3,19,16,26,61
+STU2024223,CS304,Software Engineering,3,20,14,48,82
+STU2024223,CS305,Computer Networks,3,21,8,24,53
+STU2024223,CS306,Cloud Computing,3,22,16,39,77
+STU2024224,CS301,Database Management Systems,4,15,13,34,62
+STU2024224,CS302,Data Structures & Algorithms,4,21,14,29,64
+STU2024224,CS303,Operating Systems,3,20,9,44,73
+STU2024224,CS304,Software Engineering,3,20,12,45,77
+STU2024224,CS305,Computer Networks,3,17,10,28,55
+STU2024224,CS306,Cloud Computing,3,20,15,39,74
+STU2024225,CS301,Database Management Systems,4,26,20,50,96
+STU2024225,CS302,Data Structures & Algorithms,4,29,20,38,87
+STU2024225,CS303,Operating Systems,3,24,13,43,80
+STU2024225,CS304,Software Engineering,3,29,19,49,97
+STU2024225,CS305,Computer Networks,3,24,20,50,94
+STU2024225,CS306,Cloud Computing,3,30,14,50,94
+STU2024226,CS301,Database Management Systems,4,10,13,24,47
+STU2024226,CS302,Data Structures & Algorithms,4,18,8,22,48
+STU2024226,CS303,Operating Systems,3,12,12,21,45
+STU2024226,CS304,Software Engineering,3,17,9,12,38
+STU2024226,CS305,Computer Networks,3,13,6,25,44
+STU2024226,CS306,Cloud Computing,3,11,12,25,48
+STU2024227,CS301,Database Management Systems,4,17,11,33,61
+STU2024227,CS302,Data Structures & Algorithms,4,18,15,28,61
+STU2024227,CS303,Operating Systems,3,19,16,34,69
+STU2024227,CS304,Software Engineering,3,19,11,28,58
+STU2024227,CS305,Computer Networks,3,16,11,37,64
+STU2024227,CS306,Cloud Computing,3,18,9,44,71
+STU2024228,CS301,Database Management Systems,4,24,18,32,74
+STU2024228,CS302,Data Structures & Algorithms,4,20,11,34,65
+STU2024228,CS303,Operating Systems,3,21,16,43,80
+STU2024228,CS304,Software Engineering,3,19,8,36,63
+STU2024228,CS305,Computer Networks,3,22,15,34,71
+STU2024228,CS306,Cloud Computing,3,22,18,38,78
+STU2024229,CS301,Database Management Systems,4,17,15,44,76
+STU2024229,CS302,Data Structures & Algorithms,4,20,12,31,63
+STU2024229,CS303,Operating Systems,3,11,14,32,57
+STU2024229,CS304,Software Engineering,3,20,10,28,58
+STU2024229,CS305,Computer Networks,3,17,15,28,60
+STU2024229,CS306,Cloud Computing,3,25,13,23,61
+STU2024230,CS301,Database Management Systems,4,20,9,29,58
+STU2024230,CS302,Data Structures & Algorithms,4,22,10,16,48
+STU2024230,CS303,Operating Systems,3,19,12,33,64
+STU2024230,CS304,Software Engineering,3,22,15,34,71
+STU2024230,CS305,Computer Networks,3,23,8,36,67
+STU2024230,CS306,Cloud Computing,3,21,9,23,53
+STU2024231,CS301,Database Management Systems,4,20,11,27,58
+STU2024231,CS302,Data Structures & Algorithms,4,16,15,23,54
+STU2024231,CS303,Operating Systems,3,21,12,27,60
+STU2024231,CS304,Software Engineering,3,25,8,26,59
+STU2024231,CS305,Computer Networks,3,13,14,39,66
+STU2024231,CS306,Cloud Computing,3,22,14,27,63
+STU2024232,CS301,Database Management Systems,4,15,13,30,58
+STU2024232,CS302,Data Structures & Algorithms,4,20,12,22,54
+STU2024232,CS303,Operating Systems,3,19,15,31,65
+STU2024232,CS304,Software Engineering,3,21,9,31,61
+STU2024232,CS305,Computer Networks,3,16,14,31,61
+STU2024232,CS306,Cloud Computing,3,21,15,35,71
+STU2024233,CS301,Database Management Systems,4,18,8,31,57
+STU2024233,CS302,Data Structures & Algorithms,4,22,10,36,68
+STU2024233,CS303,Operating Systems,3,27,17,46,90
+STU2024233,CS304,Software Engineering,3,22,17,31,70
+STU2024233,CS305,Computer Networks,3,19,6,43,68
+STU2024233,CS306,Cloud Computing,3,26,12,34,72
+STU2024234,CS301,Database Management Systems,4,17,12,27,56
+STU2024234,CS302,Data Structures & Algorithms,4,16,10,35,61
+STU2024234,CS303,Operating Systems,3,18,12,20,50
+STU2024234,CS304,Software Engineering,3,16,14,28,58
+STU2024234,CS305,Computer Networks,3,19,16,35,70
+STU2024234,CS306,Cloud Computing,3,17,10,12,39
+STU2024235,CS301,Database Management Systems,4,16,14,43,73
+STU2024235,CS302,Data Structures & Algorithms,4,19,14,39,72
+STU2024235,CS303,Operating Systems,3,17,14,28,59
+STU2024235,CS304,Software Engineering,3,22,13,34,69
+STU2024235,CS305,Computer Networks,3,17,15,46,78
+STU2024235,CS306,Cloud Computing,3,16,12,34,62
+STU2024236,CS301,Database Management Systems,4,21,20,48,89
+STU2024236,CS302,Data Structures & Algorithms,4,26,15,40,81
+STU2024236,CS303,Operating Systems,3,23,18,33,74
+STU2024236,CS304,Software Engineering,3,21,18,39,78
+STU2024236,CS305,Computer Networks,3,28,13,39,80
+STU2024236,CS306,Cloud Computing,3,20,15,29,64
+STU2024237,CS301,Database Management Systems,4,26,12,26,64
+STU2024237,CS302,Data Structures & Algorithms,4,27,8,30,65
+STU2024237,CS303,Operating Systems,3,18,16,32,66
+STU2024237,CS304,Software Engineering,3,16,9,28,53
+STU2024237,CS305,Computer Networks,3,15,12,26,53
+STU2024237,CS306,Cloud Computing,3,13,15,27,55
+STU2024238,CS301,Database Management Systems,4,20,11,22,53
+STU2024238,CS302,Data Structures & Algorithms,4,12,9,29,50
+STU2024238,CS303,Operating Systems,3,14,9,25,48
+STU2024238,CS304,Software Engineering,3,13,9,11,33
+STU2024238,CS305,Computer Networks,3,18,10,20,48
+STU2024238,CS306,Cloud Computing,3,21,10,18,49
+STU2024239,CS301,Database Management Systems,4,25,10,37,72
+STU2024239,CS302,Data Structures & Algorithms,4,29,13,36,78
+STU2024239,CS303,Operating Systems,3,22,12,25,59
+STU2024239,CS304,Software Engineering,3,23,16,39,78
+STU2024239,CS305,Computer Networks,3,23,16,46,85
+STU2024239,CS306,Cloud Computing,3,23,14,38,75
+STU2024240,CS301,Database Management Systems,4,22,11,26,59
+STU2024240,CS302,Data Structures & Algorithms,4,24,14,39,77
+STU2024240,CS303,Operating Systems,3,22,12,37,71
+STU2024240,CS304,Software Engineering,3,18,19,29,66
+STU2024240,CS305,Computer Networks,3,22,12,41,75
+STU2024240,CS306,Cloud Computing,3,21,13,43,77
+STU2024241,CS301,Database Management Systems,4,22,13,35,70
+STU2024241,CS302,Data Structures & Algorithms,4,15,18,33,66
+STU2024241,CS303,Operating Systems,3,22,11,36,69
+STU2024241,CS304,Software Engineering,3,16,14,31,61
+STU2024241,CS305,Computer Networks,3,20,15,26,61
+STU2024241,CS306,Cloud Computing,3,18,14,47,79
+STU2024242,CS301,Database Management Systems,4,14,6,34,54
+STU2024242,CS302,Data Structures & Algorithms,4,20,12,32,64
+STU2024242,CS303,Operating Systems,3,29,12,36,77
+STU2024242,CS304,Software Engineering,3,17,14,31,62
+STU2024242,CS305,Computer Networks,3,18,18,40,76
+STU2024242,CS306,Cloud Computing,3,20,6,30,56
+STU2024243,CS301,Database Management Systems,4,21,20,43,84
+STU2024243,CS302,Data Structures & Algorithms,4,29,15,46,90
+STU2024243,CS303,Operating Systems,3,29,20,41,90
+STU2024243,CS304,Software Engineering,3,30,17,37,84
+STU2024243,CS305,Computer Networks,3,28,19,49,96
+STU2024243,CS306,Cloud Computing,3,30,18,47,95
+STU2024244,CS301,Database Management Systems,4,11,8,28,47
+STU2024244,CS302,Data Structures & Algorithms,4,11,6,12,29
+STU2024244,CS303,Operating Systems,3,18,8,45,71
+STU2024244,CS304,Software Engineering,3,12,7,22,41
+STU2024244,CS305,Computer Networks,3,16,9,30,55
+STU2024244,CS306,Cloud Computing,3,12,6,14,32
+STU2024245,CS301,Database Management Systems,4,9,4,14,27
+STU2024245,CS302,Data Structures & Algorithms,4,9,5,13,27
+STU2024245,CS303,Operating Systems,3,8,6,14,28
+STU2024245,CS304,Software Engineering,3,11,8,12,31
+STU2024245,CS305,Computer Networks,3,15,4,10,29
+STU2024245,CS306,Cloud Computing,3,12,5,20,37
+STU2024246,CS301,Database Management Systems,4,7,4,10,21
+STU2024246,CS302,Data Structures & Algorithms,4,9,6,21,36
+STU2024246,CS303,Operating Systems,3,6,4,20,30
+STU2024246,CS304,Software Engineering,3,13,4,24,41
+STU2024246,CS305,Computer Networks,3,10,9,16,35
+STU2024246,CS306,Cloud Computing,3,6,6,24,36
+STU2024247,CS301,Database Management Systems,4,18,10,35,63
+STU2024247,CS302,Data Structures & Algorithms,4,17,10,21,48
+STU2024247,CS303,Operating Systems,3,19,5,31,55
+STU2024247,CS304,Software Engineering,3,13,14,28,55
+STU2024247,CS305,Computer Networks,3,18,11,16,45
+STU2024247,CS306,Cloud Computing,3,13,12,28,53
+STU2024248,CS301,Database Management Systems,4,30,18,50,98
+STU2024248,CS302,Data Structures & Algorithms,4,20,20,50,90
+STU2024248,CS303,Operating Systems,3,21,19,42,82
+STU2024248,CS304,Software Engineering,3,20,18,47,85
+STU2024248,CS305,Computer Networks,3,23,20,31,74
+STU2024248,CS306,Cloud Computing,3,20,17,42,79
+STU2024249,CS301,Database Management Systems,4,15,17,23,55
+STU2024249,CS302,Data Structures & Algorithms,4,24,11,20,55
+STU2024249,CS303,Operating Systems,3,21,11,34,66
+STU2024249,CS304,Software Engineering,3,21,12,25,58
+STU2024249,CS305,Computer Networks,3,20,11,33,64
+STU2024249,CS306,Cloud Computing,3,10,12,24,46
+STU2024250,CS301,Database Management Systems,4,30,19,50,99
+STU2024250,CS302,Data Structures & Algorithms,4,25,15,45,85
+STU2024250,CS303,Operating Systems,3,28,17,49,94
+STU2024250,CS304,Software Engineering,3,28,15,48,91
+STU2024250,CS305,Computer Networks,3,30,18,50,98
+STU2024250,CS306,Cloud Computing,3,23,19,37,79
+STU2024251,CS301,Database Management Systems,4,14,6,33,53
+STU2024251,CS302,Data Structures & Algorithms,4,13,10,29,52
+STU2024251,CS303,Operating Systems,3,16,13,29,58
+STU2024251,CS304,Software Engineering,3,12,16,27,55
+STU2024251,CS305,Computer Networks,3,15,13,27,55
+STU2024251,CS306,Cloud Computing,3,16,17,24,57
+STU2024252,CS301,Database Management Systems,4,13,11,35,59
+STU2024252,CS302,Data Structures & Algorithms,4,16,8,32,56
+STU2024252,CS303,Operating Systems,3,21,7,37,65
+STU2024252,CS304,Software Engineering,3,21,15,39,75
+STU2024252,CS305,Computer Networks,3,26,11,32,69
+STU2024252,CS306,Cloud Computing,3,17,12,41,70
+STU2024253,CS301,Database Management Systems,4,15,14,25,54
+STU2024253,CS302,Data Structures & Algorithms,4,18,17,28,63
+STU2024253,CS303,Operating Systems,3,14,11,22,47
+STU2024253,CS304,Software Engineering,3,22,10,22,54
+STU2024253,CS305,Computer Networks,3,12,12,30,54
+STU2024253,CS306,Cloud Computing,3,13,11,14,38
+STU2024254,CS301,Database Management Systems,4,16,17,45,78
+STU2024254,CS302,Data Structures & Algorithms,4,22,17,36,75
+STU2024254,CS303,Operating Systems,3,20,13,33,66
+STU2024254,CS304,Software Engineering,3,16,14,35,65
+STU2024254,CS305,Computer Networks,3,23,14,34,71
+STU2024254,CS306,Cloud Computing,3,18,14,40,72
+STU2024255,CS301,Database Management Systems,4,11,11,20,42
+STU2024255,CS302,Data Structures & Algorithms,4,18,16,20,54
+STU2024255,CS303,Operating Systems,3,17,8,32,57
+STU2024255,CS304,Software Engineering,3,11,11,20,42
+STU2024255,CS305,Computer Networks,3,14,7,31,52
+STU2024255,CS306,Cloud Computing,3,12,11,23,46
+STU2024256,CS301,Database Management Systems,4,23,17,27,67
+STU2024256,CS302,Data Structures & Algorithms,4,15,14,29,58
+STU2024256,CS303,Operating Systems,3,25,13,27,65
+STU2024256,CS304,Software Engineering,3,16,16,29,61
+STU2024256,CS305,Computer Networks,3,20,15,30,65
+STU2024256,CS306,Cloud Computing,3,19,13,37,69
+STU2024257,CS301,Database Management Systems,4,28,12,33,73
+STU2024257,CS302,Data Structures & Algorithms,4,20,17,41,78
+STU2024257,CS303,Operating Systems,3,22,12,38,72
+STU2024257,CS304,Software Engineering,3,17,15,43,75
+STU2024257,CS305,Computer Networks,3,18,10,48,76
+STU2024257,CS306,Cloud Computing,3,20,18,37,75
+STU2024258,CS301,Database Management Systems,4,20,12,31,63
+STU2024258,CS302,Data Structures & Algorithms,4,15,17,38,70
+STU2024258,CS303,Operating Systems,3,22,12,21,55
+STU2024258,CS304,Software Engineering,3,25,12,27,64
+STU2024258,CS305,Computer Networks,3,21,16,32,69
+STU2024258,CS306,Cloud Computing,3,23,16,25,64
+STU2024259,CS301,Database Management Systems,4,16,10,25,51
+STU2024259,CS302,Data Structures & Algorithms,4,14,18,41,73
+STU2024259,CS303,Operating Systems,3,13,16,26,55
+STU2024259,CS304,Software Engineering,3,17,11,24,52
+STU2024259,CS305,Computer Networks,3,20,12,26,58
+STU2024259,CS306,Cloud Computing,3,13,9,18,40
+STU2024260,CS301,Database Management Systems,4,20,18,37,75
+STU2024260,CS302,Data Structures & Algorithms,4,19,9,36,64
+STU2024260,CS303,Operating Systems,3,23,11,35,69
+STU2024260,CS304,Software Engineering,3,19,13,17,49
+STU2024260,CS305,Computer Networks,3,19,16,29,64
+STU2024260,CS306,Cloud Computing,3,20,11,36,67
+STU2024261,CS301,Database Management Systems,4,21,14,21,56
+STU2024261,CS302,Data Structures & Algorithms,4,22,11,30,63
+STU2024261,CS303,Operating Systems,3,27,13,29,69
+STU2024261,CS304,Software Engineering,3,12,16,23,51
+STU2024261,CS305,Computer Networks,3,16,12,41,69
+STU2024261,CS306,Cloud Computing,3,21,12,34,67
+STU2024262,CS301,Database Management Systems,4,16,13,29,58
+STU2024262,CS302,Data Structures & Algorithms,4,14,10,30,54
+STU2024262,CS303,Operating Systems,3,20,11,21,52
+STU2024262,CS304,Software Engineering,3,18,12,31,61
+STU2024262,CS305,Computer Networks,3,20,14,25,59
+STU2024262,CS306,Cloud Computing,3,15,9,34,58
+STU2024263,CS301,Database Management Systems,4,22,19,38,79
+STU2024263,CS302,Data Structures & Algorithms,4,22,16,40,78
+STU2024263,CS303,Operating Systems,3,25,13,50,88
+STU2024263,CS304,Software Engineering,3,30,12,50,92
+STU2024263,CS305,Computer Networks,3,23,20,43,86
+STU2024263,CS306,Cloud Computing,3,26,17,50,93
+STU2024264,CS301,Database Management Systems,4,18,9,33,60
+STU2024264,CS302,Data Structures & Algorithms,4,15,9,33,57
+STU2024264,CS303,Operating Systems,3,13,6,21,40
+STU2024264,CS304,Software Engineering,3,17,14,26,57
+STU2024264,CS305,Computer Networks,3,19,6,22,47
+STU2024264,CS306,Cloud Computing,3,14,9,25,48
+STU2024265,CS301,Database Management Systems,4,22,15,39,76
+STU2024265,CS302,Data Structures & Algorithms,4,23,14,47,84
+STU2024265,CS303,Operating Systems,3,19,13,50,82
+STU2024265,CS304,Software Engineering,3,19,11,43,73
+STU2024265,CS305,Computer Networks,3,16,14,50,80
+STU2024265,CS306,Cloud Computing,3,18,9,29,56
+STU2024266,CS301,Database Management Systems,4,23,9,34,66
+STU2024266,CS302,Data Structures & Algorithms,4,22,15,39,76
+STU2024266,CS303,Operating Systems,3,27,19,39,85
+STU2024266,CS304,Software Engineering,3,27,17,40,84
+STU2024266,CS305,Computer Networks,3,27,16,50,93
+STU2024266,CS306,Cloud Computing,3,19,14,39,72
+STU2024267,CS301,Database Management Systems,4,16,14,26,56
+STU2024267,CS302,Data Structures & Algorithms,4,20,12,42,74
+STU2024267,CS303,Operating Systems,3,22,11,42,75
+STU2024267,CS304,Software Engineering,3,17,15,31,63
+STU2024267,CS305,Computer Networks,3,21,16,40,77
+STU2024267,CS306,Cloud Computing,3,26,14,39,79
+STU2024268,CS301,Database Management Systems,4,19,10,22,51
+STU2024268,CS302,Data Structures & Algorithms,4,23,13,29,65
+STU2024268,CS303,Operating Systems,3,14,10,39,63
+STU2024268,CS304,Software Engineering,3,19,10,34,63
+STU2024268,CS305,Computer Networks,3,15,16,39,70
+STU2024268,CS306,Cloud Computing,3,17,10,13,40
+STU2024269,CS301,Database Management Systems,4,15,10,11,36
+STU2024269,CS302,Data Structures & Algorithms,4,13,5,29,47
+STU2024269,CS303,Operating Systems,3,16,6,18,40
+STU2024269,CS304,Software Engineering,3,12,4,25,41
+STU2024269,CS305,Computer Networks,3,13,12,16,41
+STU2024269,CS306,Cloud Computing,3,12,5,17,34
+STU2024270,CS301,Database Management Systems,4,14,11,17,42
+STU2024270,CS302,Data Structures & Algorithms,4,18,7,22,47
+STU2024270,CS303,Operating Systems,3,17,8,25,50
+STU2024270,CS304,Software Engineering,3,14,10,10,34
+STU2024270,CS305,Computer Networks,3,9,12,32,53
+STU2024270,CS306,Cloud Computing,3,12,9,27,48
+STU2024271,CS301,Database Management Systems,4,22,11,41,74
+STU2024271,CS302,Data Structures & Algorithms,4,27,15,32,74
+STU2024271,CS303,Operating Systems,3,26,17,32,75
+STU2024271,CS304,Software Engineering,3,24,18,46,88
+STU2024271,CS305,Computer Networks,3,23,14,46,83
+STU2024271,CS306,Cloud Computing,3,19,16,29,64
+STU2024272,CS301,Database Management Systems,4,29,19,36,84
+STU2024272,CS302,Data Structures & Algorithms,4,23,16,36,75
+STU2024272,CS303,Operating Systems,3,30,16,23,69
+STU2024272,CS304,Software Engineering,3,25,15,40,80
+STU2024272,CS305,Computer Networks,3,23,18,48,89
+STU2024272,CS306,Cloud Computing,3,25,15,41,81
+STU2024273,CS301,Database Management Systems,4,18,15,27,60
+STU2024273,CS302,Data Structures & Algorithms,4,22,12,27,61
+STU2024273,CS303,Operating Systems,3,21,6,22,49
+STU2024273,CS304,Software Engineering,3,19,13,31,63
+STU2024273,CS305,Computer Networks,3,15,11,36,62
+STU2024273,CS306,Cloud Computing,3,22,13,41,76
+STU2024274,CS301,Database Management Systems,4,24,18,34,76
+STU2024274,CS302,Data Structures & Algorithms,4,26,14,46,86
+STU2024274,CS303,Operating Systems,3,21,16,46,83
+STU2024274,CS304,Software Engineering,3,21,15,45,81
+STU2024274,CS305,Computer Networks,3,21,11,50,82
+STU2024274,CS306,Cloud Computing,3,20,15,44,79
+STU2024275,CS301,Database Management Systems,4,16,7,40,63
+STU2024275,CS302,Data Structures & Algorithms,4,18,15,28,61
+STU2024275,CS303,Operating Systems,3,15,12,28,55
+STU2024275,CS304,Software Engineering,3,14,16,25,55
+STU2024275,CS305,Computer Networks,3,11,15,26,52
+STU2024275,CS306,Cloud Computing,3,15,6,41,62
+STU2024276,CS301,Database Management Systems,4,12,10,19,41
+STU2024276,CS302,Data Structures & Algorithms,4,15,11,31,57
+STU2024276,CS303,Operating Systems,3,11,16,29,56
+STU2024276,CS304,Software Engineering,3,14,13,40,67
+STU2024276,CS305,Computer Networks,3,10,9,10,29
+STU2024276,CS306,Cloud Computing,3,15,11,24,50
+STU2024277,CS301,Database Management Systems,4,12,13,26,51
+STU2024277,CS302,Data Structures & Algorithms,4,15,9,26,50
+STU2024277,CS303,Operating Systems,3,18,8,26,52
+STU2024277,CS304,Software Engineering,3,17,8,41,66
+STU2024277,CS305,Computer Networks,3,14,9,23,46
+STU2024277,CS306,Cloud Computing,3,23,13,23,59
+STU2024278,CS301,Database Management Systems,4,23,20,33,76
+STU2024278,CS302,Data Structures & Algorithms,4,29,16,43,88
+STU2024278,CS303,Operating Systems,3,27,14,47,88
+STU2024278,CS304,Software Engineering,3,16,14,35,65
+STU2024278,CS305,Computer Networks,3,21,16,44,81
+STU2024278,CS306,Cloud Computing,3,27,17,37,81
+STU2024279,CS301,Database Management Systems,4,19,13,34,66
+STU2024279,CS302,Data Structures & Algorithms,4,22,16,36,74
+STU2024279,CS303,Operating Systems,3,22,15,33,70
+STU2024279,CS304,Software Engineering,3,18,9,32,59
+STU2024279,CS305,Computer Networks,3,23,12,35,70
+STU2024279,CS306,Cloud Computing,3,23,16,29,68
+STU2024280,CS301,Database Management Systems,4,17,12,39,68
+STU2024280,CS302,Data Structures & Algorithms,4,20,15,41,76
+STU2024280,CS303,Operating Systems,3,29,15,47,91
+STU2024280,CS304,Software Engineering,3,29,20,42,91
+STU2024280,CS305,Computer Networks,3,18,17,47,82
+STU2024280,CS306,Cloud Computing,3,24,20,46,90
+STU2024281,CS301,Database Management Systems,4,20,14,31,65
+STU2024281,CS302,Data Structures & Algorithms,4,28,19,32,79
+STU2024281,CS303,Operating Systems,3,23,13,41,77
+STU2024281,CS304,Software Engineering,3,24,17,40,81
+STU2024281,CS305,Computer Networks,3,30,12,26,68
+STU2024281,CS306,Cloud Computing,3,21,10,28,59
+STU2024282,CS301,Database Management Systems,4,19,8,25,52
+STU2024282,CS302,Data Structures & Algorithms,4,17,5,11,33
+STU2024282,CS303,Operating Systems,3,17,12,40,69
+STU2024282,CS304,Software Engineering,3,16,13,25,54
+STU2024282,CS305,Computer Networks,3,17,15,13,45
+STU2024282,CS306,Cloud Computing,3,17,16,28,61
+STU2024283,CS301,Database Management Systems,4,23,20,50,93
+STU2024283,CS302,Data Structures & Algorithms,4,28,20,44,92
+STU2024283,CS303,Operating Systems,3,30,18,45,93
+STU2024283,CS304,Software Engineering,3,26,20,42,88
+STU2024283,CS305,Computer Networks,3,30,15,38,83
+STU2024283,CS306,Cloud Computing,3,29,17,42,88
+STU2024284,CS301,Database Management Systems,4,23,19,34,76
+STU2024284,CS302,Data Structures & Algorithms,4,21,9,50,80
+STU2024284,CS303,Operating Systems,3,21,15,34,70
+STU2024284,CS304,Software Engineering,3,26,15,31,72
+STU2024284,CS305,Computer Networks,3,25,12,34,71
+STU2024284,CS306,Cloud Computing,3,17,12,41,70
+STU2024285,CS301,Database Management Systems,4,9,9,25,43
+STU2024285,CS302,Data Structures & Algorithms,4,10,4,20,34
+STU2024285,CS303,Operating Systems,3,11,6,23,40
+STU2024285,CS304,Software Engineering,3,9,4,20,33
+STU2024285,CS305,Computer Networks,3,13,4,26,43
+STU2024285,CS306,Cloud Computing,3,6,6,18,30
+STU2024286,CS301,Database Management Systems,4,18,13,45,76
+STU2024286,CS302,Data Structures & Algorithms,4,14,8,24,46
+STU2024286,CS303,Operating Systems,3,17,6,29,52
+STU2024286,CS304,Software Engineering,3,23,12,27,62
+STU2024286,CS305,Computer Networks,3,15,14,24,53
+STU2024286,CS306,Cloud Computing,3,23,17,31,71
+STU2024287,CS301,Database Management Systems,4,21,15,25,61
+STU2024287,CS302,Data Structures & Algorithms,4,18,9,28,55
+STU2024287,CS303,Operating Systems,3,22,11,31,64
+STU2024287,CS304,Software Engineering,3,15,14,33,62
+STU2024287,CS305,Computer Networks,3,18,13,35,66
+STU2024287,CS306,Cloud Computing,3,17,9,45,71
+STU2024288,CS301,Database Management Systems,4,15,10,24,49
+STU2024288,CS302,Data Structures & Algorithms,4,14,11,19,44
+STU2024288,CS303,Operating Systems,3,20,11,32,63
+STU2024288,CS304,Software Engineering,3,16,10,31,57
+STU2024288,CS305,Computer Networks,3,14,10,23,47
+STU2024288,CS306,Cloud Computing,3,14,5,38,57
+STU2024289,CS301,Database Management Systems,4,23,11,30,64
+STU2024289,CS302,Data Structures & Algorithms,4,15,12,24,51
+STU2024289,CS303,Operating Systems,3,11,7,29,47
+STU2024289,CS304,Software Engineering,3,13,11,22,46
+STU2024289,CS305,Computer Networks,3,15,14,30,59
+STU2024289,CS306,Cloud Computing,3,17,14,32,63
+STU2024290,CS301,Database Management Systems,4,30,20,32,82
+STU2024290,CS302,Data Structures & Algorithms,4,29,12,49,90
+STU2024290,CS303,Operating Systems,3,25,19,35,79
+STU2024290,CS304,Software Engineering,3,30,13,39,82
+STU2024290,CS305,Computer Networks,3,23,12,44,79
+STU2024290,CS306,Cloud Computing,3,30,20,44,94
+STU2024291,CS301,Database Management Systems,4,23,16,41,80
+STU2024291,CS302,Data Structures & Algorithms,4,27,13,41,81
+STU2024291,CS303,Operating Systems,3,30,19,50,99
+STU2024291,CS304,Software Engineering,3,25,17,48,90
+STU2024291,CS305,Computer Networks,3,30,11,33,74
+STU2024291,CS306,Cloud Computing,3,29,15,37,81
+STU2024292,CS301,Database Management Systems,4,17,12,31,60
+STU2024292,CS302,Data Structures & Algorithms,4,18,8,23,49
+STU2024292,CS303,Operating Systems,3,17,8,25,50
+STU2024292,CS304,Software Engineering,3,16,12,13,41
+STU2024292,CS305,Computer Networks,3,17,9,29,55
+STU2024292,CS306,Cloud Computing,3,17,14,34,65
+STU2024293,CS301,Database Management Systems,4,25,18,43,86
+STU2024293,CS302,Data Structures & Algorithms,4,23,20,43,86
+STU2024293,CS303,Operating Systems,3,30,12,39,81
+STU2024293,CS304,Software Engineering,3,26,20,46,92
+STU2024293,CS305,Computer Networks,3,27,14,35,76
+STU2024293,CS306,Cloud Computing,3,27,13,39,79
+STU2024294,CS301,Database Management Systems,4,15,12,42,69
+STU2024294,CS302,Data Structures & Algorithms,4,21,16,27,64
+STU2024294,CS303,Operating Systems,3,25,13,37,75
+STU2024294,CS304,Software Engineering,3,22,11,30,63
+STU2024294,CS305,Computer Networks,3,25,16,44,85
+STU2024294,CS306,Cloud Computing,3,23,15,26,64
+STU2024295,CS301,Database Management Systems,4,16,13,33,62
+STU2024295,CS302,Data Structures & Algorithms,4,16,11,30,57
+STU2024295,CS303,Operating Systems,3,24,7,39,70
+STU2024295,CS304,Software Engineering,3,16,9,39,64
+STU2024295,CS305,Computer Networks,3,21,16,37,74
+STU2024295,CS306,Cloud Computing,3,25,14,31,70
+STU2024296,CS301,Database Management Systems,4,22,9,36,67
+STU2024296,CS302,Data Structures & Algorithms,4,24,13,47,84
+STU2024296,CS303,Operating Systems,3,17,17,40,74
+STU2024296,CS304,Software Engineering,3,16,20,35,71
+STU2024296,CS305,Computer Networks,3,19,10,34,63
+STU2024296,CS306,Cloud Computing,3,21,14,34,69
+STU2024297,CS301,Database Management Systems,4,19,15,46,80
+STU2024297,CS302,Data Structures & Algorithms,4,20,18,35,73
+STU2024297,CS303,Operating Systems,3,28,14,32,74
+STU2024297,CS304,Software Engineering,3,25,14,32,71
+STU2024297,CS305,Computer Networks,3,21,15,47,83
+STU2024297,CS306,Cloud Computing,3,16,15,42,73
+STU2024298,CS301,Database Management Systems,4,19,15,31,65
+STU2024298,CS302,Data Structures & Algorithms,4,19,12,44,75
+STU2024298,CS303,Operating Systems,3,10,15,35,60
+STU2024298,CS304,Software Engineering,3,15,15,38,68
+STU2024298,CS305,Computer Networks,3,23,6,44,73
+STU2024298,CS306,Cloud Computing,3,18,16,40,74
+STU2024299,CS301,Database Management Systems,4,13,10,29,52
+STU2024299,CS302,Data Structures & Algorithms,4,16,12,19,47
+STU2024299,CS303,Operating Systems,3,14,10,40,64
+STU2024299,CS304,Software Engineering,3,16,14,28,58
+STU2024299,CS305,Computer Networks,3,15,10,26,51
+STU2024299,CS306,Cloud Computing,3,18,14,30,62
+STU2024300,CS301,Database Management Systems,4,27,14,42,83
+STU2024300,CS302,Data Structures & Algorithms,4,27,11,50,88
+STU2024300,CS303,Operating Systems,3,24,11,43,78
+STU2024300,CS304,Software Engineering,3,25,16,48,89
+STU2024300,CS305,Computer Networks,3,27,17,45,89
+STU2024300,CS306,Cloud Computing,3,25,20,32,77
+STU2024301,CS301,Database Management Systems,4,21,18,26,65
+STU2024301,CS302,Data Structures & Algorithms,4,24,20,32,76
+STU2024301,CS303,Operating Systems,3,16,12,35,63
+STU2024301,CS304,Software Engineering,3,22,12,45,79
+STU2024301,CS305,Computer Networks,3,17,9,42,68
+STU2024301,CS306,Cloud Computing,3,13,13,50,76
+STU2024302,CS301,Database Management Systems,4,17,18,35,70
+STU2024302,CS302,Data Structures & Algorithms,4,22,11,42,75
+STU2024302,CS303,Operating Systems,3,19,14,27,60
+STU2024302,CS304,Software Engineering,3,17,15,31,63
+STU2024302,CS305,Computer Networks,3,17,11,38,66
+STU2024302,CS306,Cloud Computing,3,18,13,34,65
+STU2024303,CS301,Database Management Systems,4,14,13,20,47
+STU2024303,CS302,Data Structures & Algorithms,4,14,6,36,56
+STU2024303,CS303,Operating Systems,3,18,8,23,49
+STU2024303,CS304,Software Engineering,3,16,7,16,39
+STU2024303,CS305,Computer Networks,3,15,8,21,44
+STU2024303,CS306,Cloud Computing,3,9,4,22,35
+STU2024304,CS301,Database Management Systems,4,23,18,35,76
+STU2024304,CS302,Data Structures & Algorithms,4,28,20,40,88
+STU2024304,CS303,Operating Systems,3,28,13,47,88
+STU2024304,CS304,Software Engineering,3,27,18,40,85
+STU2024304,CS305,Computer Networks,3,14,14,36,64
+STU2024304,CS306,Cloud Computing,3,21,16,37,74
+STU2024305,CS301,Database Management Systems,4,15,12,31,58
+STU2024305,CS302,Data Structures & Algorithms,4,7,14,37,58
+STU2024305,CS303,Operating Systems,3,13,8,25,46
+STU2024305,CS304,Software Engineering,3,14,11,15,40
+STU2024305,CS305,Computer Networks,3,13,15,22,50
+STU2024305,CS306,Cloud Computing,3,20,12,16,48
+STU2024306,CS301,Database Management Systems,4,26,16,29,71
+STU2024306,CS302,Data Structures & Algorithms,4,21,20,43,84
+STU2024306,CS303,Operating Systems,3,30,19,40,89
+STU2024306,CS304,Software Engineering,3,24,15,27,66
+STU2024306,CS305,Computer Networks,3,23,18,34,75
+STU2024306,CS306,Cloud Computing,3,24,17,32,73
+STU2024307,CS301,Database Management Systems,4,15,12,27,54
+STU2024307,CS302,Data Structures & Algorithms,4,22,16,36,74
+STU2024307,CS303,Operating Systems,3,19,11,23,53
+STU2024307,CS304,Software Engineering,3,24,10,35,69
+STU2024307,CS305,Computer Networks,3,21,10,37,68
+STU2024307,CS306,Cloud Computing,3,20,17,27,64
+STU2024308,CS301,Database Management Systems,4,16,15,28,59
+STU2024308,CS302,Data Structures & Algorithms,4,16,11,27,54
+STU2024308,CS303,Operating Systems,3,17,11,22,50
+STU2024308,CS304,Software Engineering,3,12,9,27,48
+STU2024308,CS305,Computer Networks,3,13,10,27,50
+STU2024308,CS306,Cloud Computing,3,17,13,25,55
+STU2024309,CS301,Database Management Systems,4,16,13,20,49
+STU2024309,CS302,Data Structures & Algorithms,4,16,9,23,48
+STU2024309,CS303,Operating Systems,3,12,14,22,48
+STU2024309,CS304,Software Engineering,3,17,4,32,53
+STU2024309,CS305,Computer Networks,3,18,10,23,51
+STU2024309,CS306,Cloud Computing,3,16,16,13,45
+STU2024310,CS301,Database Management Systems,4,20,18,27,65
+STU2024310,CS302,Data Structures & Algorithms,4,25,14,31,70
+STU2024310,CS303,Operating Systems,3,24,11,39,74
+STU2024310,CS304,Software Engineering,3,19,17,33,69
+STU2024310,CS305,Computer Networks,3,22,16,34,72
+STU2024310,CS306,Cloud Computing,3,23,11,43,77
+STU2024311,CS301,Database Management Systems,4,30,17,50,97
+STU2024311,CS302,Data Structures & Algorithms,4,26,17,49,92
+STU2024311,CS303,Operating Systems,3,24,20,39,83
+STU2024311,CS304,Software Engineering,3,24,15,50,89
+STU2024311,CS305,Computer Networks,3,25,14,42,81
+STU2024311,CS306,Cloud Computing,3,27,15,38,80
+STU2024312,CS301,Database Management Systems,4,30,18,40,88
+STU2024312,CS302,Data Structures & Algorithms,4,30,19,50,99
+STU2024312,CS303,Operating Systems,3,21,19,50,90
+STU2024312,CS304,Software Engineering,3,27,18,50,95
+STU2024312,CS305,Computer Networks,3,27,18,46,91
+STU2024312,CS306,Cloud Computing,3,27,20,50,97
+STU2024313,CS301,Database Management Systems,4,18,12,32,62
+STU2024313,CS302,Data Structures & Algorithms,4,28,6,34,68
+STU2024313,CS303,Operating Systems,3,26,14,40,80
+STU2024313,CS304,Software Engineering,3,21,12,21,54
+STU2024313,CS305,Computer Networks,3,22,12,30,64
+STU2024313,CS306,Cloud Computing,3,19,19,50,88
+STU2024314,CS301,Database Management Systems,4,13,16,41,70
+STU2024314,CS302,Data Structures & Algorithms,4,16,14,38,68
+STU2024314,CS303,Operating Systems,3,21,11,42,74
+STU2024314,CS304,Software Engineering,3,20,10,22,52
+STU2024314,CS305,Computer Networks,3,25,15,36,76
+STU2024314,CS306,Cloud Computing,3,19,12,28,59
+STU2024315,CS301,Database Management Systems,4,21,16,37,74
+STU2024315,CS302,Data Structures & Algorithms,4,20,12,24,56
+STU2024315,CS303,Operating Systems,3,20,17,33,70
+STU2024315,CS304,Software Engineering,3,24,8,23,55
+STU2024315,CS305,Computer Networks,3,21,13,39,73
+STU2024315,CS306,Cloud Computing,3,18,9,29,56
+STU2024316,CS301,Database Management Systems,4,12,5,30,47
+STU2024316,CS302,Data Structures & Algorithms,4,12,6,23,41
+STU2024316,CS303,Operating Systems,3,11,13,18,42
+STU2024316,CS304,Software Engineering,3,9,4,23,36
+STU2024316,CS305,Computer Networks,3,12,5,31,48
+STU2024316,CS306,Cloud Computing,3,16,9,32,57
+STU2024317,CS301,Database Management Systems,4,20,17,33,70
+STU2024317,CS302,Data Structures & Algorithms,4,22,19,34,75
+STU2024317,CS303,Operating Systems,3,18,12,45,75
+STU2024317,CS304,Software Engineering,3,23,15,35,73
+STU2024317,CS305,Computer Networks,3,24,13,40,77
+STU2024317,CS306,Cloud Computing,3,20,12,34,66
+STU2024318,CS301,Database Management Systems,4,23,9,32,64
+STU2024318,CS302,Data Structures & Algorithms,4,23,8,33,64
+STU2024318,CS303,Operating Systems,3,16,11,26,53
+STU2024318,CS304,Software Engineering,3,16,20,36,72
+STU2024318,CS305,Computer Networks,3,22,13,20,55
+STU2024318,CS306,Cloud Computing,3,20,15,25,60
+STU2024319,CS301,Database Management Systems,4,29,11,27,67
+STU2024319,CS302,Data Structures & Algorithms,4,24,15,40,79
+STU2024319,CS303,Operating Systems,3,27,14,28,69
+STU2024319,CS304,Software Engineering,3,30,13,33,76
+STU2024319,CS305,Computer Networks,3,27,15,40,82
+STU2024319,CS306,Cloud Computing,3,25,19,38,82
+STU2024320,CS301,Database Management Systems,4,24,19,50,93
+STU2024320,CS302,Data Structures & Algorithms,4,28,14,41,83
+STU2024320,CS303,Operating Systems,3,26,17,49,92
+STU2024320,CS304,Software Engineering,3,20,18,42,80
+STU2024320,CS305,Computer Networks,3,24,15,43,82
+STU2024320,CS306,Cloud Computing,3,15,15,38,68
+STU2024321,CS301,Database Management Systems,4,21,16,36,73
+STU2024321,CS302,Data Structures & Algorithms,4,22,16,33,71
+STU2024321,CS303,Operating Systems,3,27,14,41,82
+STU2024321,CS304,Software Engineering,3,27,17,28,72
+STU2024321,CS305,Computer Networks,3,24,17,43,84
+STU2024321,CS306,Cloud Computing,3,19,13,44,76
+STU2024322,CS301,Database Management Systems,4,18,7,27,52
+STU2024322,CS302,Data Structures & Algorithms,4,18,15,33,66
+STU2024322,CS303,Operating Systems,3,14,14,26,54
+STU2024322,CS304,Software Engineering,3,13,10,38,61
+STU2024322,CS305,Computer Networks,3,17,11,39,67
+STU2024322,CS306,Cloud Computing,3,12,7,18,37
+STU2024323,CS301,Database Management Systems,4,22,9,50,81
+STU2024323,CS302,Data Structures & Algorithms,4,23,15,40,78
+STU2024323,CS303,Operating Systems,3,24,14,32,70
+STU2024323,CS304,Software Engineering,3,23,15,31,69
+STU2024323,CS305,Computer Networks,3,26,15,41,82
+STU2024323,CS306,Cloud Computing,3,26,14,38,78
+STU2024324,CS301,Database Management Systems,4,19,12,48,79
+STU2024324,CS302,Data Structures & Algorithms,4,26,12,43,81
+STU2024324,CS303,Operating Systems,3,28,15,50,93
+STU2024324,CS304,Software Engineering,3,18,17,47,82
+STU2024324,CS305,Computer Networks,3,26,15,37,78
+STU2024324,CS306,Cloud Computing,3,25,18,43,86
+STU2024325,CS301,Database Management Systems,4,25,20,42,87
+STU2024325,CS302,Data Structures & Algorithms,4,24,16,37,77
+STU2024325,CS303,Operating Systems,3,24,19,42,85
+STU2024325,CS304,Software Engineering,3,22,13,38,73
+STU2024325,CS305,Computer Networks,3,25,19,32,76
+STU2024325,CS306,Cloud Computing,3,23,16,29,68
+STU2024326,CS301,Database Management Systems,4,18,16,38,72
+STU2024326,CS302,Data Structures & Algorithms,4,10,12,27,49
+STU2024326,CS303,Operating Systems,3,17,10,28,55
+STU2024326,CS304,Software Engineering,3,17,9,22,48
+STU2024326,CS305,Computer Networks,3,15,11,32,58
+STU2024326,CS306,Cloud Computing,3,19,9,30,58
+STU2024327,CS301,Database Management Systems,4,23,18,44,85
+STU2024327,CS302,Data Structures & Algorithms,4,23,16,35,74
+STU2024327,CS303,Operating Systems,3,26,16,38,80
+STU2024327,CS304,Software Engineering,3,23,16,37,76
+STU2024327,CS305,Computer Networks,3,26,15,50,91
+STU2024327,CS306,Cloud Computing,3,29,13,41,83
+STU2024328,CS301,Database Management Systems,4,14,9,21,44
+STU2024328,CS302,Data Structures & Algorithms,4,14,4,32,50
+STU2024328,CS303,Operating Systems,3,24,12,20,56
+STU2024328,CS304,Software Engineering,3,15,10,22,47
+STU2024328,CS305,Computer Networks,3,20,14,21,55
+STU2024328,CS306,Cloud Computing,3,19,16,41,76
+STU2024329,CS301,Database Management Systems,4,27,20,39,86
+STU2024329,CS302,Data Structures & Algorithms,4,28,20,48,96
+STU2024329,CS303,Operating Systems,3,29,20,50,99
+STU2024329,CS304,Software Engineering,3,23,20,46,89
+STU2024329,CS305,Computer Networks,3,29,20,40,89
+STU2024329,CS306,Cloud Computing,3,25,13,44,82
+STU2024330,CS301,Database Management Systems,4,27,14,50,91
+STU2024330,CS302,Data Structures & Algorithms,4,25,17,41,83
+STU2024330,CS303,Operating Systems,3,28,19,45,92
+STU2024330,CS304,Software Engineering,3,27,16,46,89
+STU2024330,CS305,Computer Networks,3,24,17,41,82
+STU2024330,CS306,Cloud Computing,3,24,15,46,85
+STU2024331,CS301,Database Management Systems,4,23,17,45,85
+STU2024331,CS302,Data Structures & Algorithms,4,21,18,50,89
+STU2024331,CS303,Operating Systems,3,25,20,41,86
+STU2024331,CS304,Software Engineering,3,28,11,50,89
+STU2024331,CS305,Computer Networks,3,30,16,30,76
+STU2024331,CS306,Cloud Computing,3,26,13,46,85
+STU2024332,CS301,Database Management Systems,4,17,17,35,69
+STU2024332,CS302,Data Structures & Algorithms,4,17,18,50,85
+STU2024332,CS303,Operating Systems,3,21,20,37,78
+STU2024332,CS304,Software Engineering,3,20,12,47,79
+STU2024332,CS305,Computer Networks,3,19,16,33,68
+STU2024332,CS306,Cloud Computing,3,20,17,34,71
+STU2024333,CS301,Database Management Systems,4,18,13,24,55
+STU2024333,CS302,Data Structures & Algorithms,4,21,12,20,53
+STU2024333,CS303,Operating Systems,3,15,11,30,56
+STU2024333,CS304,Software Engineering,3,24,13,25,62
+STU2024333,CS305,Computer Networks,3,19,11,33,63
+STU2024333,CS306,Cloud Computing,3,20,15,31,66
+STU2024334,CS301,Database Management Systems,4,30,20,45,95
+STU2024334,CS302,Data Structures & Algorithms,4,25,17,50,92
+STU2024334,CS303,Operating Systems,3,30,19,46,95
+STU2024334,CS304,Software Engineering,3,30,17,50,97
+STU2024334,CS305,Computer Networks,3,26,19,44,89
+STU2024334,CS306,Cloud Computing,3,27,17,50,94
+STU2024335,CS301,Database Management Systems,4,11,8,10,29
+STU2024335,CS302,Data Structures & Algorithms,4,16,8,29,53
+STU2024335,CS303,Operating Systems,3,12,11,26,49
+STU2024335,CS304,Software Engineering,3,22,15,33,70
+STU2024335,CS305,Computer Networks,3,16,17,18,51
+STU2024335,CS306,Cloud Computing,3,12,11,43,66
+STU2024336,CS301,Database Management Systems,4,17,11,24,52
+STU2024336,CS302,Data Structures & Algorithms,4,19,10,24,53
+STU2024336,CS303,Operating Systems,3,18,11,29,58
+STU2024336,CS304,Software Engineering,3,21,13,30,64
+STU2024336,CS305,Computer Networks,3,20,10,33,63
+STU2024336,CS306,Cloud Computing,3,20,8,39,67
+STU2024337,CS301,Database Management Systems,4,19,13,23,55
+STU2024337,CS302,Data Structures & Algorithms,4,14,5,28,47
+STU2024337,CS303,Operating Systems,3,16,14,30,60
+STU2024337,CS304,Software Engineering,3,20,9,35,64
+STU2024337,CS305,Computer Networks,3,15,13,18,46
+STU2024337,CS306,Cloud Computing,3,17,5,26,48
+STU2024338,CS301,Database Management Systems,4,22,20,44,86
+STU2024338,CS302,Data Structures & Algorithms,4,25,16,38,79
+STU2024338,CS303,Operating Systems,3,14,12,33,59
+STU2024338,CS304,Software Engineering,3,16,11,24,51
+STU2024338,CS305,Computer Networks,3,22,17,44,83
+STU2024338,CS306,Cloud Computing,3,23,12,24,59
+STU2024339,CS301,Database Management Systems,4,12,8,29,49
+STU2024339,CS302,Data Structures & Algorithms,4,9,9,21,39
+STU2024339,CS303,Operating Systems,3,11,11,27,49
+STU2024339,CS304,Software Engineering,3,9,8,23,40
+STU2024339,CS305,Computer Networks,3,12,10,23,45
+STU2024339,CS306,Cloud Computing,3,18,4,20,42
+STU2024340,CS301,Database Management Systems,4,11,9,34,54
+STU2024340,CS302,Data Structures & Algorithms,4,16,12,38,66
+STU2024340,CS303,Operating Systems,3,17,9,30,56
+STU2024340,CS304,Software Engineering,3,14,9,17,40
+STU2024340,CS305,Computer Networks,3,19,9,28,56
+STU2024340,CS306,Cloud Computing,3,13,12,22,47
+STU2024341,CS301,Database Management Systems,4,25,15,28,68
+STU2024341,CS302,Data Structures & Algorithms,4,19,11,41,71
+STU2024341,CS303,Operating Systems,3,20,11,29,60
+STU2024341,CS304,Software Engineering,3,23,17,42,82
+STU2024341,CS305,Computer Networks,3,22,12,11,45
+STU2024341,CS306,Cloud Computing,3,20,13,33,66
+STU2024342,CS301,Database Management Systems,4,22,12,33,67
+STU2024342,CS302,Data Structures & Algorithms,4,20,14,40,74
+STU2024342,CS303,Operating Systems,3,22,19,48,89
+STU2024342,CS304,Software Engineering,3,20,4,42,66
+STU2024342,CS305,Computer Networks,3,18,11,31,60
+STU2024342,CS306,Cloud Computing,3,19,15,24,58
+STU2024343,CS301,Database Management Systems,4,14,11,36,61
+STU2024343,CS302,Data Structures & Algorithms,4,9,9,17,35
+STU2024343,CS303,Operating Systems,3,10,13,29,52
+STU2024343,CS304,Software Engineering,3,17,13,23,53
+STU2024343,CS305,Computer Networks,3,14,16,24,54
+STU2024343,CS306,Cloud Computing,3,18,10,14,42
+STU2024344,CS301,Database Management Systems,4,16,5,21,42
+STU2024344,CS302,Data Structures & Algorithms,4,11,7,28,46
+STU2024344,CS303,Operating Systems,3,9,4,19,32
+STU2024344,CS304,Software Engineering,3,10,17,24,51
+STU2024344,CS305,Computer Networks,3,10,4,10,24
+STU2024344,CS306,Cloud Computing,3,8,8,28,44
+STU2024345,CS301,Database Management Systems,4,24,16,27,67
+STU2024345,CS302,Data Structures & Algorithms,4,24,19,34,77
+STU2024345,CS303,Operating Systems,3,22,18,32,72
+STU2024345,CS304,Software Engineering,3,28,15,39,82
+STU2024345,CS305,Computer Networks,3,21,17,50,88
+STU2024345,CS306,Cloud Computing,3,27,14,49,90
+STU2024346,CS301,Database Management Systems,4,19,9,27,55
+STU2024346,CS302,Data Structures & Algorithms,4,12,12,46,70
+STU2024346,CS303,Operating Systems,3,21,18,37,76
+STU2024346,CS304,Software Engineering,3,22,18,34,74
+STU2024346,CS305,Computer Networks,3,18,15,41,74
+STU2024346,CS306,Cloud Computing,3,17,10,32,59
+STU2024347,CS301,Database Management Systems,4,21,20,41,82
+STU2024347,CS302,Data Structures & Algorithms,4,21,18,44,83
+STU2024347,CS303,Operating Systems,3,23,18,34,75
+STU2024347,CS304,Software Engineering,3,22,10,31,63
+STU2024347,CS305,Computer Networks,3,29,20,40,89
+STU2024347,CS306,Cloud Computing,3,29,15,38,82
+STU2024348,CS301,Database Management Systems,4,23,14,28,65
+STU2024348,CS302,Data Structures & Algorithms,4,16,14,33,63
+STU2024348,CS303,Operating Systems,3,20,13,50,83
+STU2024348,CS304,Software Engineering,3,16,8,36,60
+STU2024348,CS305,Computer Networks,3,19,14,38,71
+STU2024348,CS306,Cloud Computing,3,24,9,30,63
+STU2024349,CS301,Database Management Systems,4,20,13,41,74
+STU2024349,CS302,Data Structures & Algorithms,4,23,11,34,68
+STU2024349,CS303,Operating Systems,3,25,15,40,80
+STU2024349,CS304,Software Engineering,3,23,19,38,80
+STU2024349,CS305,Computer Networks,3,20,12,38,70
+STU2024349,CS306,Cloud Computing,3,14,14,35,63
+STU2024350,CS301,Database Management Systems,4,14,13,25,52
+STU2024350,CS302,Data Structures & Algorithms,4,10,14,26,50
+STU2024350,CS303,Operating Systems,3,12,6,27,45
+STU2024350,CS304,Software Engineering,3,14,14,22,50
+STU2024350,CS305,Computer Networks,3,11,12,30,53
+STU2024350,CS306,Cloud Computing,3,15,11,24,50
+STU2024351,CS301,Database Management Systems,4,27,9,31,67
+STU2024351,CS302,Data Structures & Algorithms,4,21,13,42,76
+STU2024351,CS303,Operating Systems,3,17,14,31,62
+STU2024351,CS304,Software Engineering,3,22,14,36,72
+STU2024351,CS305,Computer Networks,3,19,12,37,68
+STU2024351,CS306,Cloud Computing,3,24,12,29,65
+STU2024352,CS301,Database Management Systems,4,20,15,34,69
+STU2024352,CS302,Data Structures & Algorithms,4,25,14,39,78
+STU2024352,CS303,Operating Systems,3,23,15,38,76
+STU2024352,CS304,Software Engineering,3,24,13,47,84
+STU2024352,CS305,Computer Networks,3,22,11,39,72
+STU2024352,CS306,Cloud Computing,3,20,17,50,87
+STU2024353,CS301,Database Management Systems,4,13,13,35,61
+STU2024353,CS302,Data Structures & Algorithms,4,17,8,38,63
+STU2024353,CS303,Operating Systems,3,14,5,31,50
+STU2024353,CS304,Software Engineering,3,13,14,26,53
+STU2024353,CS305,Computer Networks,3,19,15,20,54
+STU2024353,CS306,Cloud Computing,3,15,11,38,64
+STU2024354,CS301,Database Management Systems,4,24,7,27,58
+STU2024354,CS302,Data Structures & Algorithms,4,17,17,20,54
+STU2024354,CS303,Operating Systems,3,23,13,32,68
+STU2024354,CS304,Software Engineering,3,14,13,24,51
+STU2024354,CS305,Computer Networks,3,21,9,28,58
+STU2024354,CS306,Cloud Computing,3,15,8,34,57
+STU2024355,CS301,Database Management Systems,4,28,14,28,70
+STU2024355,CS302,Data Structures & Algorithms,4,21,18,32,71
+STU2024355,CS303,Operating Systems,3,20,16,37,73
+STU2024355,CS304,Software Engineering,3,24,15,40,79
+STU2024355,CS305,Computer Networks,3,21,15,31,67
+STU2024355,CS306,Cloud Computing,3,26,13,45,84
+STU2024356,CS301,Database Management Systems,4,18,13,38,69
+STU2024356,CS302,Data Structures & Algorithms,4,17,10,22,49
+STU2024356,CS303,Operating Systems,3,20,16,40,76
+STU2024356,CS304,Software Engineering,3,21,14,43,78
+STU2024356,CS305,Computer Networks,3,20,14,30,64
+STU2024356,CS306,Cloud Computing,3,15,11,32,58
+STU2024357,CS301,Database Management Systems,4,16,11,37,64
+STU2024357,CS302,Data Structures & Algorithms,4,20,16,35,71
+STU2024357,CS303,Operating Systems,3,19,19,33,71
+STU2024357,CS304,Software Engineering,3,24,12,39,75
+STU2024357,CS305,Computer Networks,3,23,14,19,56
+STU2024357,CS306,Cloud Computing,3,20,17,37,74
+STU2024358,CS301,Database Management Systems,4,21,15,37,73
+STU2024358,CS302,Data Structures & Algorithms,4,19,8,39,66
+STU2024358,CS303,Operating Systems,3,22,13,26,61
+STU2024358,CS304,Software Engineering,3,24,14,40,78
+STU2024358,CS305,Computer Networks,3,28,8,32,68
+STU2024358,CS306,Cloud Computing,3,21,18,26,65
+STU2024359,CS301,Database Management Systems,4,25,19,45,89
+STU2024359,CS302,Data Structures & Algorithms,4,26,20,50,96
+STU2024359,CS303,Operating Systems,3,30,20,38,88
+STU2024359,CS304,Software Engineering,3,30,11,42,83
+STU2024359,CS305,Computer Networks,3,27,20,48,95
+STU2024359,CS306,Cloud Computing,3,27,18,41,86
+STU2024360,CS301,Database Management Systems,4,13,12,30,55
+STU2024360,CS302,Data Structures & Algorithms,4,14,8,29,51
+STU2024360,CS303,Operating Systems,3,16,7,14,37
+STU2024360,CS304,Software Engineering,3,13,13,30,56
+STU2024360,CS305,Computer Networks,3,10,6,31,47
+STU2024360,CS306,Cloud Computing,3,10,10,19,39
+STU2024361,CS301,Database Management Systems,4,20,17,46,83
+STU2024361,CS302,Data Structures & Algorithms,4,23,15,48,86
+STU2024361,CS303,Operating Systems,3,28,17,50,95
+STU2024361,CS304,Software Engineering,3,23,17,50,90
+STU2024361,CS305,Computer Networks,3,27,18,50,95
+STU2024361,CS306,Cloud Computing,3,22,20,50,92
+STU2024362,CS301,Database Management Systems,4,22,17,31,70
+STU2024362,CS302,Data Structures & Algorithms,4,22,11,37,70
+STU2024362,CS303,Operating Systems,3,19,13,34,66
+STU2024362,CS304,Software Engineering,3,13,9,32,54
+STU2024362,CS305,Computer Networks,3,13,15,37,65
+STU2024362,CS306,Cloud Computing,3,20,9,40,69
+STU2024363,CS301,Database Management Systems,4,28,20,50,98
+STU2024363,CS302,Data Structures & Algorithms,4,24,19,40,83
+STU2024363,CS303,Operating Systems,3,30,17,38,85
+STU2024363,CS304,Software Engineering,3,30,20,50,100
+STU2024363,CS305,Computer Networks,3,29,20,50,99
+STU2024363,CS306,Cloud Computing,3,26,18,45,89
+STU2024364,CS301,Database Management Systems,4,17,8,23,48
+STU2024364,CS302,Data Structures & Algorithms,4,16,11,27,54
+STU2024364,CS303,Operating Systems,3,15,9,46,70
+STU2024364,CS304,Software Engineering,3,18,11,24,53
+STU2024364,CS305,Computer Networks,3,14,9,27,50
+STU2024364,CS306,Cloud Computing,3,9,5,21,35
+STU2024365,CS301,Database Management Systems,4,21,16,48,85
+STU2024365,CS302,Data Structures & Algorithms,4,19,13,33,65
+STU2024365,CS303,Operating Systems,3,15,13,41,69
+STU2024365,CS304,Software Engineering,3,22,15,33,70
+STU2024365,CS305,Computer Networks,3,19,17,32,68
+STU2024365,CS306,Cloud Computing,3,22,14,44,80
+STU2024366,CS301,Database Management Systems,4,27,16,41,84
+STU2024366,CS302,Data Structures & Algorithms,4,26,15,50,91
+STU2024366,CS303,Operating Systems,3,21,18,50,89
+STU2024366,CS304,Software Engineering,3,20,15,48,83
+STU2024366,CS305,Computer Networks,3,28,15,36,79
+STU2024366,CS306,Cloud Computing,3,27,19,33,79
+STU2024367,CS301,Database Management Systems,4,8,9,25,42
+STU2024367,CS302,Data Structures & Algorithms,4,14,6,13,33
+STU2024367,CS303,Operating Systems,3,13,12,33,58
+STU2024367,CS304,Software Engineering,3,19,7,18,44
+STU2024367,CS305,Computer Networks,3,16,12,28,56
+STU2024367,CS306,Cloud Computing,3,8,7,25,40
+STU2024368,CS301,Database Management Systems,4,23,15,35,73
+STU2024368,CS302,Data Structures & Algorithms,4,22,16,39,77
+STU2024368,CS303,Operating Systems,3,23,18,39,80
+STU2024368,CS304,Software Engineering,3,20,17,28,65
+STU2024368,CS305,Computer Networks,3,18,15,40,73
+STU2024368,CS306,Cloud Computing,3,18,13,33,64
+STU2024369,CS301,Database Management Systems,4,22,13,25,60
+STU2024369,CS302,Data Structures & Algorithms,4,20,12,28,60
+STU2024369,CS303,Operating Systems,3,19,10,28,57
+STU2024369,CS304,Software Engineering,3,18,10,34,62
+STU2024369,CS305,Computer Networks,3,24,10,19,53
+STU2024369,CS306,Cloud Computing,3,11,11,26,48
+STU2024370,CS301,Database Management Systems,4,19,9,38,66
+STU2024370,CS302,Data Structures & Algorithms,4,25,14,29,68
+STU2024370,CS303,Operating Systems,3,21,10,42,73
+STU2024370,CS304,Software Engineering,3,21,9,33,63
+STU2024370,CS305,Computer Networks,3,22,13,33,68
+STU2024370,CS306,Cloud Computing,3,17,15,31,63
+STU2024371,CS301,Database Management Systems,4,12,7,18,37
+STU2024371,CS302,Data Structures & Algorithms,4,10,6,22,38
+STU2024371,CS303,Operating Systems,3,8,4,11,23
+STU2024371,CS304,Software Engineering,3,17,9,20,46
+STU2024371,CS305,Computer Networks,3,7,9,18,34
+STU2024371,CS306,Cloud Computing,3,12,4,19,35
+STU2024372,CS301,Database Management Systems,4,15,10,29,54
+STU2024372,CS302,Data Structures & Algorithms,4,19,11,33,63
+STU2024372,CS303,Operating Systems,3,24,10,19,53
+STU2024372,CS304,Software Engineering,3,21,17,33,71
+STU2024372,CS305,Computer Networks,3,15,12,23,50
+STU2024372,CS306,Cloud Computing,3,20,8,29,57
+STU2024373,CS301,Database Management Systems,4,18,10,20,48
+STU2024373,CS302,Data Structures & Algorithms,4,23,12,25,60
+STU2024373,CS303,Operating Systems,3,20,15,26,61
+STU2024373,CS304,Software Engineering,3,17,8,26,51
+STU2024373,CS305,Computer Networks,3,15,11,29,55
+STU2024373,CS306,Cloud Computing,3,17,11,19,47
+STU2024374,CS301,Database Management Systems,4,19,10,30,59
+STU2024374,CS302,Data Structures & Algorithms,4,16,11,25,52
+STU2024374,CS303,Operating Systems,3,18,6,25,49
+STU2024374,CS304,Software Engineering,3,17,12,37,66
+STU2024374,CS305,Computer Networks,3,15,15,23,53
+STU2024374,CS306,Cloud Computing,3,20,13,21,54
+STU2024375,CS301,Database Management Systems,4,21,16,34,71
+STU2024375,CS302,Data Structures & Algorithms,4,27,12,32,71
+STU2024375,CS303,Operating Systems,3,26,13,46,85
+STU2024375,CS304,Software Engineering,3,24,14,24,62
+STU2024375,CS305,Computer Networks,3,21,14,43,78
+STU2024375,CS306,Cloud Computing,3,26,12,41,79
+STU2024376,CS301,Database Management Systems,4,22,18,41,81
+STU2024376,CS302,Data Structures & Algorithms,4,27,16,30,73
+STU2024376,CS303,Operating Systems,3,15,16,37,68
+STU2024376,CS304,Software Engineering,3,20,10,34,64
+STU2024376,CS305,Computer Networks,3,22,17,40,79
+STU2024376,CS306,Cloud Computing,3,28,12,45,85
+STU2024377,CS301,Database Management Systems,4,20,13,37,70
+STU2024377,CS302,Data Structures & Algorithms,4,16,13,36,65
+STU2024377,CS303,Operating Systems,3,20,17,39,76
+STU2024377,CS304,Software Engineering,3,20,14,36,70
+STU2024377,CS305,Computer Networks,3,21,8,32,61
+STU2024377,CS306,Cloud Computing,3,15,17,33,65
+STU2024378,CS301,Database Management Systems,4,14,11,31,56
+STU2024378,CS302,Data Structures & Algorithms,4,19,8,40,67
+STU2024378,CS303,Operating Systems,3,19,13,35,67
+STU2024378,CS304,Software Engineering,3,17,14,30,61
+STU2024378,CS305,Computer Networks,3,16,14,42,72
+STU2024378,CS306,Cloud Computing,3,21,15,29,65
+STU2024379,CS301,Database Management Systems,4,10,4,22,36
+STU2024379,CS302,Data Structures & Algorithms,4,18,8,24,50
+STU2024379,CS303,Operating Systems,3,18,7,36,61
+STU2024379,CS304,Software Engineering,3,20,8,19,47
+STU2024379,CS305,Computer Networks,3,15,8,15,38
+STU2024379,CS306,Cloud Computing,3,17,12,23,52
+STU2024380,CS301,Database Management Systems,4,17,13,18,48
+STU2024380,CS302,Data Structures & Algorithms,4,13,12,28,53
+STU2024380,CS303,Operating Systems,3,19,11,37,67
+STU2024380,CS304,Software Engineering,3,16,13,23,52
+STU2024380,CS305,Computer Networks,3,15,12,35,62
+STU2024380,CS306,Cloud Computing,3,17,9,34,60
+STU2024381,CS301,Database Management Systems,4,13,5,22,40
+STU2024381,CS302,Data Structures & Algorithms,4,14,10,31,55
+STU2024381,CS303,Operating Systems,3,11,8,10,29
+STU2024381,CS304,Software Engineering,3,9,6,25,40
+STU2024381,CS305,Computer Networks,3,9,9,18,36
+STU2024381,CS306,Cloud Computing,3,10,8,16,34
+STU2024382,CS301,Database Management Systems,4,20,13,37,70
+STU2024382,CS302,Data Structures & Algorithms,4,20,11,27,58
+STU2024382,CS303,Operating Systems,3,19,14,40,73
+STU2024382,CS304,Software Engineering,3,22,10,30,62
+STU2024382,CS305,Computer Networks,3,20,15,37,72
+STU2024382,CS306,Cloud Computing,3,18,8,24,50
+STU2024383,CS301,Database Management Systems,4,25,13,44,82
+STU2024383,CS302,Data Structures & Algorithms,4,19,11,32,62
+STU2024383,CS303,Operating Systems,3,21,13,34,68
+STU2024383,CS304,Software Engineering,3,22,13,35,70
+STU2024383,CS305,Computer Networks,3,16,15,35,66
+STU2024383,CS306,Cloud Computing,3,26,11,24,61
+STU2024384,CS301,Database Management Systems,4,15,14,49,78
+STU2024384,CS302,Data Structures & Algorithms,4,21,13,36,70
+STU2024384,CS303,Operating Systems,3,19,10,45,74
+STU2024384,CS304,Software Engineering,3,17,16,44,77
+STU2024384,CS305,Computer Networks,3,18,12,46,76
+STU2024384,CS306,Cloud Computing,3,24,13,46,83
+STU2024385,CS301,Database Management Systems,4,28,12,32,72
+STU2024385,CS302,Data Structures & Algorithms,4,26,15,38,79
+STU2024385,CS303,Operating Systems,3,19,17,42,78
+STU2024385,CS304,Software Engineering,3,27,17,41,85
+STU2024385,CS305,Computer Networks,3,29,13,45,87
+STU2024385,CS306,Cloud Computing,3,20,14,34,68
+STU2024386,CS301,Database Management Systems,4,24,13,48,85
+STU2024386,CS302,Data Structures & Algorithms,4,18,13,50,81
+STU2024386,CS303,Operating Systems,3,22,12,40,74
+STU2024386,CS304,Software Engineering,3,22,13,32,67
+STU2024386,CS305,Computer Networks,3,30,15,26,71
+STU2024386,CS306,Cloud Computing,3,28,17,34,79
+STU2024387,CS301,Database Management Systems,4,21,14,20,55
+STU2024387,CS302,Data Structures & Algorithms,4,19,9,15,43
+STU2024387,CS303,Operating Systems,3,15,12,24,51
+STU2024387,CS304,Software Engineering,3,15,14,28,57
+STU2024387,CS305,Computer Networks,3,13,12,28,53
+STU2024387,CS306,Cloud Computing,3,8,12,30,50
+STU2024388,CS301,Database Management Systems,4,26,10,29,65
+STU2024388,CS302,Data Structures & Algorithms,4,18,14,27,59
+STU2024388,CS303,Operating Systems,3,21,16,37,74
+STU2024388,CS304,Software Engineering,3,14,16,40,70
+STU2024388,CS305,Computer Networks,3,23,14,35,72
+STU2024388,CS306,Cloud Computing,3,23,19,27,69
+STU2024389,CS301,Database Management Systems,4,23,13,38,74
+STU2024389,CS302,Data Structures & Algorithms,4,23,16,31,70
+STU2024389,CS303,Operating Systems,3,20,17,36,73
+STU2024389,CS304,Software Engineering,3,28,17,45,90
+STU2024389,CS305,Computer Networks,3,29,15,37,81
+STU2024389,CS306,Cloud Computing,3,27,18,40,85
+STU2024390,CS301,Database Management Systems,4,30,18,43,91
+STU2024390,CS302,Data Structures & Algorithms,4,25,18,48,91
+STU2024390,CS303,Operating Systems,3,28,16,45,89
+STU2024390,CS304,Software Engineering,3,27,14,44,85
+STU2024390,CS305,Computer Networks,3,19,18,48,85
+STU2024390,CS306,Cloud Computing,3,28,16,45,89
+STU2024391,CS301,Database Management Systems,4,25,20,50,95
+STU2024391,CS302,Data Structures & Algorithms,4,27,13,43,83
+STU2024391,CS303,Operating Systems,3,24,18,38,80
+STU2024391,CS304,Software Engineering,3,23,11,50,84
+STU2024391,CS305,Computer Networks,3,25,18,43,86
+STU2024391,CS306,Cloud Computing,3,22,14,37,73
+STU2024392,CS301,Database Management Systems,4,16,15,27,58
+STU2024392,CS302,Data Structures & Algorithms,4,17,12,33,62
+STU2024392,CS303,Operating Systems,3,19,10,25,54
+STU2024392,CS304,Software Engineering,3,19,13,26,58
+STU2024392,CS305,Computer Networks,3,12,10,32,54
+STU2024392,CS306,Cloud Computing,3,23,8,26,57
+STU2024393,CS301,Database Management Systems,4,14,10,42,66
+STU2024393,CS302,Data Structures & Algorithms,4,19,12,29,60
+STU2024393,CS303,Operating Systems,3,19,13,33,65
+STU2024393,CS304,Software Engineering,3,19,14,31,64
+STU2024393,CS305,Computer Networks,3,15,10,18,43
+STU2024393,CS306,Cloud Computing,3,25,14,25,64
+STU2024394,CS301,Database Management Systems,4,21,12,20,53
+STU2024394,CS302,Data Structures & Algorithms,4,18,10,32,60
+STU2024394,CS303,Operating Systems,3,23,7,26,56
+STU2024394,CS304,Software Engineering,3,17,11,36,64
+STU2024394,CS305,Computer Networks,3,18,13,27,58
+STU2024394,CS306,Cloud Computing,3,19,14,27,60
+STU2024395,CS301,Database Management Systems,4,23,16,42,81
+STU2024395,CS302,Data Structures & Algorithms,4,19,19,27,65
+STU2024395,CS303,Operating Systems,3,21,15,42,78
+STU2024395,CS304,Software Engineering,3,28,10,36,74
+STU2024395,CS305,Computer Networks,3,16,15,41,72
+STU2024395,CS306,Cloud Computing,3,28,16,46,90
+STU2024396,CS301,Database Management Systems,4,22,18,34,74
+STU2024396,CS302,Data Structures & Algorithms,4,23,15,37,75
+STU2024396,CS303,Operating Systems,3,21,16,32,69
+STU2024396,CS304,Software Engineering,3,18,18,42,78
+STU2024396,CS305,Computer Networks,3,23,19,36,78
+STU2024396,CS306,Cloud Computing,3,27,15,31,73
+STU2024397,CS301,Database Management Systems,4,20,15,50,85
+STU2024397,CS302,Data Structures & Algorithms,4,27,19,38,84
+STU2024397,CS303,Operating Systems,3,30,20,45,95
+STU2024397,CS304,Software Engineering,3,26,20,50,96
+STU2024397,CS305,Computer Networks,3,30,20,40,90
+STU2024397,CS306,Cloud Computing,3,25,15,49,89
+STU2024398,CS301,Database Management Systems,4,23,12,30,65
+STU2024398,CS302,Data Structures & Algorithms,4,24,10,33,67
+STU2024398,CS303,Operating Systems,3,22,12,40,74
+STU2024398,CS304,Software Engineering,3,19,18,34,71
+STU2024398,CS305,Computer Networks,3,23,16,31,70
+STU2024398,CS306,Cloud Computing,3,14,15,35,64
+STU2024399,CS301,Database Management Systems,4,20,14,35,69
+STU2024399,CS302,Data Structures & Algorithms,4,20,16,46,82
+STU2024399,CS303,Operating Systems,3,24,15,31,70
+STU2024399,CS304,Software Engineering,3,24,20,35,79
+STU2024399,CS305,Computer Networks,3,21,13,34,68
+STU2024399,CS306,Cloud Computing,3,13,16,32,61
+STU2024400,CS301,Database Management Systems,4,8,9,30,47
+STU2024400,CS302,Data Structures & Algorithms,4,8,10,26,44
+STU2024400,CS303,Operating Systems,3,7,11,28,46
+STU2024400,CS304,Software Engineering,3,12,12,30,54
+STU2024400,CS305,Computer Networks,3,13,7,16,36
+STU2024400,CS306,Cloud Computing,3,13,10,20,43
+STU2024401,CS301,Database Management Systems,4,6,8,10,24
+STU2024401,CS302,Data Structures & Algorithms,4,12,7,22,41
+STU2024401,CS303,Operating Systems,3,9,4,15,28
+STU2024401,CS304,Software Engineering,3,12,10,11,33
+STU2024401,CS305,Computer Networks,3,14,5,20,39
+STU2024401,CS306,Cloud Computing,3,9,7,24,40
+STU2024402,CS301,Database Management Systems,4,21,9,23,53
+STU2024402,CS302,Data Structures & Algorithms,4,13,9,16,38
+STU2024402,CS303,Operating Systems,3,15,14,21,50
+STU2024402,CS304,Software Engineering,3,14,5,27,46
+STU2024402,CS305,Computer Networks,3,16,10,24,50
+STU2024402,CS306,Cloud Computing,3,14,11,25,50
+STU2024403,CS301,Database Management Systems,4,23,18,40,81
+STU2024403,CS302,Data Structures & Algorithms,4,15,18,37,70
+STU2024403,CS303,Operating Systems,3,21,15,33,69
+STU2024403,CS304,Software Engineering,3,22,12,44,78
+STU2024403,CS305,Computer Networks,3,21,13,30,64
+STU2024403,CS306,Cloud Computing,3,22,15,38,75
+STU2024404,CS301,Database Management Systems,4,16,10,24,50
+STU2024404,CS302,Data Structures & Algorithms,4,11,13,21,45
+STU2024404,CS303,Operating Systems,3,13,13,14,40
+STU2024404,CS304,Software Engineering,3,11,10,28,49
+STU2024404,CS305,Computer Networks,3,17,9,43,69
+STU2024404,CS306,Cloud Computing,3,15,10,21,46
+STU2024405,CS301,Database Management Systems,4,22,13,38,73
+STU2024405,CS302,Data Structures & Algorithms,4,18,18,41,77
+STU2024405,CS303,Operating Systems,3,16,10,28,54
+STU2024405,CS304,Software Engineering,3,23,10,32,65
+STU2024405,CS305,Computer Networks,3,22,13,36,71
+STU2024405,CS306,Cloud Computing,3,17,15,30,62
+STU2024406,CS301,Database Management Systems,4,19,8,28,55
+STU2024406,CS302,Data Structures & Algorithms,4,20,9,39,68
+STU2024406,CS303,Operating Systems,3,23,9,40,72
+STU2024406,CS304,Software Engineering,3,18,13,28,59
+STU2024406,CS305,Computer Networks,3,21,13,26,60
+STU2024406,CS306,Cloud Computing,3,15,8,32,55
+STU2024407,CS301,Database Management Systems,4,21,15,31,67
+STU2024407,CS302,Data Structures & Algorithms,4,23,13,44,80
+STU2024407,CS303,Operating Systems,3,25,13,37,75
+STU2024407,CS304,Software Engineering,3,21,11,32,64
+STU2024407,CS305,Computer Networks,3,23,16,38,77
+STU2024407,CS306,Cloud Computing,3,21,17,38,76
+STU2024408,CS301,Database Management Systems,4,22,20,41,83
+STU2024408,CS302,Data Structures & Algorithms,4,23,17,41,81
+STU2024408,CS303,Operating Systems,3,21,18,31,70
+STU2024408,CS304,Software Engineering,3,24,11,40,75
+STU2024408,CS305,Computer Networks,3,23,20,28,71
+STU2024408,CS306,Cloud Computing,3,21,17,41,79
+STU2024409,CS301,Database Management Systems,4,20,10,41,71
+STU2024409,CS302,Data Structures & Algorithms,4,22,20,28,70
+STU2024409,CS303,Operating Systems,3,23,10,36,69
+STU2024409,CS304,Software Engineering,3,24,8,33,65
+STU2024409,CS305,Computer Networks,3,19,12,37,68
+STU2024409,CS306,Cloud Computing,3,24,13,36,73
+STU2024410,CS301,Database Management Systems,4,18,12,33,63
+STU2024410,CS302,Data Structures & Algorithms,4,15,9,30,54
+STU2024410,CS303,Operating Systems,3,22,12,28,62
+STU2024410,CS304,Software Engineering,3,18,12,32,62
+STU2024410,CS305,Computer Networks,3,27,16,41,84
+STU2024410,CS306,Cloud Computing,3,24,11,26,61
+STU2024411,CS301,Database Management Systems,4,16,11,20,47
+STU2024411,CS302,Data Structures & Algorithms,4,17,8,25,50
+STU2024411,CS303,Operating Systems,3,17,8,22,47
+STU2024411,CS304,Software Engineering,3,17,8,23,48
+STU2024411,CS305,Computer Networks,3,17,16,30,63
+STU2024411,CS306,Cloud Computing,3,17,11,19,47
+STU2024412,CS301,Database Management Systems,4,21,10,32,63
+STU2024412,CS302,Data Structures & Algorithms,4,25,14,34,73
+STU2024412,CS303,Operating Systems,3,26,10,27,63
+STU2024412,CS304,Software Engineering,3,26,14,33,73
+STU2024412,CS305,Computer Networks,3,17,15,38,70
+STU2024412,CS306,Cloud Computing,3,17,13,32,62
+STU2024413,CS301,Database Management Systems,4,21,12,32,65
+STU2024413,CS302,Data Structures & Algorithms,4,20,18,41,79
+STU2024413,CS303,Operating Systems,3,24,15,28,67
+STU2024413,CS304,Software Engineering,3,21,17,27,65
+STU2024413,CS305,Computer Networks,3,23,20,42,85
+STU2024413,CS306,Cloud Computing,3,25,14,42,81
+STU2024414,CS301,Database Management Systems,4,16,11,22,49
+STU2024414,CS302,Data Structures & Algorithms,4,18,6,35,59
+STU2024414,CS303,Operating Systems,3,17,10,23,50
+STU2024414,CS304,Software Engineering,3,16,13,32,61
+STU2024414,CS305,Computer Networks,3,15,9,33,57
+STU2024414,CS306,Cloud Computing,3,15,11,29,55
+STU2024415,CS301,Database Management Systems,4,28,19,34,81
+STU2024415,CS302,Data Structures & Algorithms,4,16,7,32,55
+STU2024415,CS303,Operating Systems,3,21,18,41,80
+STU2024415,CS304,Software Engineering,3,22,11,29,62
+STU2024415,CS305,Computer Networks,3,22,16,38,76
+STU2024415,CS306,Cloud Computing,3,18,16,38,72
+STU2024416,CS301,Database Management Systems,4,14,10,26,50
+STU2024416,CS302,Data Structures & Algorithms,4,13,8,31,52
+STU2024416,CS303,Operating Systems,3,18,12,36,66
+STU2024416,CS304,Software Engineering,3,14,15,20,49
+STU2024416,CS305,Computer Networks,3,12,5,23,40
+STU2024416,CS306,Cloud Computing,3,14,12,28,54
+STU2024417,CS301,Database Management Systems,4,19,10,29,58
+STU2024417,CS302,Data Structures & Algorithms,4,10,13,34,57
+STU2024417,CS303,Operating Systems,3,8,8,28,44
+STU2024417,CS304,Software Engineering,3,17,8,23,48
+STU2024417,CS305,Computer Networks,3,13,10,33,56
+STU2024417,CS306,Cloud Computing,3,12,13,20,45
+STU2024418,CS301,Database Management Systems,4,19,11,21,51
+STU2024418,CS302,Data Structures & Algorithms,4,18,9,39,66
+STU2024418,CS303,Operating Systems,3,21,12,36,69
+STU2024418,CS304,Software Engineering,3,17,13,37,67
+STU2024418,CS305,Computer Networks,3,17,10,16,43
+STU2024418,CS306,Cloud Computing,3,16,13,34,63
+STU2024419,CS301,Database Management Systems,4,24,20,38,82
+STU2024419,CS302,Data Structures & Algorithms,4,21,14,38,73
+STU2024419,CS303,Operating Systems,3,19,15,40,74
+STU2024419,CS304,Software Engineering,3,23,16,40,79
+STU2024419,CS305,Computer Networks,3,16,16,33,65
+STU2024419,CS306,Cloud Computing,3,19,11,40,70
+STU2024420,CS301,Database Management Systems,4,22,17,23,62
+STU2024420,CS302,Data Structures & Algorithms,4,19,12,35,66
+STU2024420,CS303,Operating Systems,3,20,11,29,60
+STU2024420,CS304,Software Engineering,3,15,15,35,65
+STU2024420,CS305,Computer Networks,3,22,12,28,62
+STU2024420,CS306,Cloud Computing,3,16,13,25,54
+STU2024421,CS301,Database Management Systems,4,25,14,50,89
+STU2024421,CS302,Data Structures & Algorithms,4,30,17,39,86
+STU2024421,CS303,Operating Systems,3,20,16,46,82
+STU2024421,CS304,Software Engineering,3,30,20,48,98
+STU2024421,CS305,Computer Networks,3,26,17,50,93
+STU2024421,CS306,Cloud Computing,3,28,12,42,82
+STU2024422,CS301,Database Management Systems,4,14,16,23,53
+STU2024422,CS302,Data Structures & Algorithms,4,17,10,28,55
+STU2024422,CS303,Operating Systems,3,18,12,23,53
+STU2024422,CS304,Software Engineering,3,13,18,24,55
+STU2024422,CS305,Computer Networks,3,19,6,26,51
+STU2024422,CS306,Cloud Computing,3,16,12,10,38
+STU2024423,CS301,Database Management Systems,4,17,12,27,56
+STU2024423,CS302,Data Structures & Algorithms,4,15,16,26,57
+STU2024423,CS303,Operating Systems,3,20,16,31,67
+STU2024423,CS304,Software Engineering,3,18,14,42,74
+STU2024423,CS305,Computer Networks,3,17,13,23,53
+STU2024423,CS306,Cloud Computing,3,19,14,29,62
+STU2024424,CS301,Database Management Systems,4,20,15,21,56
+STU2024424,CS302,Data Structures & Algorithms,4,17,13,30,60
+STU2024424,CS303,Operating Systems,3,10,13,40,63
+STU2024424,CS304,Software Engineering,3,18,9,27,54
+STU2024424,CS305,Computer Networks,3,24,14,34,72
+STU2024424,CS306,Cloud Computing,3,19,10,29,58
+STU2024425,CS301,Database Management Systems,4,22,15,29,66
+STU2024425,CS302,Data Structures & Algorithms,4,29,9,26,64
+STU2024425,CS303,Operating Systems,3,20,19,28,67
+STU2024425,CS304,Software Engineering,3,19,16,33,68
+STU2024425,CS305,Computer Networks,3,19,14,35,68
+STU2024425,CS306,Cloud Computing,3,23,16,35,74
+STU2024426,CS301,Database Management Systems,4,26,10,36,72
+STU2024426,CS302,Data Structures & Algorithms,4,19,13,38,70
+STU2024426,CS303,Operating Systems,3,23,14,23,60
+STU2024426,CS304,Software Engineering,3,18,16,18,52
+STU2024426,CS305,Computer Networks,3,25,15,44,84
+STU2024426,CS306,Cloud Computing,3,20,8,38,66
+STU2024427,CS301,Database Management Systems,4,28,13,37,78
+STU2024427,CS302,Data Structures & Algorithms,4,22,12,43,77
+STU2024427,CS303,Operating Systems,3,29,16,33,78
+STU2024427,CS304,Software Engineering,3,28,20,38,86
+STU2024427,CS305,Computer Networks,3,24,18,50,92
+STU2024427,CS306,Cloud Computing,3,24,13,47,84
+STU2024428,CS301,Database Management Systems,4,23,12,44,79
+STU2024428,CS302,Data Structures & Algorithms,4,22,14,39,75
+STU2024428,CS303,Operating Systems,3,23,18,43,84
+STU2024428,CS304,Software Engineering,3,23,17,42,82
+STU2024428,CS305,Computer Networks,3,22,15,38,75
+STU2024428,CS306,Cloud Computing,3,25,14,37,76
+STU2024429,CS301,Database Management Systems,4,29,20,50,99
+STU2024429,CS302,Data Structures & Algorithms,4,28,20,49,97
+STU2024429,CS303,Operating Systems,3,29,19,47,95
+STU2024429,CS304,Software Engineering,3,28,17,42,87
+STU2024429,CS305,Computer Networks,3,25,15,42,82
+STU2024429,CS306,Cloud Computing,3,28,19,46,93
+STU2024430,CS301,Database Management Systems,4,16,4,19,39
+STU2024430,CS302,Data Structures & Algorithms,4,6,7,20,33
+STU2024430,CS303,Operating Systems,3,10,9,18,37
+STU2024430,CS304,Software Engineering,3,8,5,22,35
+STU2024430,CS305,Computer Networks,3,8,9,25,42
+STU2024430,CS306,Cloud Computing,3,6,10,30,46
+STU2024431,CS301,Database Management Systems,4,21,15,39,75
+STU2024431,CS302,Data Structures & Algorithms,4,24,12,32,68
+STU2024431,CS303,Operating Systems,3,27,13,37,77
+STU2024431,CS304,Software Engineering,3,21,12,46,79
+STU2024431,CS305,Computer Networks,3,19,11,32,62
+STU2024431,CS306,Cloud Computing,3,15,12,29,56
+STU2024432,CS301,Database Management Systems,4,23,11,37,71
+STU2024432,CS302,Data Structures & Algorithms,4,20,17,50,87
+STU2024432,CS303,Operating Systems,3,24,9,35,68
+STU2024432,CS304,Software Engineering,3,23,15,33,71
+STU2024432,CS305,Computer Networks,3,23,11,32,66
+STU2024432,CS306,Cloud Computing,3,25,12,41,78
+STU2024433,CS301,Database Management Systems,4,15,11,30,56
+STU2024433,CS302,Data Structures & Algorithms,4,17,9,23,49
+STU2024433,CS303,Operating Systems,3,22,12,18,52
+STU2024433,CS304,Software Engineering,3,14,8,23,45
+STU2024433,CS305,Computer Networks,3,10,8,36,54
+STU2024433,CS306,Cloud Computing,3,16,4,32,52
+STU2024434,CS301,Database Management Systems,4,24,11,41,76
+STU2024434,CS302,Data Structures & Algorithms,4,24,20,41,85
+STU2024434,CS303,Operating Systems,3,23,19,42,84
+STU2024434,CS304,Software Engineering,3,22,19,42,83
+STU2024434,CS305,Computer Networks,3,24,17,34,75
+STU2024434,CS306,Cloud Computing,3,23,16,40,79
+STU2024435,CS301,Database Management Systems,4,25,17,36,78
+STU2024435,CS302,Data Structures & Algorithms,4,27,17,39,83
+STU2024435,CS303,Operating Systems,3,29,13,40,82
+STU2024435,CS304,Software Engineering,3,29,18,42,89
+STU2024435,CS305,Computer Networks,3,26,17,33,76
+STU2024435,CS306,Cloud Computing,3,24,20,38,82
+STU2024436,CS301,Database Management Systems,4,21,9,29,59
+STU2024436,CS302,Data Structures & Algorithms,4,18,13,26,57
+STU2024436,CS303,Operating Systems,3,21,16,25,62
+STU2024436,CS304,Software Engineering,3,17,11,48,76
+STU2024436,CS305,Computer Networks,3,17,17,23,57
+STU2024436,CS306,Cloud Computing,3,15,10,26,51
+STU2024437,CS301,Database Management Systems,4,20,13,28,61
+STU2024437,CS302,Data Structures & Algorithms,4,16,13,24,53
+STU2024437,CS303,Operating Systems,3,16,16,44,76
+STU2024437,CS304,Software Engineering,3,20,15,30,65
+STU2024437,CS305,Computer Networks,3,14,14,35,63
+STU2024437,CS306,Cloud Computing,3,19,12,38,69
+STU2024438,CS301,Database Management Systems,4,14,10,17,41
+STU2024438,CS302,Data Structures & Algorithms,4,16,14,27,57
+STU2024438,CS303,Operating Systems,3,21,14,32,67
+STU2024438,CS304,Software Engineering,3,16,10,32,58
+STU2024438,CS305,Computer Networks,3,15,5,30,50
+STU2024438,CS306,Cloud Computing,3,12,8,27,47
+STU2024439,CS301,Database Management Systems,4,15,19,30,64
+STU2024439,CS302,Data Structures & Algorithms,4,20,8,32,60
+STU2024439,CS303,Operating Systems,3,20,13,29,62
+STU2024439,CS304,Software Engineering,3,16,16,33,65
+STU2024439,CS305,Computer Networks,3,24,11,30,65
+STU2024439,CS306,Cloud Computing,3,22,8,25,55
+STU2024440,CS301,Database Management Systems,4,25,8,39,72
+STU2024440,CS302,Data Structures & Algorithms,4,26,17,47,90
+STU2024440,CS303,Operating Systems,3,23,18,37,78
+STU2024440,CS304,Software Engineering,3,20,13,32,65
+STU2024440,CS305,Computer Networks,3,28,12,43,83
+STU2024440,CS306,Cloud Computing,3,24,16,50,90
+STU2024441,CS301,Database Management Systems,4,22,14,27,63
+STU2024441,CS302,Data Structures & Algorithms,4,23,7,27,57
+STU2024441,CS303,Operating Systems,3,14,13,23,50
+STU2024441,CS304,Software Engineering,3,19,11,27,57
+STU2024441,CS305,Computer Networks,3,19,11,23,53
+STU2024441,CS306,Cloud Computing,3,27,11,16,54
+STU2024442,CS301,Database Management Systems,4,15,10,27,52
+STU2024442,CS302,Data Structures & Algorithms,4,19,12,31,62
+STU2024442,CS303,Operating Systems,3,18,13,29,60
+STU2024442,CS304,Software Engineering,3,18,14,23,55
+STU2024442,CS305,Computer Networks,3,14,7,29,50
+STU2024442,CS306,Cloud Computing,3,10,12,27,49
+STU2024443,CS301,Database Management Systems,4,25,17,44,86
+STU2024443,CS302,Data Structures & Algorithms,4,24,20,29,73
+STU2024443,CS303,Operating Systems,3,23,18,44,85
+STU2024443,CS304,Software Engineering,3,29,20,40,89
+STU2024443,CS305,Computer Networks,3,29,14,47,90
+STU2024443,CS306,Cloud Computing,3,30,20,42,92
+STU2024444,CS301,Database Management Systems,4,17,12,33,62
+STU2024444,CS302,Data Structures & Algorithms,4,17,15,30,62
+STU2024444,CS303,Operating Systems,3,16,13,44,73
+STU2024444,CS304,Software Engineering,3,20,11,21,52
+STU2024444,CS305,Computer Networks,3,18,13,29,60
+STU2024444,CS306,Cloud Computing,3,13,10,41,64
+STU2024445,CS301,Database Management Systems,4,29,12,48,89
+STU2024445,CS302,Data Structures & Algorithms,4,26,20,49,95
+STU2024445,CS303,Operating Systems,3,26,15,49,90
+STU2024445,CS304,Software Engineering,3,26,15,38,79
+STU2024445,CS305,Computer Networks,3,21,16,50,87
+STU2024445,CS306,Cloud Computing,3,26,16,49,91
+STU2024446,CS301,Database Management Systems,4,11,10,36,57
+STU2024446,CS302,Data Structures & Algorithms,4,15,9,33,57
+STU2024446,CS303,Operating Systems,3,20,11,32,63
+STU2024446,CS304,Software Engineering,3,13,15,42,70
+STU2024446,CS305,Computer Networks,3,18,5,24,47
+STU2024446,CS306,Cloud Computing,3,18,10,36,64
+STU2024447,CS301,Database Management Systems,4,26,20,28,74
+STU2024447,CS302,Data Structures & Algorithms,4,16,14,28,58
+STU2024447,CS303,Operating Systems,3,23,17,47,87
+STU2024447,CS304,Software Engineering,3,23,14,25,62
+STU2024447,CS305,Computer Networks,3,22,15,42,79
+STU2024447,CS306,Cloud Computing,3,20,14,28,62
+STU2024448,CS301,Database Management Systems,4,7,4,27,38
+STU2024448,CS302,Data Structures & Algorithms,4,7,6,10,23
+STU2024448,CS303,Operating Systems,3,13,7,12,32
+STU2024448,CS304,Software Engineering,3,9,11,17,37
+STU2024448,CS305,Computer Networks,3,10,4,10,24
+STU2024448,CS306,Cloud Computing,3,10,8,25,43
+STU2024449,CS301,Database Management Systems,4,12,4,24,40
+STU2024449,CS302,Data Structures & Algorithms,4,12,6,28,46
+STU2024449,CS303,Operating Systems,3,15,9,10,34
+STU2024449,CS304,Software Engineering,3,16,9,31,56
+STU2024449,CS305,Computer Networks,3,14,11,23,48
+STU2024449,CS306,Cloud Computing,3,15,12,19,46
+STU2024450,CS301,Database Management Systems,4,11,11,33,55
+STU2024450,CS302,Data Structures & Algorithms,4,16,12,22,50
+STU2024450,CS303,Operating Systems,3,8,7,21,36
+STU2024450,CS304,Software Engineering,3,12,9,25,46
+STU2024450,CS305,Computer Networks,3,16,8,10,34
+STU2024450,CS306,Cloud Computing,3,12,9,30,51
+STU2024451,CS301,Database Management Systems,4,16,11,25,52
+STU2024451,CS302,Data Structures & Algorithms,4,19,10,31,60
+STU2024451,CS303,Operating Systems,3,17,12,27,56
+STU2024451,CS304,Software Engineering,3,16,12,31,59
+STU2024451,CS305,Computer Networks,3,18,16,23,57
+STU2024451,CS306,Cloud Computing,3,17,7,32,56
+STU2024452,CS301,Database Management Systems,4,20,11,22,53
+STU2024452,CS302,Data Structures & Algorithms,4,14,15,24,53
+STU2024452,CS303,Operating Systems,3,13,8,22,43
+STU2024452,CS304,Software Engineering,3,13,6,18,37
+STU2024452,CS305,Computer Networks,3,13,12,23,48
+STU2024452,CS306,Cloud Computing,3,15,14,34,63
+STU2024453,CS301,Database Management Systems,4,16,10,34,60
+STU2024453,CS302,Data Structures & Algorithms,4,15,15,28,58
+STU2024453,CS303,Operating Systems,3,18,9,31,58
+STU2024453,CS304,Software Engineering,3,18,12,41,71
+STU2024453,CS305,Computer Networks,3,19,10,27,56
+STU2024453,CS306,Cloud Computing,3,21,16,33,70
+STU2024454,CS301,Database Management Systems,4,19,13,33,65
+STU2024454,CS302,Data Structures & Algorithms,4,20,14,40,74
+STU2024454,CS303,Operating Systems,3,26,18,33,77
+STU2024454,CS304,Software Engineering,3,20,19,43,82
+STU2024454,CS305,Computer Networks,3,23,16,38,77
+STU2024454,CS306,Cloud Computing,3,24,14,40,78
+STU2024455,CS301,Database Management Systems,4,9,10,22,41
+STU2024455,CS302,Data Structures & Algorithms,4,8,7,25,40
+STU2024455,CS303,Operating Systems,3,12,7,22,41
+STU2024455,CS304,Software Engineering,3,15,5,27,47
+STU2024455,CS305,Computer Networks,3,11,9,23,43
+STU2024455,CS306,Cloud Computing,3,12,6,21,39
+STU2024456,CS301,Database Management Systems,4,24,16,38,78
+STU2024456,CS302,Data Structures & Algorithms,4,26,17,50,93
+STU2024456,CS303,Operating Systems,3,23,18,46,87
+STU2024456,CS304,Software Engineering,3,23,20,42,85
+STU2024456,CS305,Computer Networks,3,19,19,38,76
+STU2024456,CS306,Cloud Computing,3,23,20,43,86
+STU2024457,CS301,Database Management Systems,4,22,19,45,86
+STU2024457,CS302,Data Structures & Algorithms,4,25,14,39,78
+STU2024457,CS303,Operating Systems,3,17,16,42,75
+STU2024457,CS304,Software Engineering,3,24,7,32,63
+STU2024457,CS305,Computer Networks,3,21,16,42,79
+STU2024457,CS306,Cloud Computing,3,23,17,33,73
+STU2024458,CS301,Database Management Systems,4,19,16,43,78
+STU2024458,CS302,Data Structures & Algorithms,4,21,18,40,79
+STU2024458,CS303,Operating Systems,3,15,16,35,66
+STU2024458,CS304,Software Engineering,3,24,17,39,80
+STU2024458,CS305,Computer Networks,3,28,14,42,84
+STU2024458,CS306,Cloud Computing,3,25,15,43,83
+STU2024459,CS301,Database Management Systems,4,20,11,22,53
+STU2024459,CS302,Data Structures & Algorithms,4,19,15,34,68
+STU2024459,CS303,Operating Systems,3,21,11,26,58
+STU2024459,CS304,Software Engineering,3,15,11,29,55
+STU2024459,CS305,Computer Networks,3,18,11,28,57
+STU2024459,CS306,Cloud Computing,3,15,14,30,59
+STU2024460,CS301,Database Management Systems,4,22,15,33,70
+STU2024460,CS302,Data Structures & Algorithms,4,24,13,23,60
+STU2024460,CS303,Operating Systems,3,20,13,28,61
+STU2024460,CS304,Software Engineering,3,21,8,39,68
+STU2024460,CS305,Computer Networks,3,16,10,32,58
+STU2024460,CS306,Cloud Computing,3,21,13,27,61
+STU2024461,CS301,Database Management Systems,4,22,10,29,61
+STU2024461,CS302,Data Structures & Algorithms,4,25,16,19,60
+STU2024461,CS303,Operating Systems,3,19,12,35,66
+STU2024461,CS304,Software Engineering,3,15,9,26,50
+STU2024461,CS305,Computer Networks,3,16,14,22,52
+STU2024461,CS306,Cloud Computing,3,16,7,37,60
+STU2024462,CS301,Database Management Systems,4,23,12,35,70
+STU2024462,CS302,Data Structures & Algorithms,4,25,15,44,84
+STU2024462,CS303,Operating Systems,3,23,14,35,72
+STU2024462,CS304,Software Engineering,3,30,19,50,99
+STU2024462,CS305,Computer Networks,3,27,15,50,92
+STU2024462,CS306,Cloud Computing,3,25,17,42,84
+STU2024463,CS301,Database Management Systems,4,6,7,10,23
+STU2024463,CS302,Data Structures & Algorithms,4,8,7,12,27
+STU2024463,CS303,Operating Systems,3,9,4,10,23
+STU2024463,CS304,Software Engineering,3,9,7,10,26
+STU2024463,CS305,Computer Networks,3,10,4,12,26
+STU2024463,CS306,Cloud Computing,3,6,4,20,30
+STU2024464,CS301,Database Management Systems,4,24,16,36,76
+STU2024464,CS302,Data Structures & Algorithms,4,20,15,36,71
+STU2024464,CS303,Operating Systems,3,23,16,27,66
+STU2024464,CS304,Software Engineering,3,17,11,40,68
+STU2024464,CS305,Computer Networks,3,15,14,36,65
+STU2024464,CS306,Cloud Computing,3,24,14,25,63
+STU2024465,CS301,Database Management Systems,4,12,14,34,60
+STU2024465,CS302,Data Structures & Algorithms,4,19,8,29,56
+STU2024465,CS303,Operating Systems,3,12,13,26,51
+STU2024465,CS304,Software Engineering,3,15,7,11,33
+STU2024465,CS305,Computer Networks,3,13,14,24,51
+STU2024465,CS306,Cloud Computing,3,15,12,39,66
+STU2024466,CS301,Database Management Systems,4,21,20,42,83
+STU2024466,CS302,Data Structures & Algorithms,4,25,19,45,89
+STU2024466,CS303,Operating Systems,3,22,16,47,85
+STU2024466,CS304,Software Engineering,3,27,18,49,94
+STU2024466,CS305,Computer Networks,3,24,17,21,62
+STU2024466,CS306,Cloud Computing,3,24,19,40,83
+STU2024467,CS301,Database Management Systems,4,17,11,28,56
+STU2024467,CS302,Data Structures & Algorithms,4,16,11,36,63
+STU2024467,CS303,Operating Systems,3,12,17,33,62
+STU2024467,CS304,Software Engineering,3,18,14,21,53
+STU2024467,CS305,Computer Networks,3,16,11,39,66
+STU2024467,CS306,Cloud Computing,3,18,13,26,57
+STU2024468,CS301,Database Management Systems,4,24,18,44,86
+STU2024468,CS302,Data Structures & Algorithms,4,22,16,34,72
+STU2024468,CS303,Operating Systems,3,19,14,36,69
+STU2024468,CS304,Software Engineering,3,17,17,19,53
+STU2024468,CS305,Computer Networks,3,30,19,35,84
+STU2024468,CS306,Cloud Computing,3,22,15,33,70
+STU2024469,CS301,Database Management Systems,4,21,14,33,68
+STU2024469,CS302,Data Structures & Algorithms,4,24,13,36,73
+STU2024469,CS303,Operating Systems,3,25,13,36,74
+STU2024469,CS304,Software Engineering,3,20,17,33,70
+STU2024469,CS305,Computer Networks,3,25,13,29,67
+STU2024469,CS306,Cloud Computing,3,23,13,39,75
+STU2024470,CS301,Database Management Systems,4,8,4,16,28
+STU2024470,CS302,Data Structures & Algorithms,4,13,6,20,39
+STU2024470,CS303,Operating Systems,3,12,9,27,48
+STU2024470,CS304,Software Engineering,3,7,4,19,30
+STU2024470,CS305,Computer Networks,3,11,8,27,46
+STU2024470,CS306,Cloud Computing,3,8,7,10,25
+STU2024471,CS301,Database Management Systems,4,27,15,43,85
+STU2024471,CS302,Data Structures & Algorithms,4,30,20,50,100
+STU2024471,CS303,Operating Systems,3,30,20,36,86
+STU2024471,CS304,Software Engineering,3,25,17,45,87
+STU2024471,CS305,Computer Networks,3,28,18,49,95
+STU2024471,CS306,Cloud Computing,3,29,17,34,80
+STU2024472,CS301,Database Management Systems,4,15,7,21,43
+STU2024472,CS302,Data Structures & Algorithms,4,12,10,21,43
+STU2024472,CS303,Operating Systems,3,19,11,26,56
+STU2024472,CS304,Software Engineering,3,13,11,31,55
+STU2024472,CS305,Computer Networks,3,16,15,30,61
+STU2024472,CS306,Cloud Computing,3,19,11,31,61
+STU2024473,CS301,Database Management Systems,4,12,8,29,49
+STU2024473,CS302,Data Structures & Algorithms,4,14,20,31,65
+STU2024473,CS303,Operating Systems,3,16,9,25,50
+STU2024473,CS304,Software Engineering,3,17,11,25,53
+STU2024473,CS305,Computer Networks,3,16,15,37,68
+STU2024473,CS306,Cloud Computing,3,17,7,31,55
+STU2024474,CS301,Database Management Systems,4,24,18,50,92
+STU2024474,CS302,Data Structures & Algorithms,4,25,15,45,85
+STU2024474,CS303,Operating Systems,3,26,19,41,86
+STU2024474,CS304,Software Engineering,3,30,14,50,94
+STU2024474,CS305,Computer Networks,3,24,12,46,82
+STU2024474,CS306,Cloud Computing,3,26,14,33,73
+STU2024475,CS301,Database Management Systems,4,15,9,32,56
+STU2024475,CS302,Data Structures & Algorithms,4,19,15,38,72
+STU2024475,CS303,Operating Systems,3,22,12,24,58
+STU2024475,CS304,Software Engineering,3,21,15,18,54
+STU2024475,CS305,Computer Networks,3,17,11,34,62
+STU2024475,CS306,Cloud Computing,3,17,13,32,62
+STU2024476,CS301,Database Management Systems,4,17,17,30,64
+STU2024476,CS302,Data Structures & Algorithms,4,24,11,19,54
+STU2024476,CS303,Operating Systems,3,21,13,33,67
+STU2024476,CS304,Software Engineering,3,17,13,29,59
+STU2024476,CS305,Computer Networks,3,18,15,34,67
+STU2024476,CS306,Cloud Computing,3,21,12,30,63
+STU2024477,CS301,Database Management Systems,4,14,11,11,36
+STU2024477,CS302,Data Structures & Algorithms,4,15,5,18,38
+STU2024477,CS303,Operating Systems,3,14,13,28,55
+STU2024477,CS304,Software Engineering,3,15,10,21,46
+STU2024477,CS305,Computer Networks,3,13,11,16,40
+STU2024477,CS306,Cloud Computing,3,17,9,31,57
+STU2024478,CS301,Database Management Systems,4,30,17,50,97
+STU2024478,CS302,Data Structures & Algorithms,4,27,14,38,79
+STU2024478,CS303,Operating Systems,3,26,17,36,79
+STU2024478,CS304,Software Engineering,3,19,20,39,78
+STU2024478,CS305,Computer Networks,3,23,16,39,78
+STU2024478,CS306,Cloud Computing,3,24,19,39,82
+STU2024479,CS301,Database Management Systems,4,11,6,25,42
+STU2024479,CS302,Data Structures & Algorithms,4,16,9,22,47
+STU2024479,CS303,Operating Systems,3,13,10,10,33
+STU2024479,CS304,Software Engineering,3,11,8,33,52
+STU2024479,CS305,Computer Networks,3,12,10,27,49
+STU2024479,CS306,Cloud Computing,3,19,13,25,57
+STU2024480,CS301,Database Management Systems,4,20,15,42,77
+STU2024480,CS302,Data Structures & Algorithms,4,18,15,28,61
+STU2024480,CS303,Operating Systems,3,22,15,37,74
+STU2024480,CS304,Software Engineering,3,18,10,21,49
+STU2024480,CS305,Computer Networks,3,18,16,28,62
+STU2024480,CS306,Cloud Computing,3,20,14,28,62
+STU2024481,CS301,Database Management Systems,4,26,18,47,91
+STU2024481,CS302,Data Structures & Algorithms,4,22,13,45,80
+STU2024481,CS303,Operating Systems,3,23,12,49,84
+STU2024481,CS304,Software Engineering,3,30,20,44,94
+STU2024481,CS305,Computer Networks,3,27,20,39,86
+STU2024481,CS306,Cloud Computing,3,29,18,49,96
+STU2024482,CS301,Database Management Systems,4,25,13,42,80
+STU2024482,CS302,Data Structures & Algorithms,4,24,15,38,77
+STU2024482,CS303,Operating Systems,3,22,8,36,66
+STU2024482,CS304,Software Engineering,3,17,14,27,58
+STU2024482,CS305,Computer Networks,3,17,18,42,77
+STU2024482,CS306,Cloud Computing,3,21,14,33,68
+STU2024483,CS301,Database Management Systems,4,20,16,34,70
+STU2024483,CS302,Data Structures & Algorithms,4,24,18,33,75
+STU2024483,CS303,Operating Systems,3,22,16,35,73
+STU2024483,CS304,Software Engineering,3,24,16,45,85
+STU2024483,CS305,Computer Networks,3,20,12,35,67
+STU2024483,CS306,Cloud Computing,3,19,16,30,65
+STU2024484,CS301,Database Management Systems,4,27,19,36,82
+STU2024484,CS302,Data Structures & Algorithms,4,30,16,49,95
+STU2024484,CS303,Operating Systems,3,27,16,43,86
+STU2024484,CS304,Software Engineering,3,29,15,43,87
+STU2024484,CS305,Computer Networks,3,30,20,50,100
+STU2024484,CS306,Cloud Computing,3,26,18,48,92
+STU2024485,CS301,Database Management Systems,4,18,9,45,72
+STU2024485,CS302,Data Structures & Algorithms,4,13,10,27,50
+STU2024485,CS303,Operating Systems,3,26,17,41,84
+STU2024485,CS304,Software Engineering,3,17,19,33,69
+STU2024485,CS305,Computer Networks,3,22,13,31,66
+STU2024485,CS306,Cloud Computing,3,18,12,35,65
+STU2024486,CS301,Database Management Systems,4,25,14,37,76
+STU2024486,CS302,Data Structures & Algorithms,4,25,18,34,77
+STU2024486,CS303,Operating Systems,3,22,19,22,63
+STU2024486,CS304,Software Engineering,3,19,18,43,80
+STU2024486,CS305,Computer Networks,3,23,13,30,66
+STU2024486,CS306,Cloud Computing,3,20,18,32,70
+STU2024487,CS301,Database Management Systems,4,15,13,26,54
+STU2024487,CS302,Data Structures & Algorithms,4,27,8,29,64
+STU2024487,CS303,Operating Systems,3,20,12,27,59
+STU2024487,CS304,Software Engineering,3,17,11,32,60
+STU2024487,CS305,Computer Networks,3,27,14,42,83
+STU2024487,CS306,Cloud Computing,3,22,17,16,55
+STU2024488,CS301,Database Management Systems,4,17,9,27,53
+STU2024488,CS302,Data Structures & Algorithms,4,15,13,22,50
+STU2024488,CS303,Operating Systems,3,21,14,21,56
+STU2024488,CS304,Software Engineering,3,24,14,36,74
+STU2024488,CS305,Computer Networks,3,16,14,39,69
+STU2024488,CS306,Cloud Computing,3,18,18,32,68
+STU2024489,CS301,Database Management Systems,4,22,20,40,82
+STU2024489,CS302,Data Structures & Algorithms,4,21,15,33,69
+STU2024489,CS303,Operating Systems,3,29,14,45,88
+STU2024489,CS304,Software Engineering,3,29,15,45,89
+STU2024489,CS305,Computer Networks,3,21,20,48,89
+STU2024489,CS306,Cloud Computing,3,24,14,41,79
+STU2024490,CS301,Database Management Systems,4,18,12,37,67
+STU2024490,CS302,Data Structures & Algorithms,4,20,13,11,44
+STU2024490,CS303,Operating Systems,3,19,8,35,62
+STU2024490,CS304,Software Engineering,3,23,10,29,62
+STU2024490,CS305,Computer Networks,3,17,16,32,65
+STU2024490,CS306,Cloud Computing,3,24,13,33,70
+STU2024491,CS301,Database Management Systems,4,20,10,34,64
+STU2024491,CS302,Data Structures & Algorithms,4,17,8,39,64
+STU2024491,CS303,Operating Systems,3,22,15,42,79
+STU2024491,CS304,Software Engineering,3,18,9,34,61
+STU2024491,CS305,Computer Networks,3,19,11,33,63
+STU2024491,CS306,Cloud Computing,3,18,8,31,57
+STU2024492,CS301,Database Management Systems,4,10,14,36,60
+STU2024492,CS302,Data Structures & Algorithms,4,15,14,22,51
+STU2024492,CS303,Operating Systems,3,9,8,37,54
+STU2024492,CS304,Software Engineering,3,10,10,26,46
+STU2024492,CS305,Computer Networks,3,13,9,26,48
+STU2024492,CS306,Cloud Computing,3,13,6,27,46
+STU2024493,CS301,Database Management Systems,4,26,18,47,91
+STU2024493,CS302,Data Structures & Algorithms,4,26,16,45,87
+STU2024493,CS303,Operating Systems,3,23,12,46,81
+STU2024493,CS304,Software Engineering,3,28,13,46,87
+STU2024493,CS305,Computer Networks,3,30,16,36,82
+STU2024493,CS306,Cloud Computing,3,25,15,37,77
+STU2024494,CS301,Database Management Systems,4,28,15,40,83
+STU2024494,CS302,Data Structures & Algorithms,4,19,16,33,68
+STU2024494,CS303,Operating Systems,3,22,14,43,79
+STU2024494,CS304,Software Engineering,3,18,8,35,61
+STU2024494,CS305,Computer Networks,3,23,15,45,83
+STU2024494,CS306,Cloud Computing,3,23,13,21,57
+STU2024495,CS301,Database Management Systems,4,21,17,31,69
+STU2024495,CS302,Data Structures & Algorithms,4,15,12,17,44
+STU2024495,CS303,Operating Systems,3,20,14,43,77
+STU2024495,CS304,Software Engineering,3,18,14,26,58
+STU2024495,CS305,Computer Networks,3,18,8,31,57
+STU2024495,CS306,Cloud Computing,3,18,13,28,59
+STU2024496,CS301,Database Management Systems,4,20,12,33,65
+STU2024496,CS302,Data Structures & Algorithms,4,18,12,47,77
+STU2024496,CS303,Operating Systems,3,17,13,32,62
+STU2024496,CS304,Software Engineering,3,19,12,36,67
+STU2024496,CS305,Computer Networks,3,15,16,38,69
+STU2024496,CS306,Cloud Computing,3,16,7,28,51
+STU2024497,CS301,Database Management Systems,4,20,9,31,60
+STU2024497,CS302,Data Structures & Algorithms,4,17,9,33,59
+STU2024497,CS303,Operating Systems,3,21,15,36,72
+STU2024497,CS304,Software Engineering,3,17,14,34,65
+STU2024497,CS305,Computer Networks,3,19,11,29,59
+STU2024497,CS306,Cloud Computing,3,19,19,34,72
+STU2024498,CS301,Database Management Systems,4,16,12,34,62
+STU2024498,CS302,Data Structures & Algorithms,4,16,10,40,66
+STU2024498,CS303,Operating Systems,3,20,14,34,68
+STU2024498,CS304,Software Engineering,3,19,17,30,66
+STU2024498,CS305,Computer Networks,3,19,7,24,50
+STU2024498,CS306,Cloud Computing,3,13,15,13,41
+STU2024499,CS301,Database Management Systems,4,16,15,31,62
+STU2024499,CS302,Data Structures & Algorithms,4,18,9,24,51
+STU2024499,CS303,Operating Systems,3,16,12,31,59
+STU2024499,CS304,Software Engineering,3,23,13,13,49
+STU2024499,CS305,Computer Networks,3,19,8,24,51
+STU2024499,CS306,Cloud Computing,3,16,10,22,48
+STU2024500,CS301,Database Management Systems,4,13,13,39,65
+STU2024500,CS302,Data Structures & Algorithms,4,23,14,41,78
+STU2024500,CS303,Operating Systems,3,29,18,32,79
+STU2024500,CS304,Software Engineering,3,16,13,29,58
+STU2024500,CS305,Computer Networks,3,22,10,34,66
+STU2024500,CS306,Cloud Computing,3,23,13,29,65
+STU2024084,CS303,Operating Systems,3,19,17,42,78
+STU2024084,CS304,Software Engineering,3,22,18,48,88
+STU2024084,CS305,Computer Networks,3,20,14,37,71
+STU2024084,CS306,Cloud Computing,3,22,19,41,82
+STU2024085,CS301,Database Management Systems,4,23,9,12,44
+STU2024085,CS302,Data Structures & Algorithms,4,19,17,40,76
+STU2024085,CS303,Operating Systems,3,19,11,37,67
+STU2024085,CS304,Software Engineering,3,16,14,35,65
+STU2024085,CS305,Computer Networks,3,22,20,34,76
+STU2024085,CS306,Cloud Computing,3,17,12,20,49
+STU2024086,CS301,Database Management Systems,4,17,11,27,55
+STU2024086,CS302,Data Structures & Algorithms,4,17,13,23,53

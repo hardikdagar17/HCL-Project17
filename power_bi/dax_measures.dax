@@ -1,0 +1,202 @@
+/*
+================================================================================
+POWER BI DAX MEASURES & CALCULATED COLUMNS LIBRARY
+Project: GradeSight - Student Performance and Attendance Analytics
+Author: Hardik Dagar
+================================================================================
+
+This file contains production-ready, fully commented DAX formulas for Power BI Desktop.
+Copy and paste these measures directly into your model.
+
+DATA MODEL SCHEMA:
+  - Dim_Student       -> [StudentID], [StudentName], [Gender], [Department], [Section], [Semester]
+  - Dim_Subject       -> [SubjectCode], [SubjectName], [Credits]
+  - Dim_Department    -> [DepartmentID], [DepartmentName], [FacultyHead]
+  - Dim_Date          -> [MonthID], [MonthName], [AcademicYear], [Semester], [WorkingDays]
+  - Fact_Marks        -> [MarkFactID], [StudentID], [SubjectCode], [InternalMarks], [MidtermMarks], [EndSemMarks], [TotalMarks], [Grade], [GradePoint], [IsSubjectPass], [IsAbsent]
+  - Fact_Attendance   -> [AttendanceFactID], [StudentID], [TotalClasses], [ClassesAttended], [AttendancePercentage], [IsExamEligible], [AttendanceStatus]
+  - Student_Summary   -> [StudentID], [StudentName], [Department], [Section], [OverallTotalMarks], [OverallPercentage], [GPA], [OverallGrade], [ResultStatus], [AttendancePercentage], [IsExamEligible], [RiskCategory], [Rank], [DenseRank]
+================================================================================
+*/
+
+-- =============================================================================
+-- SECTION 1: CORE KPI AGGREGATION MEASURES
+-- =============================================================================
+
+Total Students = 
+COUNTROWS('Student_Summary')
+
+Total Male Students = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[Gender] = "Male"
+)
+
+Total Female Students = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[Gender] = "Female"
+)
+
+Average Attendance Rate = 
+AVERAGE('Student_Summary'[AttendancePercentage])
+
+Average Class Score = 
+AVERAGE('Student_Summary'[OverallPercentage])
+
+Average Class GPA = 
+AVERAGE('Student_Summary'[GPA])
+
+Total Passed Students = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[ResultStatus] = "Passed"
+)
+
+Total Failed Students = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[ResultStatus] = "Failed"
+)
+
+Overall Pass Rate = 
+DIVIDE(
+    [Total Passed Students],
+    [Total Students],
+    0
+)
+
+-- =============================================================================
+-- SECTION 2: ATTENDANCE ELIGIBILITY & RISK QUADRANT MEASURES
+-- =============================================================================
+
+Exam Eligible Students = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[AttendancePercentage] >= 75.0
+)
+
+Short Attendance / Ineligible Students = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[AttendancePercentage] < 75.0
+)
+
+Attendance Compliance % = 
+DIVIDE(
+    [Exam Eligible Students],
+    [Total Students],
+    0
+)
+
+Safe Cohort Count = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[RiskCategory] = "Safe / Good Standing"
+)
+
+Attendance Risk Count = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[RiskCategory] = "Attendance Risk"
+)
+
+Academic Risk Count = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[RiskCategory] = "Academic Risk"
+)
+
+Critical Risk Count = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[RiskCategory] = "Critical Risk (Acad + Att)"
+)
+
+Total At-Risk Count = 
+CALCULATE(
+    COUNTROWS('Student_Summary'),
+    'Student_Summary'[RiskCategory] <> "Safe / Good Standing"
+)
+
+At-Risk Percentage = 
+DIVIDE(
+    [Total At-Risk Count],
+    [Total Students],
+    0
+)
+
+-- =============================================================================
+-- SECTION 3: WINDOW RANKING & TOPPER IDENTIFICATION MEASURES
+-- =============================================================================
+
+-- Standard Competition Ranking (1224 ranking - ties share rank, next skipped)
+Standard College Rank = 
+RANKX(
+    ALL('Student_Summary'),
+    CALCULATE(MAX('Student_Summary'[OverallPercentage])),
+    ,
+    DESC,
+    Skip
+)
+
+-- Dense Ranking (1223 ranking - ties share rank, next NOT skipped)
+Dense College Rank = 
+RANKX(
+    ALL('Student_Summary'),
+    CALCULATE(MAX('Student_Summary'[OverallPercentage])),
+    ,
+    DESC,
+    Dense
+)
+
+-- Department Level Rank (Partitioned by Department)
+Department Rank = 
+RANKX(
+    ALLEXCEPT('Student_Summary', 'Student_Summary'[Department]),
+    CALCULATE(MAX('Student_Summary'[OverallPercentage])),
+    ,
+    DESC,
+    Skip
+)
+
+-- Is Department Topper Flag (Supports Ties)
+Is Department Topper = 
+IF(
+    [Department Rank] = 1,
+    "Department Topper",
+    "Candidate"
+)
+
+-- College Topper Name
+College Topper Name = 
+CALCULATE(
+    FIRSTNONBLANK('Student_Summary'[StudentName], 1),
+    FILTER(
+        ALL('Student_Summary'),
+        [Standard College Rank] = 1
+    )
+)
+
+-- Top Score in Department
+Max Department Score = 
+MAXX(
+    ALLEXCEPT('Student_Summary', 'Student_Summary'[Department]),
+    'Student_Summary'[OverallPercentage]
+)
+
+-- =============================================================================
+-- SECTION 4: FORMATTING & CONDITIONAL FORMATTING HELPERS
+-- =============================================================================
+
+Pass Rate KPI Card Color = 
+IF([Overall Pass Rate] >= 0.85, "#10b981", IF([Overall Pass Rate] >= 0.75, "#f59e0b", "#ef4444"))
+
+Attendance Compliance Color = 
+IF([Attendance Compliance %] >= 0.75, "#10b981", "#ef4444")
+
+Selected Filter Header Title = 
+VAR SelDept = SELECTEDVALUE('Student_Summary'[Department], "All Departments")
+VAR SelSec  = SELECTEDVALUE('Student_Summary'[Section], "All Sections")
+RETURN 
+    "Class Results: " & SelDept & " | Section: " & SelSec & " (Semester 3)"

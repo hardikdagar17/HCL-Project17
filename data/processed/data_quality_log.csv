@@ -1,0 +1,145 @@
+LogID,Entity,RecordID,Field,IssueType,OriginalValue,CleanedValue,ActionTaken,Timestamp
+1,Students,STU2024101,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+2,Students,STU2024102,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+3,Students,STU2024103,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+4,Students,STU2024104,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+5,Students,STU2024105,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+6,Students,STU2024106,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+7,Students,STU2024107,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+8,Students,STU2024108,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate row matching StudentID,2026-11-26 19:04:30
+9,Students,STU2024026,Department,Inconsistent Department Casing / Abbreviation,COMPUTER SCIENCE,Computer Science,Standardized department name from alias/casing,2026-11-26 19:04:30
+10,Students,STU2024027,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+11,Students,STU2024028,Department,Inconsistent Department Casing / Abbreviation,COMPUTER SCIENCE,Computer Science,Standardized department name from alias/casing,2026-11-26 19:04:30
+12,Students,STU2024029,Department,Inconsistent Department Casing / Abbreviation,  Mechanical Engineering  ,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+13,Students,STU2024030,Department,Inconsistent Department Casing / Abbreviation,CIVIL,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+14,Students,STU2024031,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+15,Students,STU2024031,Gender,Inconsistent Gender Casing,male,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+16,Students,STU2024032,Department,Inconsistent Department Casing / Abbreviation, IT ,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+17,Students,STU2024032,Gender,Inconsistent Gender Casing,feMale,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+18,Students,STU2024033,Department,Inconsistent Department Casing / Abbreviation,COMPUTER SCIENCE,Computer Science,Standardized department name from alias/casing,2026-11-26 19:04:30
+19,Students,STU2024033,Gender,Inconsistent Gender Casing,FEMALE,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+20,Students,STU2024034,Department,Inconsistent Department Casing / Abbreviation,information technology,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+21,Students,STU2024034,Gender,Inconsistent Gender Casing,FEMALE,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+22,Students,STU2024035,Department,Inconsistent Department Casing / Abbreviation, Electronics & Communication ,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+23,Students,STU2024035,Gender,Inconsistent Gender Casing,feMale,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+24,Students,STU2024036,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+25,Students,STU2024036,Gender,Inconsistent Gender Casing,feMale,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+26,Students,STU2024037,Department,Inconsistent Department Casing / Abbreviation,mechanical engineering,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+27,Students,STU2024037,Gender,Inconsistent Gender Casing,MALE,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+28,Students,STU2024038,Department,Inconsistent Department Casing / Abbreviation,mechanical engineering,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+29,Students,STU2024038,Gender,Inconsistent Gender Casing,FEMALE,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+30,Students,STU2024039,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+31,Students,STU2024039,Gender,Inconsistent Gender Casing,MALE,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+32,Students,STU2024040,Department,Inconsistent Department Casing / Abbreviation, Electronics & Communication ,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+33,Students,STU2024040,Gender,Inconsistent Gender Casing, female ,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+34,Students,STU2024041,StudentName,Inconsistent Casing / Whitespace,  diya mishra  ,Diya Mishra,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+35,Students,STU2024041,Department,Inconsistent Department Casing / Abbreviation,information technology,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+36,Students,STU2024041,Gender,Inconsistent Gender Casing,MALE,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+37,Students,STU2024042,StudentName,Inconsistent Casing / Whitespace,  aarav gupta  ,Aarav Gupta,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+38,Students,STU2024042,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+39,Students,STU2024042,Gender,Inconsistent Gender Casing, female ,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+40,Students,STU2024043,StudentName,Inconsistent Casing / Whitespace,  saanvi shukla  ,Saanvi Shukla,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+41,Students,STU2024043,Department,Inconsistent Department Casing / Abbreviation,civil engineering,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+42,Students,STU2024043,Gender,Inconsistent Gender Casing,male,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+43,Students,STU2024044,StudentName,Inconsistent Casing / Whitespace,  amit agarwal  ,Amit Agarwal,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+44,Students,STU2024044,Department,Inconsistent Department Casing / Abbreviation, Electronics & Communication ,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+45,Students,STU2024044,Gender,Inconsistent Gender Casing,FEMALE,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+46,Students,STU2024045,StudentName,Inconsistent Casing / Whitespace,  naveen dagar  ,Naveen Dagar,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+47,Students,STU2024045,Department,Inconsistent Department Casing / Abbreviation,ECE,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+48,Students,STU2024045,Gender,Inconsistent Gender Casing, female ,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+49,Students,STU2024046,StudentName,Inconsistent Casing / Whitespace,  khushi rathore  ,Khushi Rathore,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+50,Students,STU2024046,Department,Inconsistent Department Casing / Abbreviation,COMPUTER SCIENCE,Computer Science,Standardized department name from alias/casing,2026-11-26 19:04:30
+51,Students,STU2024046,Gender,Inconsistent Gender Casing,male,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+52,Students,STU2024047,StudentName,Inconsistent Casing / Whitespace,  garima nair  ,Garima Nair,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+53,Students,STU2024047,Department,Inconsistent Department Casing / Abbreviation,INFORMATION TECHNOLOGY,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+54,Students,STU2024047,Gender,Inconsistent Gender Casing,feMale,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+55,Students,STU2024048,StudentName,Inconsistent Casing / Whitespace,  megha verma  ,Megha Verma,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+56,Students,STU2024048,Department,Inconsistent Department Casing / Abbreviation,civil engineering,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+57,Students,STU2024048,Gender,Inconsistent Gender Casing,MALE,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+58,Students,STU2024049,StudentName,Inconsistent Casing / Whitespace,  swati rathore  ,Swati Rathore,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+59,Students,STU2024049,Department,Inconsistent Department Casing / Abbreviation, Civil Engineering ,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+60,Students,STU2024049,Gender,Inconsistent Gender Casing,male,Male,Standardized gender casing to Title Case,2026-11-26 19:04:30
+61,Students,STU2024050,StudentName,Inconsistent Casing / Whitespace,  anushka iyer  ,Anushka Iyer,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+62,Students,STU2024050,Department,Inconsistent Department Casing / Abbreviation,COMPUTER SCIENCE,Computer Science,Standardized department name from alias/casing,2026-11-26 19:04:30
+63,Students,STU2024050,Gender,Inconsistent Gender Casing, female ,Female,Standardized gender casing to Title Case,2026-11-26 19:04:30
+64,Students,STU2024051,StudentName,Inconsistent Casing / Whitespace,  aarohi chopra  ,Aarohi Chopra,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+65,Students,STU2024051,Department,Inconsistent Department Casing / Abbreviation,MECHANICAL,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+66,Students,STU2024052,StudentName,Inconsistent Casing / Whitespace,  ayush malhotra  ,Ayush Malhotra,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+67,Students,STU2024052,Department,Inconsistent Department Casing / Abbreviation,  Mechanical Engineering  ,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+68,Students,STU2024053,StudentName,Inconsistent Casing / Whitespace,  hemant shukla  ,Hemant Shukla,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+69,Students,STU2024053,Department,Inconsistent Department Casing / Abbreviation,mechanical engineering,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+70,Students,STU2024054,StudentName,Inconsistent Casing / Whitespace,  khushi mehta  ,Khushi Mehta,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+71,Students,STU2024054,Department,Inconsistent Department Casing / Abbreviation,civil engineering,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+72,Students,STU2024055,StudentName,Inconsistent Casing / Whitespace,  ananya reddy  ,Ananya Reddy,Stripped whitespace and standardized Title Case,2026-11-26 19:04:30
+73,Students,STU2024055,Department,Inconsistent Department Casing / Abbreviation,civil engineering,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+74,Students,STU2024056,Department,Inconsistent Department Casing / Abbreviation,information technology,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+75,Students,STU2024057,Department,Inconsistent Department Casing / Abbreviation, Electronics & Communication ,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+76,Students,STU2024058,Department,Inconsistent Department Casing / Abbreviation,  Mechanical Engineering  ,Mechanical Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+77,Students,STU2024059,Department,Inconsistent Department Casing / Abbreviation,INFORMATION TECHNOLOGY,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+78,Students,STU2024060,Department,Inconsistent Department Casing / Abbreviation, Civil Engineering ,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+79,Students,STU2024061,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+80,Students,STU2024062,Department,Inconsistent Department Casing / Abbreviation,electronics & communication,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+81,Students,STU2024063,Department,Inconsistent Department Casing / Abbreviation, Electronics & Communication ,Electronics & Communication,Standardized department name from alias/casing,2026-11-26 19:04:30
+82,Students,STU2024064,Department,Inconsistent Department Casing / Abbreviation,information technology,Information Technology,Standardized department name from alias/casing,2026-11-26 19:04:30
+83,Students,STU2024065,Department,Inconsistent Department Casing / Abbreviation,CIVIL,Civil Engineering,Standardized department name from alias/casing,2026-11-26 19:04:30
+84,Students,STU2024071,Gender,Missing Gender,nan,Female,Imputed gender via first name classification,2026-11-26 19:04:30
+85,Students,STU2024072,Gender,Missing Gender,nan,Female,Imputed gender via first name classification,2026-11-26 19:04:30
+86,Students,STU2024073,Gender,Missing Gender,nan,Male,Imputed gender via first name classification,2026-11-26 19:04:30
+87,Students,STU2024074,Gender,Missing Gender,nan,Male,Imputed gender via first name classification,2026-11-26 19:04:30
+88,Students,STU2024075,Gender,Missing Gender,nan,Female,Imputed gender via first name classification,2026-11-26 19:04:30
+89,Students,STU2024081,Department,Missing / Invalid Department,nan,Computer Science,Imputed missing/invalid department to modal fallback,2026-11-26 19:04:30
+90,Students,STU2024082,Department,Missing / Invalid Department,nan,Computer Science,Imputed missing/invalid department to modal fallback,2026-11-26 19:04:30
+91,Attendance,STU2024121,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+92,Attendance,STU2024122,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+93,Attendance,STU2024123,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+94,Attendance,STU2024124,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+95,Attendance,STU2024125,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+96,Attendance,STU2024126,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+97,Attendance,STU2024127,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+98,Attendance,STU2024128,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate attendance row,2026-11-26 19:04:30
+99,Attendance,STU2024091,ClassesAttended,Out-of-range Value (> TotalClasses),112.0,100,Clipped attended classes exceeding max to 100,2026-11-26 19:04:30
+100,Attendance,STU2024091,AttendancePercentage,Inconsistent / Invalid Attendance Percentage,112.0,100.0,Recalculated attendance percentage from validated class counts,2026-11-26 19:04:30
+101,Attendance,STU2024092,ClassesAttended,Out-of-range Value (> TotalClasses),105.0,100,Clipped attended classes exceeding max to 100,2026-11-26 19:04:30
+102,Attendance,STU2024092,AttendancePercentage,Inconsistent / Invalid Attendance Percentage,105.0,100.0,Recalculated attendance percentage from validated class counts,2026-11-26 19:04:30
+103,Attendance,STU2024093,ClassesAttended,Out-of-range Value (Negative),-4.0,0,Clipped negative attendance to 0,2026-11-26 19:04:30
+104,Attendance,STU2024093,AttendancePercentage,Inconsistent / Invalid Attendance Percentage,-4.0,0.0,Recalculated attendance percentage from validated class counts,2026-11-26 19:04:30
+105,Marks,STU2024084-CS303,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+106,Marks,STU2024084-CS304,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+107,Marks,STU2024084-CS305,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+108,Marks,STU2024084-CS306,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+109,Marks,STU2024085-CS301,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+110,Marks,STU2024085-CS302,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+111,Marks,STU2024085-CS303,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+112,Marks,STU2024085-CS304,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+113,Marks,STU2024085-CS305,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+114,Marks,STU2024085-CS306,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+115,Marks,STU2024086-CS301,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+116,Marks,STU2024086-CS302,All,Duplicate Record,Duplicate Row,Removed,Removed duplicate student-subject mark record,2026-11-26 19:04:30
+117,Marks,STU2024011-CS301,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+118,Marks,STU2024034-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+119,Marks,STU2024034-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+120,Marks,STU2024035-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+121,Marks,STU2024035-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+122,Marks,STU2024036-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+123,Marks,STU2024036-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+124,Marks,STU2024037-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+125,Marks,STU2024037-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+126,Marks,STU2024038-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+127,Marks,STU2024038-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+128,Marks,STU2024039-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+129,Marks,STU2024039-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+130,Marks,STU2024040-CS303,TotalMarks,Absent Exam Record,"EndSem: 'AB', Total: 'AB'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+131,Marks,STU2024040-CS306,TotalMarks,Absent Exam Record,"EndSem: 'BLANK', Total: 'BLANK'",0.0 (Flagged Absent),"Set TotalMarks to 0, flagged IsAbsent=True, marked as Fail",2026-11-26 19:04:30
+132,Marks,STU2024042-CS305,TotalMarks,Inconsistent / Out-of-range Total Marks,69.0,49.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+133,Marks,STU2024044-CS303,TotalMarks,Inconsistent / Out-of-range Total Marks,79.0,58.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+134,Marks,STU2024046-CS301,TotalMarks,Inconsistent / Out-of-range Total Marks,64.0,42.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+135,Marks,STU2024052-CS305,InternalMarks,Out-of-range Value (Negative),-5.0,0.0,Clipped negative internal marks to 0.0,2026-11-26 19:04:30
+136,Marks,STU2024052-CS305,TotalMarks,Inconsistent / Out-of-range Total Marks,55.0,38.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+137,Marks,STU2024052-CS306,TotalMarks,Inconsistent / Out-of-range Total Marks,-10.0,55.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+138,Marks,STU2024054-CS303,InternalMarks,Out-of-range Value (> 30),38.0,30.0,Clipped internal marks exceeding maximum 30 to 30.0,2026-11-26 19:04:30
+139,Marks,STU2024054-CS303,TotalMarks,Inconsistent / Out-of-range Total Marks,33.0,50.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+140,Marks,STU2024054-CS304,MidtermMarks,Out-of-range Value (> 20),26.0,20.0,Clipped midterm marks exceeding maximum 20 to 20.0,2026-11-26 19:04:30
+141,Marks,STU2024054-CS304,TotalMarks,Inconsistent / Out-of-range Total Marks,36.0,49.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+142,Marks,STU2024054-CS305,EndSemMarks,Out-of-range Value (> 50),62.0,50.0,Clipped endsem marks exceeding maximum 50 to 50.0,2026-11-26 19:04:30
+143,Marks,STU2024054-CS305,TotalMarks,Inconsistent / Out-of-range Total Marks,60.0,84.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30
+144,Marks,STU2024054-CS306,TotalMarks,Inconsistent / Out-of-range Total Marks,118.0,53.0,Recalculated TotalMarks as sum of validated components (Internal + Midterm + EndSem),2026-11-26 19:04:30

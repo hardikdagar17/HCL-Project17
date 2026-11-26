@@ -1,0 +1,501 @@
+StudentID,StudentName,Gender,Department,Section,Semester,TotalSubjects,OverallTotalMarks,MaxPossibleMarks,AverageMarks,SubjectsFailed,TotalCredits,WeightedGradePoints,OverallPercentage,GPA,TotalClasses,ClassesAttended,AttendancePercentage,OverallGrade,GradeClassification,ResultStatus,IsExamEligible,AttendanceStatus,RiskCategory,Rank,DenseRank,DeptRank
+STU2024134,Priya Trivedi,Female,Electronics & Communication,A,Semester 3,6,578.0,600,96.33,0,20,197.0,96.33,9.85,100,74,74.0,A+,Outstanding,Passed,False,Low / Condonation (65-74%),Attendance Risk,1,1,1
+STU2024016,Shaurya Kulkarni,Male,Information Technology,A,Semester 3,6,570.0,600,95.0,0,20,200.0,95.0,10.0,100,98,98.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,2,2,1
+STU2024097,Garima Reddy,Female,Information Technology,B,Semester 3,6,570.0,600,95.0,0,20,200.0,95.0,10.0,100,100,100.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,2,2,1
+STU2024139,Mayank Rathore,Male,Computer Science,A,Semester 3,6,565.0,600,94.17,0,20,197.0,94.17,9.85,100,72,72.0,A+,Outstanding,Passed,False,Low / Condonation (65-74%),Attendance Risk,4,3,1
+STU2024059,Dev Saxena,Male,Information Technology,A,Semester 3,6,564.0,600,94.0,0,20,193.0,94.0,9.65,100,84,84.0,A+,Outstanding,Passed,True,Satisfactory (75-84%),Safe / Good Standing,5,4,3
+STU2024334,Aditya Nair,Male,Electronics & Communication,A,Semester 3,6,562.0,600,93.67,0,20,197.0,93.67,9.85,100,95,95.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,6,5,2
+STU2024312,Manish Deshmukh,Male,Computer Science,B,Semester 3,6,560.0,600,93.33,0,20,196.0,93.33,9.8,100,76,76.0,A+,Outstanding,Passed,True,Satisfactory (75-84%),Safe / Good Standing,7,6,2
+STU2024363,Arjun Bansal,Male,Mechanical Engineering,A,Semester 3,6,554.0,600,92.33,0,20,190.0,92.33,9.5,100,88,88.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,8,7,1
+STU2024429,Siddharth Deshmukh,Male,Computer Science,A,Semester 3,6,553.0,600,92.17,0,20,194.0,92.17,9.7,100,97,97.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,9,8,3
+STU2024152,Rashmi Bansal,Female,Information Technology,B,Semester 3,6,551.0,600,91.83,0,20,197.0,91.83,9.85,100,72,72.0,A+,Outstanding,Passed,False,Low / Condonation (65-74%),Attendance Risk,10,9,4
+STU2024107,Rohan Bhatia,Male,Computer Science,A,Semester 3,6,549.0,600,91.5,0,20,190.0,91.5,9.5,100,92,92.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,11,10,4
+STU2024225,Varun Malhotra,Male,Information Technology,B,Semester 3,6,548.0,600,91.33,0,20,193.0,91.33,9.65,100,57,57.0,A+,Outstanding,Passed,False,Detained / Critical (<65%),Attendance Risk,12,11,5
+STU2024250,Kabir Iyer,Male,Mechanical Engineering,A,Semester 3,6,546.0,600,91.0,0,20,190.0,91.0,9.5,100,92,92.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,13,12,2
+STU2024484,Meera Bansal,Female,Civil Engineering,B,Semester 3,6,542.0,600,90.33,0,20,190.0,90.33,9.5,100,98,98.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,14,13,1
+STU2024329,Riya Mehta,Female,Electronics & Communication,B,Semester 3,6,541.0,600,90.17,0,20,187.0,90.17,9.35,100,77,77.0,A+,Outstanding,Passed,True,Satisfactory (75-84%),Safe / Good Standing,15,14,3
+STU2024361,Kavita Kulkarni,Female,Electronics & Communication,A,Semester 3,6,541.0,600,90.17,0,20,192.0,90.17,9.6,100,75,75.0,A+,Outstanding,Passed,True,Satisfactory (75-84%),Safe / Good Standing,15,14,3
+STU2024001,Vivaan Yadav,Male,Electronics & Communication,A,Semester 3,6,540.0,600,90.0,0,20,200.0,90.0,10.0,100,95,95.0,A+,Outstanding,Passed,True,Excellent (>=85%),Safe / Good Standing,17,15,5
+STU2024111,Mohit Pandey,Male,Civil Engineering,B,Semester 3,6,540.0,600,90.0,0,20,190.0,90.0,9.5,100,79,79.0,A+,Outstanding,Passed,True,Satisfactory (75-84%),Safe / Good Standing,17,15,2
+STU2024017,Neha Dagar,Female,Civil Engineering,A,Semester 3,6,539.0,600,89.83,0,20,197.0,89.83,9.85,100,90,90.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,19,16,3
+STU2024207,Kartik Bhatia,Male,Mechanical Engineering,A,Semester 3,6,539.0,600,89.83,0,20,190.0,89.83,9.5,100,95,95.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,19,16,3
+STU2024243,Rishabh Dubey,Male,Mechanical Engineering,B,Semester 3,6,539.0,600,89.83,0,20,193.0,89.83,9.65,100,85,85.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,19,16,3
+STU2024397,Barkha Kulkarni,Female,Civil Engineering,A,Semester 3,6,539.0,600,89.83,0,20,189.0,89.83,9.45,100,98,98.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,19,16,3
+STU2024283,Riya Shukla,Female,Information Technology,B,Semester 3,6,537.0,600,89.5,0,20,191.0,89.5,9.55,100,73,73.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,23,17,6
+STU2024359,Diya Shah,Female,Computer Science,B,Semester 3,6,537.0,600,89.5,0,20,187.0,89.5,9.35,100,88,88.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,23,17,5
+STU2024076,Pooja Kulkarni,Female,Mechanical Engineering,A,Semester 3,6,533.0,600,88.83,0,20,184.0,88.83,9.2,100,79,79.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,25,18,5
+STU2024471,Varun Patel,Male,Information Technology,A,Semester 3,6,533.0,600,88.83,0,20,187.0,88.83,9.35,100,80,80.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,25,18,7
+STU2024198,Khushi Joshi,Female,Information Technology,B,Semester 3,6,532.0,600,88.67,0,20,193.0,88.67,9.65,100,82,82.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,27,19,8
+STU2024445,Pooja Singh,Female,Civil Engineering,B,Semester 3,6,531.0,600,88.5,0,20,187.0,88.5,9.35,100,73,73.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,28,20,5
+STU2024481,Nikhil Gupta,Male,Civil Engineering,A,Semester 3,6,531.0,600,88.5,0,20,190.0,88.5,9.5,100,45,45.0,A,Excellent,Passed,False,Detained / Critical (<65%),Attendance Risk,28,20,5
+STU2024013,Rudra Shukla,Male,Computer Science,B,Semester 3,6,530.0,600,88.33,0,20,186.0,88.33,9.3,100,94,94.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,30,21,6
+STU2024390,Chirag Bansal,Male,Information Technology,B,Semester 3,6,530.0,600,88.33,0,20,188.0,88.33,9.4,100,79,79.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,30,21,9
+STU2024421,Kritika Pandey,Female,Mechanical Engineering,B,Semester 3,6,530.0,600,88.33,0,20,186.0,88.33,9.3,100,72,72.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,30,21,6
+STU2024047,Garima Nair,Female,Information Technology,B,Semester 3,6,524.0,600,87.33,0,20,183.0,87.33,9.15,100,70,70.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,33,22,10
+STU2024206,Khushi Bansal,Female,Mechanical Engineering,B,Semester 3,6,523.0,600,87.17,0,20,185.0,87.17,9.25,100,88,88.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,34,23,7
+STU2024311,Pooja Choudhary,Female,Electronics & Communication,B,Semester 3,6,522.0,600,87.0,0,20,188.0,87.0,9.4,100,98,98.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,35,24,6
+STU2024330,Myra Bhatia,Female,Computer Science,B,Semester 3,6,522.0,600,87.0,0,20,187.0,87.0,9.35,100,77,77.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,35,24,7
+STU2024113,Komal Chopra,Female,Electronics & Communication,B,Semester 3,6,518.0,600,86.33,0,20,183.0,86.33,9.15,100,86,86.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,37,25,7
+STU2024123,Garima Agarwal,Female,Mechanical Engineering,A,Semester 3,6,517.0,600,86.17,0,20,187.0,86.17,9.35,100,96,96.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,38,26,8
+STU2024263,Diya Verma,Female,Mechanical Engineering,B,Semester 3,6,516.0,600,86.0,0,20,178.0,86.0,8.9,100,81,81.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,39,27,9
+STU2024443,Riya Iyer,Female,Civil Engineering,B,Semester 3,6,515.0,600,85.83,0,20,182.0,85.83,9.1,100,75,75.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,40,28,7
+STU2024474,Suraj Chopra,Male,Computer Science,A,Semester 3,6,512.0,600,85.33,0,20,184.0,85.33,9.2,100,100,100.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,41,29,8
+STU2024331,Reyansh Deshmukh,Male,Civil Engineering,A,Semester 3,6,510.0,600,85.0,0,20,177.0,85.0,8.85,100,97,97.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,42,30,8
+STU2024248,Naveen Bhatia,Male,Mechanical Engineering,A,Semester 3,6,508.0,600,84.67,0,20,182.0,84.67,9.1,100,83,83.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,43,31,10
+STU2024164,Siddharth Joshi,Male,Computer Science,A,Semester 3,6,507.0,600,84.5,0,20,183.0,84.5,9.15,100,70,70.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,44,32,9
+STU2024290,Angel Kumar,Female,Civil Engineering,B,Semester 3,6,506.0,600,84.33,0,20,181.0,84.33,9.05,100,76,76.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,45,33,9
+STU2024119,Abhishek Bansal,Male,Computer Science,B,Semester 3,6,505.0,600,84.17,0,20,180.0,84.17,9.0,100,84,84.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,46,34,10
+STU2024291,Karan Verma,Male,Information Technology,B,Semester 3,6,505.0,600,84.17,0,20,183.0,84.17,9.15,100,86,86.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,46,34,11
+STU2024366,Komal Choudhary,Female,Information Technology,B,Semester 3,6,505.0,600,84.17,0,20,178.0,84.17,8.9,100,64,64.0,A,Excellent,Passed,False,Detained / Critical (<65%),Attendance Risk,46,34,11
+STU2024456,Swati Bansal,Female,Mechanical Engineering,A,Semester 3,6,505.0,600,84.17,0,20,177.0,84.17,8.85,100,69,69.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,46,34,11
+STU2024493,Garima Shukla,Female,Civil Engineering,A,Semester 3,6,505.0,600,84.17,0,20,181.0,84.17,9.05,100,91,91.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,46,34,10
+STU2024300,Nikhil Gupta,Male,Mechanical Engineering,A,Semester 3,6,504.0,600,84.0,0,20,174.0,84.0,8.7,100,69,69.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,51,35,12
+STU2024165,Muskan Kumar,Female,Computer Science,A,Semester 3,6,502.0,600,83.67,0,20,180.0,83.67,9.0,100,67,67.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,52,36,11
+STU2024391,Ayaan Mehta,Male,Information Technology,A,Semester 3,6,501.0,600,83.5,0,20,181.0,83.5,9.05,100,98,98.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,53,37,13
+STU2024462,Atharva Dagar,Male,Electronics & Communication,A,Semester 3,6,501.0,600,83.5,0,20,179.0,83.5,8.95,100,80,80.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,53,37,8
+STU2024293,Rajesh Bhatia,Male,Electronics & Communication,B,Semester 3,6,500.0,600,83.33,0,20,177.0,83.33,8.85,100,100,100.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,55,38,9
+STU2024324,Palak Agarwal,Female,Information Technology,B,Semester 3,6,499.0,600,83.17,0,20,176.0,83.17,8.8,100,73,73.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,56,39,14
+STU2024125,Abhishek Mishra,Male,Computer Science,A,Semester 3,6,498.0,600,83.0,0,20,179.0,83.0,8.95,100,74,74.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,57,40,12
+STU2024280,Rajesh Dubey,Male,Civil Engineering,A,Semester 3,6,498.0,600,83.0,0,20,177.0,83.0,8.85,100,93,93.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,57,40,11
+STU2024320,Sneha Reddy,Female,Mechanical Engineering,B,Semester 3,6,498.0,600,83.0,0,20,181.0,83.0,9.05,100,60,60.0,A,Excellent,Passed,False,Detained / Critical (<65%),Attendance Risk,57,40,13
+STU2024170,Anika Saxena,Female,Information Technology,A,Semester 3,6,497.0,600,82.83,0,20,173.0,82.83,8.65,100,90,90.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,60,41,15
+STU2024466,Angel Patel,Female,Information Technology,B,Semester 3,6,496.0,600,82.67,0,20,177.0,82.67,8.85,100,74,74.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,61,42,16
+STU2024489,Kavita Bansal,Female,Computer Science,A,Semester 3,6,496.0,600,82.67,0,20,169.0,82.67,8.45,100,84,84.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,61,42,13
+STU2024427,Navya Reddy,Female,Electronics & Communication,B,Semester 3,6,495.0,600,82.5,0,20,172.0,82.5,8.6,100,91,91.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,63,43,10
+STU2024027,Ayush Shukla,Male,Electronics & Communication,A,Semester 3,6,493.0,600,82.17,0,20,176.0,82.17,8.8,100,76,76.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,64,44,11
+STU2024108,Rudra Saxena,Male,Civil Engineering,B,Semester 3,6,493.0,600,82.17,0,20,179.0,82.17,8.95,100,75,75.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,64,44,12
+STU2024142,Preeti Choudhary,Female,Mechanical Engineering,A,Semester 3,6,493.0,600,82.17,0,20,172.0,82.17,8.6,100,75,75.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,64,44,14
+STU2024478,Sakshi Shah,Female,Mechanical Engineering,B,Semester 3,6,493.0,600,82.17,0,20,171.0,82.17,8.55,100,56,56.0,A,Excellent,Passed,False,Detained / Critical (<65%),Attendance Risk,64,44,14
+STU2024043,Saanvi Shukla,Male,Civil Engineering,A,Semester 3,6,492.0,600,82.0,0,20,177.0,82.0,8.85,100,78,78.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,68,45,13
+STU2024435,Abhishek Kumar,Male,Computer Science,B,Semester 3,6,490.0,600,81.67,0,20,173.0,81.67,8.65,100,87,87.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,69,46,14
+STU2024327,Deepak Dubey,Male,Information Technology,A,Semester 3,6,489.0,600,81.5,0,20,176.0,81.5,8.8,100,93,93.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,70,47,17
+STU2024274,Ayush Kulkarni,Male,Electronics & Communication,A,Semester 3,6,487.0,600,81.17,0,20,173.0,81.17,8.65,100,68,68.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,71,48,12
+STU2024145,Sai Singh,Male,Mechanical Engineering,A,Semester 3,6,486.0,600,81.0,0,20,173.0,81.0,8.65,100,79,79.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,72,49,16
+STU2024217,Aadhya Kumar,Female,Electronics & Communication,B,Semester 3,6,486.0,600,81.0,0,20,173.0,81.0,8.65,100,58,58.0,A,Excellent,Passed,False,Detained / Critical (<65%),Attendance Risk,72,49,13
+STU2024118,Meera Dubey,Female,Mechanical Engineering,B,Semester 3,6,483.0,600,80.5,0,20,170.0,80.5,8.5,100,74,74.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,74,50,17
+STU2024114,Amit Iyer,Male,Computer Science,B,Semester 3,6,482.0,600,80.33,0,20,170.0,80.33,8.5,100,61,61.0,A,Excellent,Passed,False,Detained / Critical (<65%),Attendance Risk,75,51,15
+STU2024130,Anushka Verma,Female,Electronics & Communication,A,Semester 3,6,482.0,600,80.33,0,20,177.0,80.33,8.85,100,89,89.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,75,51,14
+STU2024434,Diya Shah,Female,Electronics & Communication,A,Semester 3,6,482.0,600,80.33,0,20,170.0,80.33,8.5,100,78,78.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,75,51,14
+STU2024002,Jyoti Malhotra,Female,Civil Engineering,A,Semester 3,6,480.0,600,80.0,0,20,180.0,80.0,9.0,100,88,88.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,78,52,14
+STU2024008,Deepak Malhotra,Male,Computer Science,B,Semester 3,6,480.0,600,80.0,0,20,176.0,80.0,8.8,100,88,88.0,A,Excellent,Passed,True,Excellent (>=85%),Safe / Good Standing,78,52,16
+STU2024009,Kavita Pandey,Female,Electronics & Communication,A,Semester 3,6,480.0,600,80.0,0,20,177.0,80.0,8.85,100,84,84.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,78,52,16
+STU2024026,Akash Reddy,Male,Computer Science,B,Semester 3,6,480.0,600,80.0,0,20,172.0,80.0,8.6,100,73,73.0,A,Excellent,Passed,False,Low / Condonation (65-74%),Attendance Risk,78,52,16
+STU2024153,Nikhil Joshi,Male,Civil Engineering,B,Semester 3,6,480.0,600,80.0,0,20,170.0,80.0,8.5,100,75,75.0,A,Excellent,Passed,True,Satisfactory (75-84%),Safe / Good Standing,78,52,14
+STU2024015,Meera Agarwal,Female,Electronics & Communication,A,Semester 3,6,479.0,600,79.83,0,20,177.0,79.83,8.85,100,82,82.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,83,53,17
+STU2024061,Muskan Chopra,Female,Electronics & Communication,A,Semester 3,6,479.0,600,79.83,0,20,171.0,79.83,8.55,100,92,92.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,83,53,17
+STU2024078,Abhishek Kulkarni,Male,Information Technology,B,Semester 3,6,479.0,600,79.83,0,20,172.0,79.83,8.6,100,86,86.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,83,53,18
+STU2024212,Yash Reddy,Male,Electronics & Communication,B,Semester 3,6,479.0,600,79.83,0,20,172.0,79.83,8.6,100,79,79.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,83,53,17
+STU2024278,Manish Shukla,Male,Civil Engineering,B,Semester 3,6,479.0,600,79.83,0,20,170.0,79.83,8.5,100,83,83.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,83,53,16
+STU2024272,Anika Gupta,Female,Mechanical Engineering,A,Semester 3,6,478.0,600,79.67,0,20,170.0,79.67,8.5,100,80,80.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,88,54,18
+STU2024440,Meera Nair,Female,Civil Engineering,B,Semester 3,6,478.0,600,79.67,0,20,174.0,79.67,8.7,100,66,66.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,88,54,17
+STU2024024,Myra Deshmukh,Female,Mechanical Engineering,A,Semester 3,6,477.0,600,79.5,0,20,171.0,79.5,8.55,100,84,84.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,90,55,19
+STU2024095,Ayaan Yadav,Male,Electronics & Communication,B,Semester 3,6,477.0,600,79.5,0,20,171.0,79.5,8.55,100,73,73.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,90,55,20
+STU2024055,Ananya Reddy,Female,Civil Engineering,B,Semester 3,6,476.0,600,79.33,0,20,170.0,79.33,8.5,100,78,78.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,92,56,18
+STU2024266,Shruti Choudhary,Female,Civil Engineering,B,Semester 3,6,476.0,600,79.33,0,20,168.0,79.33,8.4,100,97,97.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,92,56,18
+STU2024345,Anika Shah,Female,Information Technology,A,Semester 3,6,476.0,600,79.33,0,20,168.0,79.33,8.4,100,85,85.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,92,56,19
+STU2024098,Ananya Kumar,Female,Electronics & Communication,A,Semester 3,6,475.0,600,79.17,0,20,170.0,79.17,8.5,100,87,87.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,95,57,21
+STU2024304,Dhruv Goyal,Male,Electronics & Communication,B,Semester 3,6,475.0,600,79.17,0,20,167.0,79.17,8.35,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,95,57,21
+STU2024347,Sneha Dagar,Female,Mechanical Engineering,A,Semester 3,6,474.0,600,79.0,0,20,171.0,79.0,8.55,100,89,89.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,97,58,20
+STU2024389,Ayush Kulkarni,Male,Electronics & Communication,B,Semester 3,6,473.0,600,78.83,0,20,172.0,78.83,8.6,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,98,59,23
+STU2024084,Deepika Malhotra,Female,Mechanical Engineering,A,Semester 3,6,472.0,600,78.67,0,20,166.0,78.67,8.3,100,92,92.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,99,60,21
+STU2024428,Nikhil Trivedi,Male,Information Technology,A,Semester 3,6,471.0,600,78.5,0,20,166.0,78.5,8.3,100,79,79.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,100,61,20
+STU2024458,Khushi Joshi,Female,Information Technology,B,Semester 3,6,470.0,600,78.33,0,20,166.0,78.33,8.3,100,87,87.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,101,62,21
+STU2024385,Priya Bansal,Female,Mechanical Engineering,A,Semester 3,6,469.0,600,78.17,0,20,163.0,78.17,8.15,100,84,84.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,102,63,22
+STU2024032,Komal Saxena,Female,Information Technology,A,Semester 3,6,466.0,600,77.67,0,20,166.0,77.67,8.3,100,68,68.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,103,64,22
+STU2024171,Shaurya Sharma,Male,Mechanical Engineering,B,Semester 3,6,466.0,600,77.67,0,20,171.0,77.67,8.55,100,71,71.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,103,64,23
+STU2024236,Deepak Rathore,Male,Computer Science,B,Semester 3,6,466.0,600,77.67,0,20,168.0,77.67,8.4,100,70,70.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,103,64,18
+STU2024325,Payal Bansal,Female,Mechanical Engineering,A,Semester 3,6,466.0,600,77.67,0,20,164.0,77.67,8.2,100,68,68.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,103,64,23
+STU2024352,Shreya Choudhary,Female,Civil Engineering,B,Semester 3,6,466.0,600,77.67,0,20,162.0,77.67,8.1,100,76,76.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,103,64,20
+STU2024082,Atharva Goyal,Male,Computer Science,A,Semester 3,6,462.0,600,77.0,0,20,166.0,77.0,8.3,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,108,65,19
+STU2024156,Aditi Patel,Female,Computer Science,A,Semester 3,6,462.0,600,77.0,0,20,166.0,77.0,8.3,100,95,95.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,108,65,19
+STU2024193,Mohit Goyal,Male,Mechanical Engineering,A,Semester 3,6,461.0,600,76.83,0,20,163.0,76.83,8.15,100,68,68.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,110,66,25
+STU2024188,Divya Singh,Female,Electronics & Communication,A,Semester 3,6,460.0,600,76.67,0,20,166.0,76.67,8.3,100,78,78.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,111,67,24
+STU2024395,Sameer Gupta,Male,Information Technology,B,Semester 3,6,460.0,600,76.67,0,20,166.0,76.67,8.3,100,81,81.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,111,67,23
+STU2024408,Rishabh Kulkarni,Male,Electronics & Communication,B,Semester 3,6,459.0,600,76.5,0,20,168.0,76.5,8.4,100,53,53.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,113,68,25
+STU2024137,Akash Reddy,Male,Information Technology,A,Semester 3,6,458.0,600,76.33,0,20,164.0,76.33,8.2,100,98,98.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,114,69,24
+STU2024271,Priya Shah,Female,Information Technology,B,Semester 3,6,458.0,600,76.33,0,20,163.0,76.33,8.15,100,56,56.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,114,69,24
+STU2024306,Priya Mehta,Female,Information Technology,A,Semester 3,6,458.0,600,76.33,0,20,164.0,76.33,8.2,100,79,79.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,114,69,24
+STU2024321,Vihaan Rathore,Male,Electronics & Communication,A,Semester 3,6,458.0,600,76.33,0,20,166.0,76.33,8.3,100,72,72.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,114,69,26
+STU2024323,Garima Dagar,Female,Civil Engineering,A,Semester 3,6,458.0,600,76.33,0,20,164.0,76.33,8.2,100,81,81.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,114,69,21
+STU2024384,Akash Dagar,Male,Civil Engineering,A,Semester 3,6,458.0,600,76.33,0,20,163.0,76.33,8.15,100,83,83.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,114,69,21
+STU2024197,Chirag Kumar,Male,Civil Engineering,B,Semester 3,6,457.0,600,76.17,0,20,166.0,76.17,8.3,100,79,79.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,120,70,23
+STU2024386,Vikram Bansal,Male,Mechanical Engineering,A,Semester 3,6,457.0,600,76.17,0,20,165.0,76.17,8.25,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,120,70,26
+STU2024319,Prachi Iyer,Female,Mechanical Engineering,A,Semester 3,6,455.0,600,75.83,0,20,159.0,75.83,7.95,100,89,89.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,122,71,27
+STU2024099,Palak Pandey,Female,Electronics & Communication,B,Semester 3,6,454.0,600,75.67,0,20,162.0,75.67,8.1,100,64,64.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,123,72,27
+STU2024215,Hemant Choudhary,Male,Computer Science,B,Semester 3,6,454.0,600,75.67,0,20,164.0,75.67,8.2,100,85,85.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,123,72,21
+STU2024297,Pari Shukla,Female,Electronics & Communication,B,Semester 3,6,454.0,600,75.67,0,20,167.0,75.67,8.35,100,70,70.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,123,72,27
+STU2024457,Krishna Sharma,Male,Civil Engineering,A,Semester 3,6,454.0,600,75.67,0,20,161.0,75.67,8.05,100,95,95.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,123,72,24
+STU2024454,Abhishek Chopra,Male,Information Technology,A,Semester 3,6,453.0,600,75.5,0,20,159.0,75.5,7.95,100,88,88.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,127,73,27
+STU2024068,Nikhil Kumar,Male,Information Technology,B,Semester 3,6,452.0,600,75.33,0,20,160.0,75.33,8.0,100,73,73.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,128,74,28
+STU2024265,Gaurav Pandey,Male,Information Technology,A,Semester 3,6,451.0,600,75.17,0,20,164.0,75.17,8.2,100,73,73.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,129,75,29
+STU2024057,Sneha Mehta,Female,Electronics & Communication,A,Semester 3,6,450.0,600,75.0,0,20,162.0,75.0,8.1,100,59,59.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,130,76,29
+STU2024332,Rajesh Pandey,Male,Information Technology,B,Semester 3,6,450.0,600,75.0,0,20,157.0,75.0,7.85,100,70,70.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,130,76,30
+STU2024376,Aadhya Gupta,Female,Mechanical Engineering,B,Semester 3,6,450.0,600,75.0,0,20,161.0,75.0,8.05,100,90,90.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,130,76,28
+STU2024257,Sara Bhatia,Female,Civil Engineering,B,Semester 3,6,449.0,600,74.83,0,20,160.0,74.83,8.0,100,75,75.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,133,77,25
+STU2024239,Anushka Malhotra,Female,Mechanical Engineering,B,Semester 3,6,447.0,600,74.5,0,20,157.0,74.5,7.85,100,86,86.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,134,78,29
+STU2024396,Mohit Iyer,Male,Civil Engineering,B,Semester 3,6,447.0,600,74.5,0,20,157.0,74.5,7.85,100,73,73.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,134,78,26
+STU2024375,Saanvi Yadav,Female,Electronics & Communication,B,Semester 3,6,446.0,600,74.33,0,20,160.0,74.33,8.0,100,79,79.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,136,79,30
+STU2024010,Yash Malhotra,Male,Mechanical Engineering,A,Semester 3,6,445.0,600,74.17,0,20,160.0,74.17,8.0,100,62,62.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,137,80,30
+STU2024065,Komal Dagar,Female,Civil Engineering,A,Semester 3,6,445.0,600,74.17,0,20,160.0,74.17,8.0,100,70,70.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,137,80,27
+STU2024071,Navya Yadav,Female,Civil Engineering,A,Semester 3,6,445.0,600,74.17,0,20,163.0,74.17,8.15,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,137,80,27
+STU2024355,Shruti Shah,Female,Information Technology,B,Semester 3,6,444.0,600,74.0,0,20,160.0,74.0,8.0,100,93,93.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,140,81,31
+STU2024149,Dev Mehta,Male,Computer Science,A,Semester 3,6,443.0,600,73.83,0,20,159.0,73.83,7.95,100,98,98.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,141,82,22
+STU2024194,Saloni Pandey,Female,Information Technology,A,Semester 3,6,443.0,600,73.83,0,20,163.0,73.83,8.15,100,83,83.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,141,82,32
+STU2024419,Sai Reddy,Male,Civil Engineering,B,Semester 3,6,443.0,600,73.83,0,20,161.0,73.83,8.05,100,69,69.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,141,82,29
+STU2024073,Rahul Deshmukh,Male,Mechanical Engineering,B,Semester 3,6,442.0,600,73.67,0,20,160.0,73.67,8.0,100,98,98.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,144,83,31
+STU2024128,Komal Goyal,Female,Mechanical Engineering,B,Semester 3,6,442.0,600,73.67,0,20,156.0,73.67,7.8,100,89,89.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,144,83,31
+STU2024413,Preeti Deshmukh,Female,Civil Engineering,A,Semester 3,6,442.0,600,73.67,0,20,156.0,73.67,7.8,100,66,66.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,144,83,30
+STU2024432,Shruti Yadav,Female,Electronics & Communication,B,Semester 3,6,441.0,600,73.5,0,20,158.0,73.5,7.9,100,73,73.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,147,84,31
+STU2024044,Amit Agarwal,Female,Electronics & Communication,A,Semester 3,6,439.0,600,73.17,0,20,158.0,73.17,7.9,100,84,84.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,148,85,32
+STU2024284,Jyoti Choudhary,Female,Computer Science,A,Semester 3,6,439.0,600,73.17,0,20,164.0,73.17,8.2,100,78,78.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,148,85,23
+STU2024407,Rajesh Mishra,Male,Mechanical Engineering,A,Semester 3,6,439.0,600,73.17,0,20,157.0,73.17,7.85,100,85,85.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,148,85,33
+STU2024365,Simran Deshmukh,Female,Mechanical Engineering,B,Semester 3,6,437.0,600,72.83,0,20,157.0,72.83,7.85,100,75,75.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,151,86,34
+STU2024403,Shaurya Mishra,Male,Civil Engineering,A,Semester 3,6,437.0,600,72.83,0,20,158.0,72.83,7.9,100,83,83.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,151,86,31
+STU2024317,Pranav Bhatia,Male,Computer Science,B,Semester 3,6,436.0,600,72.67,0,20,157.0,72.67,7.85,100,69,69.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,153,87,24
+STU2024144,Megha Mishra,Female,Electronics & Communication,B,Semester 3,6,435.0,600,72.5,0,20,158.0,72.5,7.9,100,80,80.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,154,88,33
+STU2024163,Aadhya Singh,Female,Mechanical Engineering,A,Semester 3,6,435.0,600,72.5,0,20,154.0,72.5,7.7,100,85,85.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,154,88,35
+STU2024178,Deepika Kumar,Female,Mechanical Engineering,B,Semester 3,6,435.0,600,72.5,0,20,160.0,72.5,8.0,100,78,78.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,154,88,35
+STU2024184,Atharva Mishra,Male,Mechanical Engineering,B,Semester 3,6,435.0,600,72.5,0,20,158.0,72.5,7.9,100,69,69.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,154,88,35
+STU2024349,Vivaan Singh,Male,Information Technology,A,Semester 3,6,435.0,600,72.5,0,20,159.0,72.5,7.95,100,90,90.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,154,88,33
+STU2024483,Ishaan Saxena,Male,Electronics & Communication,B,Semester 3,6,435.0,600,72.5,0,20,157.0,72.5,7.85,100,71,71.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,154,88,33
+STU2024072,Sakshi Mehta,Female,Electronics & Communication,A,Semester 3,6,434.0,600,72.33,0,20,159.0,72.33,7.95,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,160,89,35
+STU2024201,Pranav Singh,Male,Computer Science,B,Semester 3,6,434.0,600,72.33,0,20,160.0,72.33,8.0,100,74,74.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,160,89,25
+STU2024468,Sameer Agarwal,Male,Information Technology,A,Semester 3,6,434.0,600,72.33,0,20,158.0,72.33,7.9,100,99,99.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,160,89,34
+STU2024368,Preeti Nair,Female,Mechanical Engineering,B,Semester 3,6,432.0,600,72.0,0,20,157.0,72.0,7.85,100,89,89.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,163,90,38
+STU2024486,Shreya Iyer,Female,Civil Engineering,A,Semester 3,6,432.0,600,72.0,0,20,157.0,72.0,7.85,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,163,90,32
+STU2024067,Krishna Dagar,Male,Electronics & Communication,A,Semester 3,6,431.0,600,71.83,0,20,155.0,71.83,7.75,100,86,86.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,165,91,36
+STU2024228,Tushar Trivedi,Male,Computer Science,B,Semester 3,6,431.0,600,71.83,0,20,156.0,71.83,7.8,100,61,61.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,165,91,26
+STU2024494,Manish Malhotra,Male,Information Technology,B,Semester 3,6,431.0,600,71.83,0,20,154.0,71.83,7.7,100,58,58.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,165,91,35
+STU2024281,Shivam Dubey,Male,Electronics & Communication,A,Semester 3,6,429.0,600,71.5,0,20,150.0,71.5,7.5,100,89,89.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,168,92,37
+STU2024399,Dev Bhatia,Male,Electronics & Communication,A,Semester 3,6,429.0,600,71.5,0,20,154.0,71.5,7.7,100,77,77.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,168,92,37
+STU2024296,Jyoti Verma,Female,Mechanical Engineering,A,Semester 3,6,428.0,600,71.33,0,20,154.0,71.33,7.7,100,88,88.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,170,93,39
+STU2024053,Hemant Shukla,Male,Mechanical Engineering,A,Semester 3,6,427.0,600,71.17,0,20,154.0,71.17,7.7,100,58,58.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,171,94,40
+STU2024254,Swati Chopra,Female,Information Technology,A,Semester 3,6,427.0,600,71.17,0,20,154.0,71.17,7.7,100,81,81.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,171,94,36
+STU2024301,Palak Reddy,Female,Civil Engineering,A,Semester 3,6,427.0,600,71.17,0,20,150.0,71.17,7.5,100,75,75.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,171,94,33
+STU2024310,Rishabh Patel,Male,Information Technology,B,Semester 3,6,427.0,600,71.17,0,20,153.0,71.17,7.65,100,68,68.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,171,94,36
+STU2024469,Rishabh Goyal,Male,Mechanical Engineering,B,Semester 3,6,427.0,600,71.17,0,20,153.0,71.17,7.65,100,74,74.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,171,94,40
+STU2024116,Tanvi Reddy,Female,Information Technology,A,Semester 3,6,426.0,600,71.0,0,20,153.0,71.0,7.65,100,71,71.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,176,95,38
+STU2024415,Navya Verma,Female,Electronics & Communication,B,Semester 3,6,426.0,600,71.0,0,20,156.0,71.0,7.8,100,86,86.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,176,95,39
+STU2024482,Rashi Goyal,Female,Civil Engineering,A,Semester 3,6,426.0,600,71.0,0,20,152.0,71.0,7.6,100,92,92.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,176,95,34
+STU2024233,Sneha Patel,Female,Mechanical Engineering,A,Semester 3,6,425.0,600,70.83,0,20,151.0,70.83,7.55,100,64,64.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,179,96,42
+STU2024240,Tushar Singh,Male,Civil Engineering,B,Semester 3,6,425.0,600,70.83,0,20,149.0,70.83,7.45,100,94,94.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,179,96,35
+STU2024211,Deepika Reddy,Female,Computer Science,B,Semester 3,6,424.0,600,70.67,0,20,154.0,70.67,7.7,100,59,59.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,181,97,27
+STU2024267,Sakshi Deshmukh,Female,Electronics & Communication,B,Semester 3,6,424.0,600,70.67,0,20,149.0,70.67,7.45,100,93,93.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,181,97,40
+STU2024025,Ayaan Bhatia,Male,Information Technology,B,Semester 3,6,423.0,600,70.5,0,20,150.0,70.5,7.5,100,86,86.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,183,98,39
+STU2024041,Diya Mishra,Male,Information Technology,A,Semester 3,6,423.0,600,70.5,0,20,150.0,70.5,7.5,100,97,97.0,B+,Very Good,Passed,True,Excellent (>=85%),Safe / Good Standing,183,98,39
+STU2024030,Naveen Singh,Male,Civil Engineering,A,Semester 3,6,422.0,600,70.33,0,20,156.0,70.33,7.8,100,64,64.0,B+,Very Good,Passed,False,Detained / Critical (<65%),Attendance Risk,185,99,36
+STU2024447,Alok Patel,Male,Mechanical Engineering,B,Semester 3,6,422.0,600,70.33,0,20,149.0,70.33,7.45,100,69,69.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,185,99,43
+STU2024003,Aditya Sharma,Male,Computer Science,A,Semester 3,6,420.0,600,70.0,0,20,160.0,70.0,8.0,100,82,82.0,B+,Very Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,187,100,28
+STU2024213,Aditya Pandey,Male,Computer Science,A,Semester 3,6,420.0,600,70.0,0,20,153.0,70.0,7.65,100,66,66.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,187,100,28
+STU2024294,Ananya Joshi,Female,Mechanical Engineering,A,Semester 3,6,420.0,600,70.0,0,20,149.0,70.0,7.45,100,67,67.0,B+,Very Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,187,100,44
+STU2024021,Siddharth Goyal,Male,Mechanical Engineering,A,Semester 3,6,418.0,600,69.67,0,20,154.0,69.67,7.7,100,60,60.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,190,101,45
+STU2024070,Ayush Kumar,Male,Computer Science,A,Semester 3,6,418.0,600,69.67,0,20,152.0,69.67,7.6,100,93,93.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,190,101,30
+STU2024031,Reyansh Shukla,Male,Electronics & Communication,A,Semester 3,6,417.0,600,69.5,0,20,149.0,69.5,7.45,100,56,56.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,192,102,41
+STU2024124,Krishna Pandey,Male,Civil Engineering,A,Semester 3,6,417.0,600,69.5,0,20,146.0,69.5,7.3,100,97,97.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,192,102,37
+STU2024190,Yash Iyer,Male,Mechanical Engineering,A,Semester 3,6,417.0,600,69.5,0,20,150.0,69.5,7.5,100,74,74.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,192,102,46
+STU2024338,Pranav Deshmukh,Male,Mechanical Engineering,A,Semester 3,6,417.0,600,69.5,0,20,149.0,69.5,7.45,100,71,71.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,192,102,46
+STU2024431,Vanshika Bhatia,Female,Electronics & Communication,B,Semester 3,6,417.0,600,69.5,0,20,147.0,69.5,7.35,100,84,84.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,192,102,41
+STU2024056,Deepika Yadav,Female,Information Technology,B,Semester 3,6,416.0,600,69.33,0,20,150.0,69.33,7.5,100,82,82.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,197,103,41
+STU2024089,Ayaan Goyal,Male,Electronics & Communication,A,Semester 3,6,416.0,600,69.33,0,20,150.0,69.33,7.5,100,63,63.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,197,103,43
+STU2024158,Dhruv Kumar,Male,Information Technology,B,Semester 3,6,416.0,600,69.33,0,20,145.0,69.33,7.25,100,71,71.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,197,103,41
+STU2024313,Saanvi Verma,Female,Electronics & Communication,B,Semester 3,6,416.0,600,69.33,0,20,149.0,69.33,7.45,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,197,103,43
+STU2024409,Tushar Reddy,Male,Electronics & Communication,B,Semester 3,6,416.0,600,69.33,0,20,151.0,69.33,7.55,100,67,67.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,197,103,43
+STU2024181,Tanvi Agarwal,Female,Civil Engineering,A,Semester 3,6,415.0,600,69.17,0,20,150.0,69.17,7.5,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,202,104,38
+STU2024298,Chirag Choudhary,Male,Mechanical Engineering,B,Semester 3,6,415.0,600,69.17,0,20,150.0,69.17,7.5,100,93,93.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,202,104,48
+STU2024112,Ayush Iyer,Male,Information Technology,B,Semester 3,6,414.0,600,69.0,0,20,149.0,69.0,7.45,100,62,62.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,204,105,43
+STU2024129,Harsh Singh,Male,Computer Science,B,Semester 3,6,414.0,600,69.0,0,20,146.0,69.0,7.3,100,98,98.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,204,105,31
+STU2024342,Ishaan Dubey,Male,Mechanical Engineering,A,Semester 3,6,414.0,600,69.0,0,20,147.0,69.0,7.35,100,64,64.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,204,105,49
+STU2024235,Rahul Dagar,Male,Mechanical Engineering,B,Semester 3,6,413.0,600,68.83,0,20,148.0,68.83,7.4,100,69,69.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,207,106,50
+STU2024106,Saloni Mishra,Female,Information Technology,B,Semester 3,6,412.0,600,68.67,0,20,151.0,68.67,7.55,100,99,99.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,208,107,44
+STU2024223,Kavita Mishra,Female,Electronics & Communication,B,Semester 3,6,412.0,600,68.67,0,20,150.0,68.67,7.5,100,58,58.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,208,107,46
+STU2024136,Reyansh Mishra,Male,Computer Science,B,Semester 3,6,411.0,600,68.5,0,20,149.0,68.5,7.45,100,98,98.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,210,108,32
+STU2024357,Ishita Kulkarni,Female,Civil Engineering,A,Semester 3,6,411.0,600,68.5,0,20,150.0,68.5,7.5,100,98,98.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,210,108,39
+STU2024358,Khushi Verma,Female,Mechanical Engineering,B,Semester 3,6,411.0,600,68.5,0,20,147.0,68.5,7.35,100,60,60.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,210,108,51
+STU2024398,Krishna Nair,Male,Civil Engineering,A,Semester 3,6,411.0,600,68.5,0,20,149.0,68.5,7.45,100,75,75.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,210,108,39
+STU2024500,Navya Pandey,Female,Computer Science,B,Semester 3,6,411.0,600,68.5,0,20,144.0,68.5,7.2,100,61,61.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,210,108,32
+STU2024023,Kunal Goyal,Male,Civil Engineering,B,Semester 3,6,410.0,600,68.33,0,20,146.0,68.33,7.3,100,63,63.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,215,109,41
+STU2024351,Sneha Chopra,Female,Electronics & Communication,A,Semester 3,6,410.0,600,68.33,0,20,147.0,68.33,7.35,100,90,90.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,215,109,47
+STU2024018,Rajesh Trivedi,Male,Computer Science,A,Semester 3,6,409.0,600,68.17,0,20,146.0,68.17,7.3,100,75,75.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,217,110,34
+STU2024019,Gaurav Reddy,Male,Electronics & Communication,A,Semester 3,6,409.0,600,68.17,0,20,146.0,68.17,7.3,100,74,74.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,217,110,48
+STU2024087,Neha Shukla,Female,Computer Science,B,Semester 3,6,409.0,600,68.17,0,20,147.0,68.17,7.35,100,69,69.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,217,110,34
+STU2024383,Rohan Malhotra,Male,Computer Science,A,Semester 3,6,409.0,600,68.17,0,20,151.0,68.17,7.55,100,79,79.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,217,110,34
+STU2024388,Tushar Shukla,Male,Electronics & Communication,B,Semester 3,6,409.0,600,68.17,0,20,145.0,68.17,7.25,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,217,110,48
+STU2024464,Payal Kulkarni,Female,Civil Engineering,B,Semester 3,6,409.0,600,68.17,0,20,148.0,68.17,7.4,100,72,72.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,217,110,42
+STU2024346,Navya Dubey,Female,Electronics & Communication,A,Semester 3,6,408.0,600,68.0,0,20,146.0,68.0,7.3,100,89,89.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,223,111,50
+STU2024279,Neha Mishra,Female,Information Technology,B,Semester 3,6,407.0,600,67.83,0,20,147.0,67.83,7.35,100,81,81.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,224,112,45
+STU2024377,Pankaj Agarwal,Male,Information Technology,A,Semester 3,6,407.0,600,67.83,0,20,150.0,67.83,7.5,100,84,84.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,224,112,45
+STU2024425,Arjun Reddy,Male,Civil Engineering,B,Semester 3,6,407.0,600,67.83,0,20,143.0,67.83,7.15,100,84,84.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,224,112,43
+STU2024241,Nikhil Malhotra,Male,Information Technology,B,Semester 3,6,406.0,600,67.67,0,20,147.0,67.67,7.35,100,80,80.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,227,113,47
+STU2024485,Vanshika Iyer,Female,Computer Science,B,Semester 3,6,406.0,600,67.67,0,20,146.0,67.67,7.3,100,87,87.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,227,113,37
+STU2024224,Tarun Shukla,Male,Electronics & Communication,A,Semester 3,6,405.0,600,67.5,0,20,146.0,67.5,7.3,100,89,89.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,229,114,51
+STU2024348,Varun Iyer,Male,Civil Engineering,A,Semester 3,6,405.0,600,67.5,0,20,149.0,67.5,7.45,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,229,114,44
+STU2024412,Prachi Patel,Female,Electronics & Communication,B,Semester 3,6,404.0,600,67.33,0,20,150.0,67.33,7.5,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,231,115,52
+STU2024426,Amit Dubey,Male,Civil Engineering,A,Semester 3,6,404.0,600,67.33,0,20,151.0,67.33,7.55,100,81,81.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,231,115,45
+STU2024090,Rahul Verma,Male,Computer Science,B,Semester 3,6,402.0,600,67.0,0,20,146.0,67.0,7.3,100,92,92.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,233,116,38
+STU2024143,Megha Deshmukh,Female,Electronics & Communication,B,Semester 3,6,402.0,600,67.0,0,20,142.0,67.0,7.1,100,97,97.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,233,116,53
+STU2024405,Sameer Verma,Male,Computer Science,A,Semester 3,6,402.0,600,67.0,0,20,148.0,67.0,7.4,100,83,83.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,233,116,38
+STU2024077,Deepika Goyal,Female,Information Technology,A,Semester 3,6,401.0,600,66.83,0,20,145.0,66.83,7.25,100,82,82.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,236,117,48
+STU2024202,Abhishek Mishra,Male,Mechanical Engineering,A,Semester 3,6,401.0,600,66.83,0,20,143.0,66.83,7.15,100,80,80.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,236,117,52
+STU2024370,Nikhil Dagar,Male,Civil Engineering,B,Semester 3,6,401.0,600,66.83,0,20,143.0,66.83,7.15,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,236,117,46
+STU2024172,Varun Kumar,Male,Computer Science,A,Semester 3,6,399.0,600,66.5,0,20,144.0,66.5,7.2,100,79,79.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,239,118,40
+STU2024185,Varun Shah,Male,Mechanical Engineering,B,Semester 3,6,399.0,600,66.5,0,20,147.0,66.5,7.35,100,51,51.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,239,118,53
+STU2024302,Simran Yadav,Female,Electronics & Communication,A,Semester 3,6,399.0,600,66.5,0,20,148.0,66.5,7.4,100,64,64.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,239,118,54
+STU2024314,Anika Pandey,Female,Civil Engineering,B,Semester 3,6,399.0,600,66.5,0,20,144.0,66.5,7.2,100,73,73.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,239,118,47
+STU2024060,Arjun Pandey,Male,Civil Engineering,A,Semester 3,6,398.0,600,66.33,0,20,139.0,66.33,6.95,100,82,82.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,243,119,48
+STU2024133,Khushi Agarwal,Female,Computer Science,A,Semester 3,6,397.0,600,66.17,0,20,149.0,66.17,7.45,100,69,69.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,244,120,41
+STU2024295,Anushka Bansal,Female,Information Technology,B,Semester 3,6,397.0,600,66.17,0,20,145.0,66.17,7.25,100,78,78.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,244,120,49
+STU2024051,Aarohi Chopra,Female,Mechanical Engineering,B,Semester 3,6,396.0,600,66.0,0,20,142.0,66.0,7.1,100,72,72.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,246,121,54
+STU2024083,Swati Rathore,Female,Mechanical Engineering,A,Semester 3,6,396.0,600,66.0,0,20,143.0,66.0,7.15,100,87,87.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,246,121,54
+STU2024192,Kabir Singh,Male,Civil Engineering,A,Semester 3,6,396.0,600,66.0,0,20,139.0,66.0,6.95,100,89,89.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,246,121,49
+STU2024176,Arjun Verma,Male,Information Technology,B,Semester 3,6,395.0,600,65.83,0,20,142.0,65.83,7.1,100,61,61.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,249,122,50
+STU2024132,Dhruv Dubey,Male,Computer Science,A,Semester 3,6,394.0,600,65.67,0,20,138.0,65.67,6.9,100,81,81.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,250,123,42
+STU2024216,Simran Goyal,Female,Computer Science,A,Semester 3,6,394.0,600,65.67,0,20,145.0,65.67,7.25,100,54,54.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,250,123,42
+STU2024252,Neha Mehta,Female,Computer Science,B,Semester 3,6,394.0,600,65.67,0,20,138.0,65.67,6.9,100,72,72.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,250,123,42
+STU2024356,Garima Gupta,Female,Civil Engineering,B,Semester 3,6,394.0,600,65.67,0,20,135.0,65.67,6.75,100,73,73.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,250,123,50
+STU2024362,Tushar Iyer,Male,Mechanical Engineering,A,Semester 3,6,394.0,600,65.67,0,20,145.0,65.67,7.25,100,84,84.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,250,123,56
+STU2024042,Aarav Gupta,Female,Electronics & Communication,A,Semester 3,6,393.0,600,65.5,0,20,143.0,65.5,7.15,100,63,63.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,255,124,55
+STU2024058,Vihaan Verma,Male,Mechanical Engineering,B,Semester 3,6,393.0,600,65.5,0,20,144.0,65.5,7.2,100,61,61.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,255,124,57
+STU2024048,Megha Verma,Male,Civil Engineering,A,Semester 3,6,392.0,600,65.33,0,20,138.0,65.33,6.9,100,81,81.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,257,125,51
+STU2024341,Komal Saxena,Female,Electronics & Communication,B,Semester 3,6,392.0,600,65.33,0,20,144.0,65.33,7.2,100,87,87.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,257,125,56
+STU2024496,Tarun Agarwal,Male,Civil Engineering,B,Semester 3,6,391.0,600,65.17,0,20,141.0,65.17,7.05,100,73,73.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,259,126,52
+STU2024007,Deepak Singh,Male,Information Technology,A,Semester 3,6,389.0,600,64.83,1,20,121.0,64.83,6.05,100,85,85.0,B,Good,Failed,True,Excellent (>=85%),Academic Risk,260,127,51
+STU2024242,Rashi Patel,Female,Civil Engineering,A,Semester 3,6,389.0,600,64.83,0,20,139.0,64.83,6.95,100,82,82.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,260,127,53
+STU2024209,Aarohi Sharma,Female,Information Technology,B,Semester 3,6,388.0,600,64.67,0,20,142.0,64.67,7.1,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,262,128,52
+STU2024260,Aadhya Bhatia,Female,Mechanical Engineering,A,Semester 3,6,388.0,600,64.67,0,20,138.0,64.67,6.9,100,64,64.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,262,128,58
+STU2024378,Sakshi Agarwal,Female,Mechanical Engineering,A,Semester 3,6,388.0,600,64.67,0,20,139.0,64.67,6.95,100,84,84.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,262,128,58
+STU2024491,Riya Trivedi,Female,Information Technology,B,Semester 3,6,388.0,600,64.67,0,20,140.0,64.67,7.0,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,262,128,52
+STU2024437,Abhishek Joshi,Male,Information Technology,B,Semester 3,6,387.0,600,64.5,0,20,139.0,64.5,6.95,100,69,69.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,266,129,54
+STU2024497,Rudra Chopra,Male,Mechanical Engineering,B,Semester 3,6,387.0,600,64.5,0,20,139.0,64.5,6.95,100,97,97.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,266,129,60
+STU2024195,Ananya Kulkarni,Female,Mechanical Engineering,A,Semester 3,6,386.0,600,64.33,0,20,144.0,64.33,7.2,100,63,63.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,268,130,61
+STU2024410,Aadhya Saxena,Female,Mechanical Engineering,B,Semester 3,6,386.0,600,64.33,0,20,142.0,64.33,7.1,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,268,130,61
+STU2024200,Amit Trivedi,Male,Mechanical Engineering,B,Semester 3,6,385.0,600,64.17,0,20,138.0,64.17,6.9,100,86,86.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,270,131,63
+STU2024256,Rudra Patel,Male,Information Technology,A,Semester 3,6,385.0,600,64.17,0,20,136.0,64.17,6.8,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,270,131,55
+STU2024258,Ayaan Agarwal,Male,Computer Science,A,Semester 3,6,385.0,600,64.17,0,20,141.0,64.17,7.05,100,78,78.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,270,131,45
+STU2024382,Dev Shah,Male,Mechanical Engineering,B,Semester 3,6,385.0,600,64.17,0,20,143.0,64.17,7.15,100,53,53.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,270,131,63
+STU2024480,Mayank Shukla,Male,Computer Science,B,Semester 3,6,385.0,600,64.17,0,20,141.0,64.17,7.05,100,66,66.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,270,131,45
+STU2024045,Naveen Dagar,Female,Electronics & Communication,B,Semester 3,6,384.0,600,64.0,0,20,137.0,64.0,6.85,100,88,88.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,275,132,57
+STU2024146,Sameer Pandey,Male,Mechanical Engineering,B,Semester 3,6,384.0,600,64.0,0,20,139.0,64.0,6.95,100,41,41.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,275,132,65
+STU2024214,Vikram Chopra,Male,Computer Science,B,Semester 3,6,384.0,600,64.0,0,20,139.0,64.0,6.95,100,60,60.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,275,132,47
+STU2024227,Shivam Reddy,Male,Electronics & Communication,A,Semester 3,6,384.0,600,64.0,0,20,140.0,64.0,7.0,100,82,82.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,275,132,57
+STU2024315,Rashi Rathore,Female,Computer Science,B,Semester 3,6,384.0,600,64.0,0,20,140.0,64.0,7.0,100,48,48.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,275,132,47
+STU2024307,Kartik Gupta,Male,Information Technology,B,Semester 3,6,382.0,600,63.67,0,20,137.0,63.67,6.85,100,60,60.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,280,133,56
+STU2024066,Muskan Malhotra,Female,Computer Science,A,Semester 3,6,381.0,600,63.5,0,20,135.0,63.5,6.75,100,65,65.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,281,134,49
+STU2024109,Pooja Dagar,Female,Computer Science,B,Semester 3,6,380.0,600,63.33,0,20,132.0,63.33,6.6,100,74,74.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,282,135,50
+STU2024174,Rahul Rathore,Male,Civil Engineering,A,Semester 3,6,380.0,600,63.33,0,20,133.0,63.33,6.65,100,68,68.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,282,135,54
+STU2024167,Akash Iyer,Male,Mechanical Engineering,B,Semester 3,6,379.0,600,63.17,0,20,139.0,63.17,6.95,100,53,53.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,284,136,66
+STU2024208,Palak Patel,Female,Computer Science,B,Semester 3,6,379.0,600,63.17,0,20,135.0,63.17,6.75,100,90,90.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,284,136,51
+STU2024287,Ishaan Saxena,Male,Civil Engineering,A,Semester 3,6,379.0,600,63.17,0,20,139.0,63.17,6.95,100,87,87.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,284,136,55
+STU2024460,Naveen Shukla,Male,Computer Science,A,Semester 3,6,378.0,600,63.0,0,20,141.0,63.0,7.05,100,65,65.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,287,137,52
+STU2024069,Chirag Kumar,Male,Civil Engineering,A,Semester 3,6,377.0,600,62.83,0,20,140.0,62.83,7.0,100,84,84.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,288,138,56
+STU2024085,Rudra Mehta,Male,Mechanical Engineering,B,Semester 3,6,377.0,600,62.83,0,20,133.0,62.83,6.65,100,50,50.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,288,138,67
+STU2024029,Nidhi Saxena,Female,Mechanical Engineering,A,Semester 3,6,376.0,600,62.67,0,20,138.0,62.67,6.9,100,68,68.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,290,139,68
+STU2024093,Aarav Deshmukh,Male,Civil Engineering,A,Semester 3,6,376.0,600,62.67,0,20,133.0,62.67,6.65,100,0,0.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,290,139,57
+STU2024159,Ananya Bansal,Female,Civil Engineering,A,Semester 3,6,376.0,600,62.67,0,20,136.0,62.67,6.8,100,74,74.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,290,139,57
+STU2024229,Vikram Trivedi,Male,Information Technology,B,Semester 3,6,375.0,600,62.5,0,20,138.0,62.5,6.9,100,70,70.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,293,140,57
+STU2024261,Varun Iyer,Male,Electronics & Communication,A,Semester 3,6,375.0,600,62.5,0,20,133.0,62.5,6.65,100,65,65.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,293,140,59
+STU2024487,Tushar Rathore,Male,Electronics & Communication,A,Semester 3,6,375.0,600,62.5,0,20,136.0,62.5,6.8,100,66,66.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,293,140,59
+STU2024080,Pooja Agarwal,Female,Computer Science,B,Semester 3,6,374.0,600,62.33,0,20,136.0,62.33,6.8,100,94,94.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,296,141,53
+STU2024175,Anushka Chopra,Female,Information Technology,B,Semester 3,6,374.0,600,62.33,0,20,134.0,62.33,6.7,100,81,81.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,296,141,58
+STU2024199,Akash Mehta,Male,Civil Engineering,A,Semester 3,6,374.0,600,62.33,0,20,136.0,62.33,6.8,100,70,70.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,296,141,59
+STU2024476,Rishabh Dagar,Male,Electronics & Communication,B,Semester 3,6,374.0,600,62.33,0,20,133.0,62.33,6.65,100,66,66.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,296,141,61
+STU2024444,Tushar Trivedi,Male,Electronics & Communication,B,Semester 3,6,373.0,600,62.17,0,20,140.0,62.17,7.0,100,53,53.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,300,142,62
+STU2024453,Suraj Singh,Male,Information Technology,A,Semester 3,6,373.0,600,62.17,0,20,136.0,62.17,6.8,100,66,66.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,300,142,59
+STU2024220,Abhishek Bhatia,Male,Information Technology,B,Semester 3,6,372.0,600,62.0,0,20,137.0,62.0,6.85,100,65,65.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,302,143,60
+STU2024166,Komal Nair,Female,Civil Engineering,A,Semester 3,6,371.0,600,61.83,0,20,136.0,61.83,6.8,100,95,95.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,303,144,60
+STU2024273,Nikhil Rathore,Male,Information Technology,A,Semester 3,6,371.0,600,61.83,0,20,137.0,61.83,6.85,100,70,70.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,303,144,61
+STU2024439,Pooja Patel,Female,Mechanical Engineering,A,Semester 3,6,371.0,600,61.83,0,20,137.0,61.83,6.85,100,60,60.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,303,144,69
+STU2024138,Rishabh Chopra,Male,Computer Science,B,Semester 3,6,370.0,600,61.67,0,20,133.0,61.67,6.65,100,71,71.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,306,145,54
+STU2024232,Aditya Mishra,Male,Electronics & Communication,A,Semester 3,6,370.0,600,61.67,0,20,135.0,61.67,6.75,100,58,58.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,306,145,63
+STU2024488,Ananya Yadav,Female,Information Technology,A,Semester 3,6,370.0,600,61.67,0,20,132.0,61.67,6.6,100,92,92.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,306,145,62
+STU2024490,Arjun Dagar,Male,Mechanical Engineering,A,Semester 3,6,370.0,600,61.67,0,20,135.0,61.67,6.75,100,96,96.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,306,145,70
+STU2024052,Ayush Malhotra,Male,Mechanical Engineering,A,Semester 3,6,369.0,600,61.5,1,20,123.0,61.5,6.15,100,76,76.0,B,Good,Failed,True,Satisfactory (75-84%),Academic Risk,310,146,71
+STU2024103,Hemant Chopra,Male,Electronics & Communication,A,Semester 3,6,369.0,600,61.5,0,20,136.0,61.5,6.8,100,61,61.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,310,146,64
+STU2024406,Payal Trivedi,Female,Civil Engineering,B,Semester 3,6,369.0,600,61.5,0,20,133.0,61.5,6.65,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,310,146,61
+STU2024420,Kabir Mishra,Male,Electronics & Communication,A,Semester 3,6,369.0,600,61.5,0,20,137.0,61.5,6.85,100,54,54.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,310,146,64
+STU2024423,Hemant Reddy,Male,Electronics & Communication,A,Semester 3,6,369.0,600,61.5,0,20,132.0,61.5,6.6,100,61,61.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,310,146,64
+STU2024196,Angel Iyer,Female,Computer Science,A,Semester 3,6,368.0,600,61.33,0,20,132.0,61.33,6.6,100,68,68.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,315,147,55
+STU2024318,Swati Bansal,Female,Computer Science,A,Semester 3,6,368.0,600,61.33,0,20,137.0,61.33,6.85,100,70,70.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,315,147,55
+STU2024088,Vanshika Reddy,Female,Civil Engineering,B,Semester 3,6,367.0,600,61.17,0,20,130.0,61.17,6.5,100,91,91.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,317,148,62
+STU2024110,Aarohi Agarwal,Female,Civil Engineering,B,Semester 3,6,365.0,600,60.83,0,20,134.0,60.83,6.7,100,77,77.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,318,149,63
+STU2024221,Tarun Singh,Male,Computer Science,B,Semester 3,6,365.0,600,60.83,0,20,130.0,60.83,6.5,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,318,149,57
+STU2024222,Tushar Kulkarni,Male,Information Technology,A,Semester 3,6,365.0,600,60.83,0,20,134.0,60.83,6.7,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,318,149,63
+STU2024105,Anurag Shukla,Male,Computer Science,B,Semester 3,6,364.0,600,60.67,0,20,134.0,60.67,6.7,100,74,74.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,321,150,58
+STU2024115,Swati Patel,Female,Civil Engineering,A,Semester 3,6,364.0,600,60.67,0,20,131.0,60.67,6.55,100,81,81.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,321,150,64
+STU2024160,Aadhya Kulkarni,Female,Electronics & Communication,A,Semester 3,6,364.0,600,60.67,0,20,130.0,60.67,6.5,100,71,71.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,321,150,67
+STU2024475,Ira Reddy,Female,Civil Engineering,B,Semester 3,6,364.0,600,60.67,0,20,134.0,60.67,6.7,100,88,88.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,321,150,64
+STU2024495,Naveen Chopra,Male,Computer Science,A,Semester 3,6,364.0,600,60.67,0,20,126.0,60.67,6.3,100,86,86.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,321,150,58
+STU2024189,Siddharth Shukla,Male,Civil Engineering,A,Semester 3,6,363.0,600,60.5,0,20,131.0,60.5,6.55,100,61,61.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,326,151,66
+STU2024203,Khushi Shah,Female,Electronics & Communication,B,Semester 3,6,363.0,600,60.5,0,20,138.0,60.5,6.9,100,79,79.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,326,151,68
+STU2024424,Muskan Kulkarni,Female,Information Technology,B,Semester 3,6,363.0,600,60.5,0,20,133.0,60.5,6.65,100,56,56.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,326,151,64
+STU2024074,Vihaan Gupta,Male,Mechanical Engineering,B,Semester 3,6,362.0,600,60.33,0,20,131.0,60.33,6.55,100,54,54.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,329,152,72
+STU2024101,Pankaj Saxena,Male,Computer Science,B,Semester 3,6,362.0,600,60.33,0,20,134.0,60.33,6.7,100,76,76.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,329,152,60
+STU2024393,Rashi Bhatia,Female,Civil Engineering,A,Semester 3,6,362.0,600,60.33,0,20,134.0,60.33,6.7,100,90,90.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,329,152,67
+STU2024436,Payal Rathore,Female,Civil Engineering,A,Semester 3,6,362.0,600,60.33,0,20,129.0,60.33,6.45,100,67,67.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,329,152,67
+STU2024028,Yash Trivedi,Male,Computer Science,B,Semester 3,6,361.0,600,60.17,0,20,138.0,60.17,6.9,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,333,153,61
+STU2024079,Simran Shah,Female,Computer Science,B,Semester 3,6,361.0,600,60.17,0,20,134.0,60.17,6.7,100,85,85.0,B,Good,Passed,True,Excellent (>=85%),Safe / Good Standing,333,153,61
+STU2024230,Aditi Pandey,Female,Electronics & Communication,A,Semester 3,6,361.0,600,60.17,0,20,128.0,60.17,6.4,100,68,68.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,333,153,69
+STU2024004,Sakshi Sharma,Female,Civil Engineering,A,Semester 3,6,360.0,600,60.0,0,20,140.0,60.0,7.0,100,78,78.0,B,Good,Passed,True,Satisfactory (75-84%),Safe / Good Standing,336,154,69
+STU2024231,Rishabh Choudhary,Male,Computer Science,B,Semester 3,6,360.0,600,60.0,0,20,129.0,60.0,6.45,100,62,62.0,B,Good,Passed,False,Detained / Critical (<65%),Attendance Risk,336,154,63
+STU2024286,Preeti Kumar,Female,Electronics & Communication,A,Semester 3,6,360.0,600,60.0,0,20,133.0,60.0,6.65,100,70,70.0,B,Good,Passed,False,Low / Condonation (65-74%),Attendance Risk,336,154,70
+STU2024147,Divya Saxena,Female,Mechanical Engineering,A,Semester 3,6,359.0,600,59.83,1,20,116.0,59.83,5.8,100,58,58.0,C,Average,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),339,155,73
+STU2024418,Pranav Iyer,Male,Mechanical Engineering,B,Semester 3,6,359.0,600,59.83,0,20,130.0,59.83,6.5,100,81,81.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,339,155,73
+STU2024155,Amit Kumar,Male,Electronics & Communication,A,Semester 3,6,358.0,600,59.67,0,20,133.0,59.67,6.65,100,80,80.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,341,156,71
+STU2024446,Simran Trivedi,Female,Electronics & Communication,A,Semester 3,6,358.0,600,59.67,0,20,129.0,59.67,6.45,100,71,71.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,341,156,71
+STU2024336,Karan Rathore,Male,Mechanical Engineering,A,Semester 3,6,357.0,600,59.5,0,20,129.0,59.5,6.45,100,74,74.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,343,157,75
+STU2024467,Chirag Saxena,Male,Computer Science,B,Semester 3,6,357.0,600,59.5,0,20,130.0,59.5,6.5,100,62,62.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,343,157,64
+STU2024237,Ishaan Trivedi,Male,Information Technology,B,Semester 3,6,356.0,600,59.33,0,20,131.0,59.33,6.55,100,57,57.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,345,158,65
+STU2024187,Kritika Kumar,Female,Mechanical Engineering,A,Semester 3,6,355.0,600,59.17,0,20,135.0,59.17,6.75,100,61,61.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,346,159,76
+STU2024333,Riya Dubey,Female,Civil Engineering,A,Semester 3,6,355.0,600,59.17,0,20,129.0,59.17,6.45,100,87,87.0,C,Average,Passed,True,Excellent (>=85%),Safe / Good Standing,346,159,70
+STU2024033,Alok Sharma,Female,Computer Science,B,Semester 3,6,353.0,600,58.83,0,20,130.0,58.83,6.5,100,96,96.0,C,Average,Passed,True,Excellent (>=85%),Safe / Good Standing,348,160,65
+STU2024498,Aditi Dagar,Female,Computer Science,A,Semester 3,6,353.0,600,58.83,0,20,131.0,58.83,6.55,100,65,65.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,348,160,65
+STU2024268,Kunal Malhotra,Male,Computer Science,A,Semester 3,6,352.0,600,58.67,0,20,133.0,58.67,6.65,100,74,74.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,350,161,67
+STU2024049,Swati Rathore,Male,Civil Engineering,A,Semester 3,6,351.0,600,58.5,0,20,128.0,58.5,6.4,100,61,61.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,351,162,71
+STU2024394,Rashmi Bansal,Female,Mechanical Engineering,B,Semester 3,6,351.0,600,58.5,0,20,130.0,58.5,6.5,100,67,67.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,351,162,77
+STU2024459,Payal Verma,Female,Computer Science,A,Semester 3,6,350.0,600,58.33,0,20,124.0,58.33,6.2,100,68,68.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,353,163,68
+STU2024046,Khushi Rathore,Male,Computer Science,A,Semester 3,6,349.0,600,58.17,0,20,126.0,58.17,6.3,100,73,73.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,354,164,69
+STU2024117,Shreya Patel,Female,Civil Engineering,B,Semester 3,6,349.0,600,58.17,0,20,123.0,58.17,6.15,100,67,67.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,354,164,72
+STU2024461,Riya Dagar,Female,Computer Science,B,Semester 3,6,349.0,600,58.17,0,20,134.0,58.17,6.7,100,62,62.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,354,164,69
+STU2024275,Garima Trivedi,Female,Mechanical Engineering,A,Semester 3,6,348.0,600,58.0,0,20,131.0,58.0,6.55,100,58,58.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,357,165,78
+STU2024372,Atharva Kulkarni,Male,Electronics & Communication,B,Semester 3,6,348.0,600,58.0,0,20,130.0,58.0,6.5,100,66,66.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,357,165,73
+STU2024054,Khushi Mehta,Female,Civil Engineering,A,Semester 3,6,347.0,600,57.83,0,20,126.0,57.83,6.3,100,71,71.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,359,166,73
+STU2024354,Sameer Chopra,Male,Information Technology,B,Semester 3,6,346.0,600,57.67,0,20,123.0,57.67,6.15,100,65,65.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,360,167,66
+STU2024168,Kunal Kumar,Male,Civil Engineering,A,Semester 3,6,345.0,600,57.5,0,20,127.0,57.5,6.35,100,78,78.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,361,168,74
+STU2024353,Kritika Pandey,Female,Civil Engineering,A,Semester 3,6,345.0,600,57.5,0,20,131.0,57.5,6.55,100,72,72.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,361,168,74
+STU2024131,Rajesh Choudhary,Male,Computer Science,A,Semester 3,6,344.0,600,57.33,0,20,120.0,57.33,6.0,100,66,66.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,363,169,71
+STU2024182,Tushar Dubey,Male,Electronics & Communication,A,Semester 3,6,344.0,600,57.33,0,20,122.0,57.33,6.1,100,70,70.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,363,169,74
+STU2024249,Anurag Nair,Male,Electronics & Communication,A,Semester 3,6,344.0,600,57.33,0,20,123.0,57.33,6.15,100,83,83.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,363,169,74
+STU2024392,Vivaan Shah,Male,Civil Engineering,B,Semester 3,6,343.0,600,57.17,0,20,124.0,57.17,6.2,100,79,79.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,366,170,76
+STU2024262,Tanvi Pandey,Female,Computer Science,B,Semester 3,6,342.0,600,57.0,0,20,123.0,57.0,6.15,100,78,78.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,367,171,72
+STU2024380,Muskan Verma,Female,Civil Engineering,A,Semester 3,6,342.0,600,57.0,0,20,125.0,57.0,6.25,100,55,55.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,367,171,77
+STU2024062,Harsh Agarwal,Male,Electronics & Communication,B,Semester 3,6,341.0,600,56.83,0,20,128.0,56.83,6.4,100,81,81.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,369,172,76
+STU2024154,Jyoti Kulkarni,Female,Electronics & Communication,B,Semester 3,6,340.0,600,56.67,0,20,122.0,56.67,6.1,100,80,80.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,370,173,77
+STU2024162,Varun Joshi,Male,Mechanical Engineering,B,Semester 3,6,340.0,600,56.67,0,20,127.0,56.67,6.35,100,68,68.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,370,173,79
+STU2024326,Sai Kumar,Male,Civil Engineering,B,Semester 3,6,340.0,600,56.67,0,20,121.0,56.67,6.05,100,62,62.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,370,173,78
+STU2024369,Akash Patel,Male,Information Technology,B,Semester 3,6,340.0,600,56.67,0,20,128.0,56.67,6.4,100,84,84.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,370,173,67
+STU2024451,Sai Shah,Male,Mechanical Engineering,B,Semester 3,6,340.0,600,56.67,0,20,124.0,56.67,6.2,100,80,80.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,370,173,79
+STU2024473,Megha Mishra,Female,Computer Science,B,Semester 3,6,340.0,600,56.67,0,20,123.0,56.67,6.15,100,69,69.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,370,173,73
+STU2024064,Myra Agarwal,Female,Information Technology,B,Semester 3,6,339.0,600,56.5,0,20,127.0,56.5,6.35,100,51,51.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,376,174,68
+STU2024322,Rashi Agarwal,Female,Mechanical Engineering,B,Semester 3,6,337.0,600,56.17,1,20,112.0,56.17,5.6,100,68,68.0,C,Average,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),377,175,81
+STU2024173,Sneha Bansal,Female,Mechanical Engineering,A,Semester 3,6,335.0,600,55.83,1,20,112.0,55.83,5.6,100,94,94.0,C,Average,Failed,True,Excellent (>=85%),Academic Risk,378,176,82
+STU2024234,Anushka Goyal,Female,Electronics & Communication,B,Semester 3,6,334.0,600,55.67,1,20,112.0,55.67,5.6,100,76,76.0,C,Average,Failed,True,Satisfactory (75-84%),Academic Risk,379,177,78
+STU2024299,Diya Patel,Female,Information Technology,B,Semester 3,6,334.0,600,55.67,0,20,122.0,55.67,6.1,100,77,77.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,379,177,69
+STU2024441,Pankaj Yadav,Male,Computer Science,A,Semester 3,6,334.0,600,55.67,0,20,124.0,55.67,6.2,100,82,82.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,379,177,74
+STU2024161,Hemant Joshi,Male,Computer Science,A,Semester 3,6,333.0,600,55.5,0,20,120.0,55.5,6.0,100,67,67.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,382,178,75
+STU2024374,Prachi Nair,Female,Information Technology,B,Semester 3,6,333.0,600,55.5,0,20,120.0,55.5,6.0,100,64,64.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,382,178,70
+STU2024086,Tanvi Chopra,Female,Computer Science,A,Semester 3,6,332.0,600,55.33,0,20,120.0,55.33,6.0,100,67,67.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,384,179,76
+STU2024150,Alok Kulkarni,Male,Information Technology,B,Semester 3,6,332.0,600,55.33,0,20,119.0,55.33,5.95,100,65,65.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,384,179,71
+STU2024183,Atharva Joshi,Male,Civil Engineering,B,Semester 3,6,332.0,600,55.33,0,20,123.0,55.33,6.15,100,72,72.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,384,179,79
+STU2024414,Aarohi Malhotra,Female,Electronics & Communication,B,Semester 3,6,331.0,600,55.17,0,20,119.0,55.17,5.95,100,84,84.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,387,180,79
+STU2024022,Pooja Yadav,Female,Civil Engineering,B,Semester 3,6,330.0,600,55.0,0,20,117.0,55.0,5.85,100,65,65.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,388,181,80
+STU2024075,Swati Trivedi,Female,Information Technology,B,Semester 3,6,330.0,600,55.0,0,20,119.0,55.0,5.95,100,70,70.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,388,181,72
+STU2024251,Reyansh Agarwal,Male,Electronics & Communication,B,Semester 3,6,330.0,600,55.0,0,20,120.0,55.0,6.0,100,62,62.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,388,181,80
+STU2024289,Harsh Singh,Male,Information Technology,A,Semester 3,6,330.0,600,55.0,0,20,121.0,55.0,6.05,100,88,88.0,C,Average,Passed,True,Excellent (>=85%),Safe / Good Standing,388,181,72
+STU2024100,Bhumika Mehta,Female,Civil Engineering,B,Semester 3,6,329.0,600,54.83,0,20,124.0,54.83,6.2,100,57,57.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,392,182,81
+STU2024259,Pooja Mishra,Female,Electronics & Communication,A,Semester 3,6,329.0,600,54.83,0,20,125.0,54.83,6.25,100,80,80.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,392,182,81
+STU2024328,Kunal Deshmukh,Male,Electronics & Communication,A,Semester 3,6,328.0,600,54.67,0,20,119.0,54.67,5.95,100,72,72.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,394,183,82
+STU2024442,Ayush Patel,Male,Mechanical Engineering,B,Semester 3,6,328.0,600,54.67,0,20,124.0,54.67,6.2,100,58,58.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,394,183,83
+STU2024218,Pooja Deshmukh,Female,Mechanical Engineering,A,Semester 3,6,324.0,600,54.0,0,20,119.0,54.0,5.95,100,71,71.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,396,184,84
+STU2024277,Kabir Bhatia,Male,Mechanical Engineering,A,Semester 3,6,324.0,600,54.0,0,20,120.0,54.0,6.0,100,48,48.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,396,184,84
+STU2024157,Jyoti Joshi,Female,Electronics & Communication,B,Semester 3,6,322.0,600,53.67,1,20,103.0,53.67,5.15,100,67,67.0,C,Average,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),398,185,83
+STU2024373,Divya Agarwal,Female,Electronics & Communication,B,Semester 3,6,322.0,600,53.67,0,20,120.0,53.67,6.0,100,71,71.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,398,185,83
+STU2024169,Pankaj Malhotra,Male,Information Technology,A,Semester 3,6,320.0,600,53.33,0,20,123.0,53.33,6.15,100,37,37.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,400,186,74
+STU2024191,Preeti Pandey,Female,Mechanical Engineering,B,Semester 3,6,320.0,600,53.33,0,20,120.0,53.33,6.0,100,91,91.0,C,Average,Passed,True,Excellent (>=85%),Safe / Good Standing,400,186,86
+STU2024292,Vihaan Sharma,Male,Information Technology,B,Semester 3,6,320.0,600,53.33,0,20,120.0,53.33,6.0,100,64,64.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,400,186,74
+STU2024337,Muskan Iyer,Female,Mechanical Engineering,B,Semester 3,6,320.0,600,53.33,0,20,116.0,53.33,5.8,100,74,74.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,400,186,86
+STU2024438,Bhumika Chopra,Female,Computer Science,A,Semester 3,6,320.0,600,53.33,0,20,116.0,53.33,5.8,100,59,59.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,400,186,77
+STU2024499,Harsh Pandey,Male,Computer Science,A,Semester 3,6,320.0,600,53.33,0,20,118.0,53.33,5.9,100,39,39.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,400,186,77
+STU2024247,Pankaj Bansal,Male,Civil Engineering,B,Semester 3,6,319.0,600,53.17,0,20,117.0,53.17,5.85,100,65,65.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,406,187,82
+STU2024340,Nikhil Kulkarni,Male,Computer Science,A,Semester 3,6,319.0,600,53.17,0,20,118.0,53.17,5.9,100,76,76.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,406,187,79
+STU2024472,Pooja Iyer,Female,Electronics & Communication,B,Semester 3,6,319.0,600,53.17,0,20,118.0,53.17,5.9,100,62,62.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,406,187,85
+STU2024104,Ishaan Sharma,Male,Computer Science,A,Semester 3,6,318.0,600,53.0,0,20,120.0,53.0,6.0,100,58,58.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,409,188,80
+STU2024335,Anurag Kumar,Male,Mechanical Engineering,A,Semester 3,6,318.0,600,53.0,1,20,102.0,53.0,5.1,100,63,63.0,C,Average,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),409,188,88
+STU2024151,Alok Iyer,Male,Computer Science,A,Semester 3,6,317.0,600,52.83,0,20,119.0,52.83,5.95,100,66,66.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,411,189,81
+STU2024288,Amit Iyer,Male,Mechanical Engineering,B,Semester 3,6,317.0,600,52.83,0,20,112.0,52.83,5.6,100,75,75.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,411,189,89
+STU2024465,Krishna Shukla,Male,Civil Engineering,B,Semester 3,6,317.0,600,52.83,1,20,109.0,52.83,5.45,100,57,57.0,C,Average,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),411,189,83
+STU2024308,Muskan Trivedi,Female,Civil Engineering,B,Semester 3,6,316.0,600,52.67,0,20,117.0,52.67,5.85,100,61,61.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,414,190,84
+STU2024282,Deepika Trivedi,Female,Electronics & Communication,B,Semester 3,6,314.0,600,52.33,1,20,99.0,52.33,4.95,100,58,58.0,C,Average,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),415,191,86
+STU2024120,Kavita Kumar,Female,Mechanical Engineering,B,Semester 3,6,313.0,600,52.17,0,20,110.0,52.17,5.5,100,72,72.0,C,Average,Passed,False,Low / Condonation (65-74%),Attendance Risk,416,192,90
+STU2024416,Harsh Chopra,Male,Information Technology,B,Semester 3,6,311.0,600,51.83,0,20,117.0,51.83,5.85,100,64,64.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,417,193,76
+STU2024038,Yash Trivedi,Female,Mechanical Engineering,B,Semester 3,6,310.0,600,51.67,2,20,116.0,51.67,5.8,100,96,96.0,C,Average,Failed,True,Excellent (>=85%),Academic Risk,418,194,91
+STU2024091,Divya Nair,Female,Civil Engineering,A,Semester 3,6,310.0,600,51.67,0,20,113.0,51.67,5.65,100,100,100.0,C,Average,Passed,True,Excellent (>=85%),Safe / Good Standing,418,194,85
+STU2024253,Meera Choudhary,Female,Civil Engineering,A,Semester 3,6,310.0,600,51.67,1,20,103.0,51.67,5.15,100,62,62.0,C,Average,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),418,194,85
+STU2024364,Saanvi Rathore,Female,Information Technology,A,Semester 3,6,310.0,600,51.67,1,20,104.0,51.67,5.2,100,69,69.0,C,Average,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),418,194,77
+STU2024011,Rishabh Pandey,Male,Electronics & Communication,A,Semester 3,6,309.0,600,51.5,1,20,109.0,51.5,5.45,100,80,80.0,C,Average,Failed,True,Satisfactory (75-84%),Academic Risk,422,195,87
+STU2024264,Navya Joshi,Female,Mechanical Engineering,A,Semester 3,6,309.0,600,51.5,0,20,115.0,51.5,5.75,100,81,81.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,422,195,92
+STU2024387,Pari Iyer,Female,Information Technology,B,Semester 3,6,309.0,600,51.5,0,20,116.0,51.5,5.8,100,79,79.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,422,195,78
+STU2024141,Deepak Sharma,Male,Mechanical Engineering,B,Semester 3,6,308.0,600,51.33,0,20,116.0,51.33,5.8,100,48,48.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,425,196,93
+STU2024186,Navya Shukla,Female,Information Technology,B,Semester 3,6,308.0,600,51.33,1,20,100.0,51.33,5.0,100,71,71.0,C,Average,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),425,196,79
+STU2024417,Naveen Patel,Male,Information Technology,A,Semester 3,6,308.0,600,51.33,0,20,111.0,51.33,5.55,100,62,62.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,425,196,79
+STU2024433,Pranav Kulkarni,Male,Mechanical Engineering,B,Semester 3,6,308.0,600,51.33,0,20,113.0,51.33,5.65,100,89,89.0,C,Average,Passed,True,Excellent (>=85%),Safe / Good Standing,425,196,93
+STU2024422,Reyansh Nair,Male,Information Technology,B,Semester 3,6,305.0,600,50.83,1,20,102.0,50.83,5.1,100,67,67.0,C,Average,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),429,197,81
+STU2024492,Bhavna Iyer,Female,Mechanical Engineering,B,Semester 3,6,305.0,600,50.83,0,20,115.0,50.83,5.75,100,76,76.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,429,197,95
+STU2024063,Kabir Agarwal,Male,Electronics & Communication,A,Semester 3,6,303.0,600,50.5,0,20,115.0,50.5,5.75,100,84,84.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,431,198,88
+STU2024411,Kabir Patel,Male,Civil Engineering,A,Semester 3,6,302.0,600,50.33,0,20,110.0,50.33,5.5,100,83,83.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,432,199,87
+STU2024005,Suraj Kulkarni,Male,Mechanical Engineering,A,Semester 3,6,300.0,600,50.0,0,20,120.0,50.0,6.0,100,76,76.0,C,Average,Passed,True,Satisfactory (75-84%),Safe / Good Standing,433,200,96
+STU2024276,Mayank Kumar,Male,Electronics & Communication,A,Semester 3,6,300.0,600,50.0,1,20,101.0,50.0,5.05,100,69,69.0,C,Average,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),433,200,89
+STU2024305,Kartik Dubey,Male,Information Technology,A,Semester 3,6,300.0,600,50.0,0,20,111.0,50.0,5.55,100,58,58.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,433,200,82
+STU2024350,Naveen Pandey,Male,Civil Engineering,B,Semester 3,6,300.0,600,50.0,0,20,117.0,50.0,5.85,100,60,60.0,C,Average,Passed,False,Detained / Critical (<65%),Attendance Risk,433,200,88
+STU2024404,Shruti Yadav,Female,Civil Engineering,B,Semester 3,6,299.0,600,49.83,0,20,110.0,49.83,5.5,100,54,54.0,D,Pass,Passed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),437,201,89
+STU2024204,Divya Shukla,Female,Information Technology,A,Semester 3,6,298.0,600,49.67,1,20,96.0,49.67,4.8,100,71,71.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),438,202,83
+STU2024343,Rudra Dubey,Male,Mechanical Engineering,B,Semester 3,6,297.0,600,49.5,1,20,97.0,49.5,4.85,100,74,74.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),439,203,97
+STU2024452,Kabir Mehta,Male,Civil Engineering,B,Semester 3,6,297.0,600,49.5,1,20,99.0,49.5,4.95,100,65,65.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),439,203,90
+STU2024122,Amit Nair,Male,Mechanical Engineering,A,Semester 3,6,295.0,600,49.17,0,20,111.0,49.17,5.55,100,77,77.0,D,Pass,Passed,True,Satisfactory (75-84%),Academic Risk,441,204,98
+STU2024309,Sameer Choudhary,Male,Civil Engineering,B,Semester 3,6,294.0,600,49.0,0,20,106.0,49.0,5.3,100,64,64.0,D,Pass,Passed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),442,205,91
+STU2024179,Alok Iyer,Male,Computer Science,A,Semester 3,6,293.0,600,48.83,1,20,100.0,48.83,5.0,100,52,52.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),443,206,82
+STU2024255,Komal Kulkarni,Female,Information Technology,A,Semester 3,6,293.0,600,48.83,0,20,110.0,48.83,5.5,100,70,70.0,D,Pass,Passed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),443,206,84
+STU2024180,Pankaj Patel,Male,Civil Engineering,B,Semester 3,6,292.0,600,48.67,0,20,109.0,48.67,5.45,100,69,69.0,D,Pass,Passed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),445,207,92
+STU2024219,Anika Pandey,Female,Mechanical Engineering,A,Semester 3,6,292.0,600,48.67,1,20,99.0,48.67,4.95,100,69,69.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),445,207,99
+STU2024177,Sameer Dagar,Male,Electronics & Communication,B,Semester 3,6,291.0,600,48.5,1,20,89.0,48.5,4.45,100,78,78.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,447,208,90
+STU2024035,Sai Gupta,Female,Electronics & Communication,A,Semester 3,6,289.0,600,48.17,2,20,109.0,48.17,5.45,100,89,89.0,D,Pass,Failed,True,Excellent (>=85%),Academic Risk,448,209,91
+STU2024402,Simran Pandey,Female,Civil Engineering,A,Semester 3,6,287.0,600,47.83,1,20,93.0,47.83,4.65,100,66,66.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),449,210,93
+STU2024034,Karan Chopra,Female,Information Technology,A,Semester 3,6,286.0,600,47.67,2,20,105.0,47.67,5.25,100,62,62.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),450,211,85
+STU2024360,Garima Choudhary,Female,Computer Science,B,Semester 3,6,285.0,600,47.5,2,20,81.0,47.5,4.05,100,80,80.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,451,212,83
+STU2024379,Pooja Trivedi,Female,Electronics & Communication,B,Semester 3,6,284.0,600,47.33,2,20,78.0,47.33,3.9,100,88,88.0,D,Pass,Failed,True,Excellent (>=85%),Academic Risk,452,213,92
+STU2024238,Ayush Shah,Male,Computer Science,B,Semester 3,6,281.0,600,46.83,1,20,93.0,46.83,4.65,100,65,65.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),453,214,84
+STU2024479,Shivam Dubey,Male,Information Technology,A,Semester 3,6,280.0,600,46.67,1,20,91.0,46.67,4.55,100,70,70.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),454,215,86
+STU2024020,Muskan Goyal,Female,Electronics & Communication,A,Semester 3,6,278.0,600,46.33,3,20,57.0,46.33,2.85,100,80,80.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,455,216,93
+STU2024039,Garima Choudhary,Male,Electronics & Communication,B,Semester 3,6,278.0,600,46.33,2,20,105.0,46.33,5.25,100,97,97.0,D,Pass,Failed,True,Excellent (>=85%),Academic Risk,455,216,93
+STU2024140,Nidhi Agarwal,Female,Electronics & Communication,A,Semester 3,6,277.0,600,46.17,1,20,93.0,46.17,4.65,100,71,71.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),457,217,95
+STU2024135,Pankaj Bansal,Male,Computer Science,A,Semester 3,6,276.0,600,46.0,0,20,104.0,46.0,5.2,100,61,61.0,D,Pass,Passed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),458,218,85
+STU2024244,Ayaan Bhatia,Male,Computer Science,A,Semester 3,6,275.0,600,45.83,2,20,77.0,45.83,3.85,100,80,80.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,459,219,86
+STU2024096,Gaurav Reddy,Male,Electronics & Communication,A,Semester 3,6,274.0,600,45.67,2,20,77.0,45.67,3.85,100,59,59.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),460,220,96
+STU2024270,Megha Malhotra,Female,Electronics & Communication,B,Semester 3,6,274.0,600,45.67,1,20,91.0,45.67,4.55,100,80,80.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,460,220,96
+STU2024367,Barkha Verma,Female,Electronics & Communication,B,Semester 3,6,273.0,600,45.5,1,20,86.0,45.5,4.3,100,73,73.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),462,221,98
+STU2024450,Ishaan Kumar,Male,Computer Science,B,Semester 3,6,272.0,600,45.33,2,20,81.0,45.33,4.05,100,61,61.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),463,222,87
+STU2024477,Rudra Bhatia,Male,Mechanical Engineering,A,Semester 3,6,272.0,600,45.33,2,20,66.0,45.33,3.3,100,62,62.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),463,222,100
+STU2024316,Sameer Choudhary,Male,Information Technology,B,Semester 3,6,271.0,600,45.17,1,20,88.0,45.17,4.4,100,56,56.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),465,223,87
+STU2024205,Rudra Shukla,Male,Mechanical Engineering,A,Semester 3,6,270.0,600,45.0,2,20,71.0,45.0,3.55,100,54,54.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),466,224,101
+STU2024226,Sameer Kumar,Male,Electronics & Communication,A,Semester 3,6,270.0,600,45.0,1,20,85.0,45.0,4.25,100,64,64.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),466,224,99
+STU2024303,Ira Gupta,Female,Civil Engineering,A,Semester 3,6,270.0,600,45.0,2,20,74.0,45.0,3.7,100,50,50.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),466,224,94
+STU2024400,Prachi Chopra,Female,Electronics & Communication,B,Semester 3,6,270.0,600,45.0,1,20,88.0,45.0,4.4,100,76,76.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,466,224,99
+STU2024449,Yash Reddy,Male,Mechanical Engineering,B,Semester 3,6,270.0,600,45.0,1,20,88.0,45.0,4.4,100,51,51.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),466,224,101
+STU2024102,Rishabh Pandey,Male,Electronics & Communication,A,Semester 3,6,269.0,600,44.83,0,20,103.0,44.83,5.15,100,76,76.0,D,Pass,Passed,True,Satisfactory (75-84%),Academic Risk,471,225,101
+STU2024339,Mayank Bhatia,Male,Electronics & Communication,A,Semester 3,6,264.0,600,44.0,1,20,80.0,44.0,4.0,100,50,50.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),472,226,102
+STU2024036,Yash Trivedi,Female,Electronics & Communication,A,Semester 3,6,261.0,600,43.5,2,20,98.0,43.5,4.9,100,83,83.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,473,227,103
+STU2024081,Harsh Pandey,Male,Computer Science,A,Semester 3,6,257.0,600,42.83,2,20,73.0,42.83,3.65,100,76,76.0,D,Pass,Failed,True,Satisfactory (75-84%),Academic Risk,474,228,88
+STU2024148,Priya Patel,Female,Electronics & Communication,B,Semester 3,6,256.0,600,42.67,3,20,57.0,42.67,2.85,100,55,55.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),475,229,104
+STU2024210,Ishaan Gupta,Male,Mechanical Engineering,B,Semester 3,6,256.0,600,42.67,2,20,71.0,42.67,3.55,100,90,90.0,D,Pass,Failed,True,Excellent (>=85%),Academic Risk,475,229,103
+STU2024050,Anushka Iyer,Female,Computer Science,B,Semester 3,6,255.0,600,42.5,1,20,83.0,42.5,4.15,100,66,66.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),477,230,89
+STU2024014,Saloni Dubey,Female,Electronics & Communication,A,Semester 3,6,251.0,600,41.83,1,20,80.0,41.83,4.0,100,86,86.0,D,Pass,Failed,True,Excellent (>=85%),Academic Risk,478,231,105
+STU2024455,Dev Chopra,Male,Information Technology,A,Semester 3,6,251.0,600,41.83,1,20,85.0,41.83,4.25,100,58,58.0,D,Pass,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),478,231,88
+STU2024037,Ayush Saxena,Male,Mechanical Engineering,B,Semester 3,6,242.0,600,40.33,2,20,90.0,40.33,4.5,100,71,71.0,D,Pass,Failed,False,Low / Condonation (65-74%),Critical Risk (Acad + Att),480,232,104
+STU2024006,Neha Rathore,Female,Computer Science,A,Semester 3,6,240.0,600,40.0,0,20,100.0,40.0,5.0,100,80,80.0,D,Pass,Passed,True,Satisfactory (75-84%),Academic Risk,481,233,90
+STU2024126,Krishna Shukla,Male,Mechanical Engineering,A,Semester 3,6,239.0,600,39.83,2,20,70.0,39.83,3.5,100,58,58.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),482,234,105
+STU2024269,Tanvi Nair,Female,Electronics & Communication,B,Semester 3,6,239.0,600,39.83,2,20,65.0,39.83,3.25,100,51,51.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),482,234,106
+STU2024344,Harsh Verma,Male,Mechanical Engineering,B,Semester 3,6,239.0,600,39.83,2,20,73.0,39.83,3.65,100,61,61.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),482,234,105
+STU2024012,Aditya Agarwal,Male,Information Technology,B,Semester 3,6,236.0,600,39.33,3,20,45.0,39.33,2.25,100,55,55.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),485,235,89
+STU2024381,Nikhil Shah,Male,Mechanical Engineering,A,Semester 3,6,234.0,600,39.0,3,20,59.0,39.0,2.95,100,50,50.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),486,236,107
+STU2024430,Prachi Patel,Female,Mechanical Engineering,B,Semester 3,6,232.0,600,38.67,4,20,30.0,38.67,1.5,100,86,86.0,F,Fail,Failed,True,Excellent (>=85%),Academic Risk,487,237,108
+STU2024121,Pankaj Kulkarni,Male,Civil Engineering,A,Semester 3,6,231.0,600,38.5,4,20,33.0,38.5,1.65,100,35,35.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),488,238,95
+STU2024127,Bhavna Patel,Female,Information Technology,B,Semester 3,6,228.0,600,38.0,3,20,50.0,38.0,2.5,100,63,63.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),489,239,90
+STU2024094,Pari Agarwal,Female,Electronics & Communication,B,Semester 3,6,226.0,600,37.67,4,20,35.0,37.67,1.75,100,75,75.0,F,Fail,Failed,True,Satisfactory (75-84%),Academic Risk,490,240,107
+STU2024040,Mohit Malhotra,Female,Electronics & Communication,A,Semester 3,6,223.0,600,37.17,2,20,87.0,37.17,4.35,100,79,79.0,F,Fail,Failed,True,Satisfactory (75-84%),Academic Risk,491,241,108
+STU2024285,Kabir Reddy,Male,Mechanical Engineering,B,Semester 3,6,223.0,600,37.17,3,20,50.0,37.17,2.5,100,52,52.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),491,241,109
+STU2024092,Muskan Mehta,Female,Electronics & Communication,A,Semester 3,6,218.0,600,36.33,3,20,50.0,36.33,2.5,100,100,100.0,F,Fail,Failed,True,Excellent (>=85%),Academic Risk,493,242,109
+STU2024470,Sai Reddy,Male,Computer Science,A,Semester 3,6,216.0,600,36.0,4,20,30.0,36.0,1.5,100,60,60.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),494,243,91
+STU2024371,Naveen Nair,Male,Computer Science,B,Semester 3,6,213.0,600,35.5,5,20,15.0,35.5,0.75,100,64,64.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),495,244,92
+STU2024401,Rahul Mehta,Male,Civil Engineering,B,Semester 3,6,205.0,600,34.17,4,20,35.0,34.17,1.75,100,83,83.0,F,Fail,Failed,True,Satisfactory (75-84%),Academic Risk,496,245,96
+STU2024246,Krishna Reddy,Male,Mechanical Engineering,B,Semester 3,6,199.0,600,33.17,5,20,15.0,33.17,0.75,100,81,81.0,F,Fail,Failed,True,Satisfactory (75-84%),Academic Risk,497,246,110
+STU2024448,Naveen Singh,Male,Electronics & Communication,A,Semester 3,6,197.0,600,32.83,5,20,15.0,32.83,0.75,100,48,48.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),498,247,110
+STU2024245,Kritika Malhotra,Female,Computer Science,A,Semester 3,6,179.0,600,29.83,6,20,0.0,29.83,0.0,100,60,60.0,F,Fail,Failed,False,Detained / Critical (<65%),Critical Risk (Acad + Att),499,248,93
+STU2024463,Muskan Pandey,Female,Computer Science,B,Semester 3,6,155.0,600,25.83,6,20,0.0,25.83,0.0,100,82,82.0,F,Fail,Failed,True,Satisfactory (75-84%),Academic Risk,500,249,94

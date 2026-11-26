@@ -1,0 +1,501 @@
+StudentID,StudentName,Gender,Department,Section,Semester
+STU2024134,Priya Trivedi,Female,Electronics & Communication,A,Semester 3
+STU2024016,Shaurya Kulkarni,Male,Information Technology,A,Semester 3
+STU2024097,Garima Reddy,Female,Information Technology,B,Semester 3
+STU2024139,Mayank Rathore,Male,Computer Science,A,Semester 3
+STU2024059,Dev Saxena,Male,Information Technology,A,Semester 3
+STU2024334,Aditya Nair,Male,Electronics & Communication,A,Semester 3
+STU2024312,Manish Deshmukh,Male,Computer Science,B,Semester 3
+STU2024363,Arjun Bansal,Male,Mechanical Engineering,A,Semester 3
+STU2024429,Siddharth Deshmukh,Male,Computer Science,A,Semester 3
+STU2024152,Rashmi Bansal,Female,Information Technology,B,Semester 3
+STU2024107,Rohan Bhatia,Male,Computer Science,A,Semester 3
+STU2024225,Varun Malhotra,Male,Information Technology,B,Semester 3
+STU2024250,Kabir Iyer,Male,Mechanical Engineering,A,Semester 3
+STU2024484,Meera Bansal,Female,Civil Engineering,B,Semester 3
+STU2024329,Riya Mehta,Female,Electronics & Communication,B,Semester 3
+STU2024361,Kavita Kulkarni,Female,Electronics & Communication,A,Semester 3
+STU2024001,Vivaan Yadav,Male,Electronics & Communication,A,Semester 3
+STU2024111,Mohit Pandey,Male,Civil Engineering,B,Semester 3
+STU2024017,Neha Dagar,Female,Civil Engineering,A,Semester 3
+STU2024207,Kartik Bhatia,Male,Mechanical Engineering,A,Semester 3
+STU2024243,Rishabh Dubey,Male,Mechanical Engineering,B,Semester 3
+STU2024397,Barkha Kulkarni,Female,Civil Engineering,A,Semester 3
+STU2024283,Riya Shukla,Female,Information Technology,B,Semester 3
+STU2024359,Diya Shah,Female,Computer Science,B,Semester 3
+STU2024076,Pooja Kulkarni,Female,Mechanical Engineering,A,Semester 3
+STU2024471,Varun Patel,Male,Information Technology,A,Semester 3
+STU2024198,Khushi Joshi,Female,Information Technology,B,Semester 3
+STU2024445,Pooja Singh,Female,Civil Engineering,B,Semester 3
+STU2024481,Nikhil Gupta,Male,Civil Engineering,A,Semester 3
+STU2024013,Rudra Shukla,Male,Computer Science,B,Semester 3
+STU2024390,Chirag Bansal,Male,Information Technology,B,Semester 3
+STU2024421,Kritika Pandey,Female,Mechanical Engineering,B,Semester 3
+STU2024047,Garima Nair,Female,Information Technology,B,Semester 3
+STU2024206,Khushi Bansal,Female,Mechanical Engineering,B,Semester 3
+STU2024311,Pooja Choudhary,Female,Electronics & Communication,B,Semester 3
+STU2024330,Myra Bhatia,Female,Computer Science,B,Semester 3
+STU2024113,Komal Chopra,Female,Electronics & Communication,B,Semester 3
+STU2024123,Garima Agarwal,Female,Mechanical Engineering,A,Semester 3
+STU2024263,Diya Verma,Female,Mechanical Engineering,B,Semester 3
+STU2024443,Riya Iyer,Female,Civil Engineering,B,Semester 3
+STU2024474,Suraj Chopra,Male,Computer Science,A,Semester 3
+STU2024331,Reyansh Deshmukh,Male,Civil Engineering,A,Semester 3
+STU2024248,Naveen Bhatia,Male,Mechanical Engineering,A,Semester 3
+STU2024164,Siddharth Joshi,Male,Computer Science,A,Semester 3
+STU2024290,Angel Kumar,Female,Civil Engineering,B,Semester 3
+STU2024119,Abhishek Bansal,Male,Computer Science,B,Semester 3
+STU2024291,Karan Verma,Male,Information Technology,B,Semester 3
+STU2024366,Komal Choudhary,Female,Information Technology,B,Semester 3
+STU2024456,Swati Bansal,Female,Mechanical Engineering,A,Semester 3
+STU2024493,Garima Shukla,Female,Civil Engineering,A,Semester 3
+STU2024300,Nikhil Gupta,Male,Mechanical Engineering,A,Semester 3
+STU2024165,Muskan Kumar,Female,Computer Science,A,Semester 3
+STU2024391,Ayaan Mehta,Male,Information Technology,A,Semester 3
+STU2024462,Atharva Dagar,Male,Electronics & Communication,A,Semester 3
+STU2024293,Rajesh Bhatia,Male,Electronics & Communication,B,Semester 3
+STU2024324,Palak Agarwal,Female,Information Technology,B,Semester 3
+STU2024125,Abhishek Mishra,Male,Computer Science,A,Semester 3
+STU2024280,Rajesh Dubey,Male,Civil Engineering,A,Semester 3
+STU2024320,Sneha Reddy,Female,Mechanical Engineering,B,Semester 3
+STU2024170,Anika Saxena,Female,Information Technology,A,Semester 3
+STU2024466,Angel Patel,Female,Information Technology,B,Semester 3
+STU2024489,Kavita Bansal,Female,Computer Science,A,Semester 3
+STU2024427,Navya Reddy,Female,Electronics & Communication,B,Semester 3
+STU2024027,Ayush Shukla,Male,Electronics & Communication,A,Semester 3
+STU2024108,Rudra Saxena,Male,Civil Engineering,B,Semester 3
+STU2024142,Preeti Choudhary,Female,Mechanical Engineering,A,Semester 3
+STU2024478,Sakshi Shah,Female,Mechanical Engineering,B,Semester 3
+STU2024043,Saanvi Shukla,Male,Civil Engineering,A,Semester 3
+STU2024435,Abhishek Kumar,Male,Computer Science,B,Semester 3
+STU2024327,Deepak Dubey,Male,Information Technology,A,Semester 3
+STU2024274,Ayush Kulkarni,Male,Electronics & Communication,A,Semester 3
+STU2024145,Sai Singh,Male,Mechanical Engineering,A,Semester 3
+STU2024217,Aadhya Kumar,Female,Electronics & Communication,B,Semester 3
+STU2024118,Meera Dubey,Female,Mechanical Engineering,B,Semester 3
+STU2024114,Amit Iyer,Male,Computer Science,B,Semester 3
+STU2024130,Anushka Verma,Female,Electronics & Communication,A,Semester 3
+STU2024434,Diya Shah,Female,Electronics & Communication,A,Semester 3
+STU2024002,Jyoti Malhotra,Female,Civil Engineering,A,Semester 3
+STU2024008,Deepak Malhotra,Male,Computer Science,B,Semester 3
+STU2024009,Kavita Pandey,Female,Electronics & Communication,A,Semester 3
+STU2024026,Akash Reddy,Male,Computer Science,B,Semester 3
+STU2024153,Nikhil Joshi,Male,Civil Engineering,B,Semester 3
+STU2024015,Meera Agarwal,Female,Electronics & Communication,A,Semester 3
+STU2024061,Muskan Chopra,Female,Electronics & Communication,A,Semester 3
+STU2024078,Abhishek Kulkarni,Male,Information Technology,B,Semester 3
+STU2024212,Yash Reddy,Male,Electronics & Communication,B,Semester 3
+STU2024278,Manish Shukla,Male,Civil Engineering,B,Semester 3
+STU2024272,Anika Gupta,Female,Mechanical Engineering,A,Semester 3
+STU2024440,Meera Nair,Female,Civil Engineering,B,Semester 3
+STU2024024,Myra Deshmukh,Female,Mechanical Engineering,A,Semester 3
+STU2024095,Ayaan Yadav,Male,Electronics & Communication,B,Semester 3
+STU2024055,Ananya Reddy,Female,Civil Engineering,B,Semester 3
+STU2024266,Shruti Choudhary,Female,Civil Engineering,B,Semester 3
+STU2024345,Anika Shah,Female,Information Technology,A,Semester 3
+STU2024098,Ananya Kumar,Female,Electronics & Communication,A,Semester 3
+STU2024304,Dhruv Goyal,Male,Electronics & Communication,B,Semester 3
+STU2024347,Sneha Dagar,Female,Mechanical Engineering,A,Semester 3
+STU2024389,Ayush Kulkarni,Male,Electronics & Communication,B,Semester 3
+STU2024084,Deepika Malhotra,Female,Mechanical Engineering,A,Semester 3
+STU2024428,Nikhil Trivedi,Male,Information Technology,A,Semester 3
+STU2024458,Khushi Joshi,Female,Information Technology,B,Semester 3
+STU2024385,Priya Bansal,Female,Mechanical Engineering,A,Semester 3
+STU2024032,Komal Saxena,Female,Information Technology,A,Semester 3
+STU2024171,Shaurya Sharma,Male,Mechanical Engineering,B,Semester 3
+STU2024236,Deepak Rathore,Male,Computer Science,B,Semester 3
+STU2024325,Payal Bansal,Female,Mechanical Engineering,A,Semester 3
+STU2024352,Shreya Choudhary,Female,Civil Engineering,B,Semester 3
+STU2024082,Atharva Goyal,Male,Computer Science,A,Semester 3
+STU2024156,Aditi Patel,Female,Computer Science,A,Semester 3
+STU2024193,Mohit Goyal,Male,Mechanical Engineering,A,Semester 3
+STU2024188,Divya Singh,Female,Electronics & Communication,A,Semester 3
+STU2024395,Sameer Gupta,Male,Information Technology,B,Semester 3
+STU2024408,Rishabh Kulkarni,Male,Electronics & Communication,B,Semester 3
+STU2024137,Akash Reddy,Male,Information Technology,A,Semester 3
+STU2024271,Priya Shah,Female,Information Technology,B,Semester 3
+STU2024306,Priya Mehta,Female,Information Technology,A,Semester 3
+STU2024321,Vihaan Rathore,Male,Electronics & Communication,A,Semester 3
+STU2024323,Garima Dagar,Female,Civil Engineering,A,Semester 3
+STU2024384,Akash Dagar,Male,Civil Engineering,A,Semester 3
+STU2024197,Chirag Kumar,Male,Civil Engineering,B,Semester 3
+STU2024386,Vikram Bansal,Male,Mechanical Engineering,A,Semester 3
+STU2024319,Prachi Iyer,Female,Mechanical Engineering,A,Semester 3
+STU2024099,Palak Pandey,Female,Electronics & Communication,B,Semester 3
+STU2024215,Hemant Choudhary,Male,Computer Science,B,Semester 3
+STU2024297,Pari Shukla,Female,Electronics & Communication,B,Semester 3
+STU2024457,Krishna Sharma,Male,Civil Engineering,A,Semester 3
+STU2024454,Abhishek Chopra,Male,Information Technology,A,Semester 3
+STU2024068,Nikhil Kumar,Male,Information Technology,B,Semester 3
+STU2024265,Gaurav Pandey,Male,Information Technology,A,Semester 3
+STU2024057,Sneha Mehta,Female,Electronics & Communication,A,Semester 3
+STU2024332,Rajesh Pandey,Male,Information Technology,B,Semester 3
+STU2024376,Aadhya Gupta,Female,Mechanical Engineering,B,Semester 3
+STU2024257,Sara Bhatia,Female,Civil Engineering,B,Semester 3
+STU2024239,Anushka Malhotra,Female,Mechanical Engineering,B,Semester 3
+STU2024396,Mohit Iyer,Male,Civil Engineering,B,Semester 3
+STU2024375,Saanvi Yadav,Female,Electronics & Communication,B,Semester 3
+STU2024010,Yash Malhotra,Male,Mechanical Engineering,A,Semester 3
+STU2024065,Komal Dagar,Female,Civil Engineering,A,Semester 3
+STU2024071,Navya Yadav,Female,Civil Engineering,A,Semester 3
+STU2024355,Shruti Shah,Female,Information Technology,B,Semester 3
+STU2024149,Dev Mehta,Male,Computer Science,A,Semester 3
+STU2024194,Saloni Pandey,Female,Information Technology,A,Semester 3
+STU2024419,Sai Reddy,Male,Civil Engineering,B,Semester 3
+STU2024073,Rahul Deshmukh,Male,Mechanical Engineering,B,Semester 3
+STU2024128,Komal Goyal,Female,Mechanical Engineering,B,Semester 3
+STU2024413,Preeti Deshmukh,Female,Civil Engineering,A,Semester 3
+STU2024432,Shruti Yadav,Female,Electronics & Communication,B,Semester 3
+STU2024044,Amit Agarwal,Female,Electronics & Communication,A,Semester 3
+STU2024284,Jyoti Choudhary,Female,Computer Science,A,Semester 3
+STU2024407,Rajesh Mishra,Male,Mechanical Engineering,A,Semester 3
+STU2024365,Simran Deshmukh,Female,Mechanical Engineering,B,Semester 3
+STU2024403,Shaurya Mishra,Male,Civil Engineering,A,Semester 3
+STU2024317,Pranav Bhatia,Male,Computer Science,B,Semester 3
+STU2024144,Megha Mishra,Female,Electronics & Communication,B,Semester 3
+STU2024163,Aadhya Singh,Female,Mechanical Engineering,A,Semester 3
+STU2024178,Deepika Kumar,Female,Mechanical Engineering,B,Semester 3
+STU2024184,Atharva Mishra,Male,Mechanical Engineering,B,Semester 3
+STU2024349,Vivaan Singh,Male,Information Technology,A,Semester 3
+STU2024483,Ishaan Saxena,Male,Electronics & Communication,B,Semester 3
+STU2024072,Sakshi Mehta,Female,Electronics & Communication,A,Semester 3
+STU2024201,Pranav Singh,Male,Computer Science,B,Semester 3
+STU2024468,Sameer Agarwal,Male,Information Technology,A,Semester 3
+STU2024368,Preeti Nair,Female,Mechanical Engineering,B,Semester 3
+STU2024486,Shreya Iyer,Female,Civil Engineering,A,Semester 3
+STU2024067,Krishna Dagar,Male,Electronics & Communication,A,Semester 3
+STU2024228,Tushar Trivedi,Male,Computer Science,B,Semester 3
+STU2024494,Manish Malhotra,Male,Information Technology,B,Semester 3
+STU2024281,Shivam Dubey,Male,Electronics & Communication,A,Semester 3
+STU2024399,Dev Bhatia,Male,Electronics & Communication,A,Semester 3
+STU2024296,Jyoti Verma,Female,Mechanical Engineering,A,Semester 3
+STU2024053,Hemant Shukla,Male,Mechanical Engineering,A,Semester 3
+STU2024254,Swati Chopra,Female,Information Technology,A,Semester 3
+STU2024301,Palak Reddy,Female,Civil Engineering,A,Semester 3
+STU2024310,Rishabh Patel,Male,Information Technology,B,Semester 3
+STU2024469,Rishabh Goyal,Male,Mechanical Engineering,B,Semester 3
+STU2024116,Tanvi Reddy,Female,Information Technology,A,Semester 3
+STU2024415,Navya Verma,Female,Electronics & Communication,B,Semester 3
+STU2024482,Rashi Goyal,Female,Civil Engineering,A,Semester 3
+STU2024233,Sneha Patel,Female,Mechanical Engineering,A,Semester 3
+STU2024240,Tushar Singh,Male,Civil Engineering,B,Semester 3
+STU2024211,Deepika Reddy,Female,Computer Science,B,Semester 3
+STU2024267,Sakshi Deshmukh,Female,Electronics & Communication,B,Semester 3
+STU2024025,Ayaan Bhatia,Male,Information Technology,B,Semester 3
+STU2024041,Diya Mishra,Male,Information Technology,A,Semester 3
+STU2024030,Naveen Singh,Male,Civil Engineering,A,Semester 3
+STU2024447,Alok Patel,Male,Mechanical Engineering,B,Semester 3
+STU2024003,Aditya Sharma,Male,Computer Science,A,Semester 3
+STU2024213,Aditya Pandey,Male,Computer Science,A,Semester 3
+STU2024294,Ananya Joshi,Female,Mechanical Engineering,A,Semester 3
+STU2024021,Siddharth Goyal,Male,Mechanical Engineering,A,Semester 3
+STU2024070,Ayush Kumar,Male,Computer Science,A,Semester 3
+STU2024031,Reyansh Shukla,Male,Electronics & Communication,A,Semester 3
+STU2024124,Krishna Pandey,Male,Civil Engineering,A,Semester 3
+STU2024190,Yash Iyer,Male,Mechanical Engineering,A,Semester 3
+STU2024338,Pranav Deshmukh,Male,Mechanical Engineering,A,Semester 3
+STU2024431,Vanshika Bhatia,Female,Electronics & Communication,B,Semester 3
+STU2024056,Deepika Yadav,Female,Information Technology,B,Semester 3
+STU2024089,Ayaan Goyal,Male,Electronics & Communication,A,Semester 3
+STU2024158,Dhruv Kumar,Male,Information Technology,B,Semester 3
+STU2024313,Saanvi Verma,Female,Electronics & Communication,B,Semester 3
+STU2024409,Tushar Reddy,Male,Electronics & Communication,B,Semester 3
+STU2024181,Tanvi Agarwal,Female,Civil Engineering,A,Semester 3
+STU2024298,Chirag Choudhary,Male,Mechanical Engineering,B,Semester 3
+STU2024112,Ayush Iyer,Male,Information Technology,B,Semester 3
+STU2024129,Harsh Singh,Male,Computer Science,B,Semester 3
+STU2024342,Ishaan Dubey,Male,Mechanical Engineering,A,Semester 3
+STU2024235,Rahul Dagar,Male,Mechanical Engineering,B,Semester 3
+STU2024106,Saloni Mishra,Female,Information Technology,B,Semester 3
+STU2024223,Kavita Mishra,Female,Electronics & Communication,B,Semester 3
+STU2024136,Reyansh Mishra,Male,Computer Science,B,Semester 3
+STU2024357,Ishita Kulkarni,Female,Civil Engineering,A,Semester 3
+STU2024358,Khushi Verma,Female,Mechanical Engineering,B,Semester 3
+STU2024398,Krishna Nair,Male,Civil Engineering,A,Semester 3
+STU2024500,Navya Pandey,Female,Computer Science,B,Semester 3
+STU2024023,Kunal Goyal,Male,Civil Engineering,B,Semester 3
+STU2024351,Sneha Chopra,Female,Electronics & Communication,A,Semester 3
+STU2024018,Rajesh Trivedi,Male,Computer Science,A,Semester 3
+STU2024019,Gaurav Reddy,Male,Electronics & Communication,A,Semester 3
+STU2024087,Neha Shukla,Female,Computer Science,B,Semester 3
+STU2024383,Rohan Malhotra,Male,Computer Science,A,Semester 3
+STU2024388,Tushar Shukla,Male,Electronics & Communication,B,Semester 3
+STU2024464,Payal Kulkarni,Female,Civil Engineering,B,Semester 3
+STU2024346,Navya Dubey,Female,Electronics & Communication,A,Semester 3
+STU2024279,Neha Mishra,Female,Information Technology,B,Semester 3
+STU2024377,Pankaj Agarwal,Male,Information Technology,A,Semester 3
+STU2024425,Arjun Reddy,Male,Civil Engineering,B,Semester 3
+STU2024241,Nikhil Malhotra,Male,Information Technology,B,Semester 3
+STU2024485,Vanshika Iyer,Female,Computer Science,B,Semester 3
+STU2024224,Tarun Shukla,Male,Electronics & Communication,A,Semester 3
+STU2024348,Varun Iyer,Male,Civil Engineering,A,Semester 3
+STU2024412,Prachi Patel,Female,Electronics & Communication,B,Semester 3
+STU2024426,Amit Dubey,Male,Civil Engineering,A,Semester 3
+STU2024090,Rahul Verma,Male,Computer Science,B,Semester 3
+STU2024143,Megha Deshmukh,Female,Electronics & Communication,B,Semester 3
+STU2024405,Sameer Verma,Male,Computer Science,A,Semester 3
+STU2024077,Deepika Goyal,Female,Information Technology,A,Semester 3
+STU2024202,Abhishek Mishra,Male,Mechanical Engineering,A,Semester 3
+STU2024370,Nikhil Dagar,Male,Civil Engineering,B,Semester 3
+STU2024172,Varun Kumar,Male,Computer Science,A,Semester 3
+STU2024185,Varun Shah,Male,Mechanical Engineering,B,Semester 3
+STU2024302,Simran Yadav,Female,Electronics & Communication,A,Semester 3
+STU2024314,Anika Pandey,Female,Civil Engineering,B,Semester 3
+STU2024060,Arjun Pandey,Male,Civil Engineering,A,Semester 3
+STU2024133,Khushi Agarwal,Female,Computer Science,A,Semester 3
+STU2024295,Anushka Bansal,Female,Information Technology,B,Semester 3
+STU2024051,Aarohi Chopra,Female,Mechanical Engineering,B,Semester 3
+STU2024083,Swati Rathore,Female,Mechanical Engineering,A,Semester 3
+STU2024192,Kabir Singh,Male,Civil Engineering,A,Semester 3
+STU2024176,Arjun Verma,Male,Information Technology,B,Semester 3
+STU2024132,Dhruv Dubey,Male,Computer Science,A,Semester 3
+STU2024216,Simran Goyal,Female,Computer Science,A,Semester 3
+STU2024252,Neha Mehta,Female,Computer Science,B,Semester 3
+STU2024356,Garima Gupta,Female,Civil Engineering,B,Semester 3
+STU2024362,Tushar Iyer,Male,Mechanical Engineering,A,Semester 3
+STU2024042,Aarav Gupta,Female,Electronics & Communication,A,Semester 3
+STU2024058,Vihaan Verma,Male,Mechanical Engineering,B,Semester 3
+STU2024048,Megha Verma,Male,Civil Engineering,A,Semester 3
+STU2024341,Komal Saxena,Female,Electronics & Communication,B,Semester 3
+STU2024496,Tarun Agarwal,Male,Civil Engineering,B,Semester 3
+STU2024007,Deepak Singh,Male,Information Technology,A,Semester 3
+STU2024242,Rashi Patel,Female,Civil Engineering,A,Semester 3
+STU2024209,Aarohi Sharma,Female,Information Technology,B,Semester 3
+STU2024260,Aadhya Bhatia,Female,Mechanical Engineering,A,Semester 3
+STU2024378,Sakshi Agarwal,Female,Mechanical Engineering,A,Semester 3
+STU2024491,Riya Trivedi,Female,Information Technology,B,Semester 3
+STU2024437,Abhishek Joshi,Male,Information Technology,B,Semester 3
+STU2024497,Rudra Chopra,Male,Mechanical Engineering,B,Semester 3
+STU2024195,Ananya Kulkarni,Female,Mechanical Engineering,A,Semester 3
+STU2024410,Aadhya Saxena,Female,Mechanical Engineering,B,Semester 3
+STU2024200,Amit Trivedi,Male,Mechanical Engineering,B,Semester 3
+STU2024256,Rudra Patel,Male,Information Technology,A,Semester 3
+STU2024258,Ayaan Agarwal,Male,Computer Science,A,Semester 3
+STU2024382,Dev Shah,Male,Mechanical Engineering,B,Semester 3
+STU2024480,Mayank Shukla,Male,Computer Science,B,Semester 3
+STU2024045,Naveen Dagar,Female,Electronics & Communication,B,Semester 3
+STU2024146,Sameer Pandey,Male,Mechanical Engineering,B,Semester 3
+STU2024214,Vikram Chopra,Male,Computer Science,B,Semester 3
+STU2024227,Shivam Reddy,Male,Electronics & Communication,A,Semester 3
+STU2024315,Rashi Rathore,Female,Computer Science,B,Semester 3
+STU2024307,Kartik Gupta,Male,Information Technology,B,Semester 3
+STU2024066,Muskan Malhotra,Female,Computer Science,A,Semester 3
+STU2024109,Pooja Dagar,Female,Computer Science,B,Semester 3
+STU2024174,Rahul Rathore,Male,Civil Engineering,A,Semester 3
+STU2024167,Akash Iyer,Male,Mechanical Engineering,B,Semester 3
+STU2024208,Palak Patel,Female,Computer Science,B,Semester 3
+STU2024287,Ishaan Saxena,Male,Civil Engineering,A,Semester 3
+STU2024460,Naveen Shukla,Male,Computer Science,A,Semester 3
+STU2024069,Chirag Kumar,Male,Civil Engineering,A,Semester 3
+STU2024085,Rudra Mehta,Male,Mechanical Engineering,B,Semester 3
+STU2024029,Nidhi Saxena,Female,Mechanical Engineering,A,Semester 3
+STU2024093,Aarav Deshmukh,Male,Civil Engineering,A,Semester 3
+STU2024159,Ananya Bansal,Female,Civil Engineering,A,Semester 3
+STU2024229,Vikram Trivedi,Male,Information Technology,B,Semester 3
+STU2024261,Varun Iyer,Male,Electronics & Communication,A,Semester 3
+STU2024487,Tushar Rathore,Male,Electronics & Communication,A,Semester 3
+STU2024080,Pooja Agarwal,Female,Computer Science,B,Semester 3
+STU2024175,Anushka Chopra,Female,Information Technology,B,Semester 3
+STU2024199,Akash Mehta,Male,Civil Engineering,A,Semester 3
+STU2024476,Rishabh Dagar,Male,Electronics & Communication,B,Semester 3
+STU2024444,Tushar Trivedi,Male,Electronics & Communication,B,Semester 3
+STU2024453,Suraj Singh,Male,Information Technology,A,Semester 3
+STU2024220,Abhishek Bhatia,Male,Information Technology,B,Semester 3
+STU2024166,Komal Nair,Female,Civil Engineering,A,Semester 3
+STU2024273,Nikhil Rathore,Male,Information Technology,A,Semester 3
+STU2024439,Pooja Patel,Female,Mechanical Engineering,A,Semester 3
+STU2024138,Rishabh Chopra,Male,Computer Science,B,Semester 3
+STU2024232,Aditya Mishra,Male,Electronics & Communication,A,Semester 3
+STU2024488,Ananya Yadav,Female,Information Technology,A,Semester 3
+STU2024490,Arjun Dagar,Male,Mechanical Engineering,A,Semester 3
+STU2024052,Ayush Malhotra,Male,Mechanical Engineering,A,Semester 3
+STU2024103,Hemant Chopra,Male,Electronics & Communication,A,Semester 3
+STU2024406,Payal Trivedi,Female,Civil Engineering,B,Semester 3
+STU2024420,Kabir Mishra,Male,Electronics & Communication,A,Semester 3
+STU2024423,Hemant Reddy,Male,Electronics & Communication,A,Semester 3
+STU2024196,Angel Iyer,Female,Computer Science,A,Semester 3
+STU2024318,Swati Bansal,Female,Computer Science,A,Semester 3
+STU2024088,Vanshika Reddy,Female,Civil Engineering,B,Semester 3
+STU2024110,Aarohi Agarwal,Female,Civil Engineering,B,Semester 3
+STU2024221,Tarun Singh,Male,Computer Science,B,Semester 3
+STU2024222,Tushar Kulkarni,Male,Information Technology,A,Semester 3
+STU2024105,Anurag Shukla,Male,Computer Science,B,Semester 3
+STU2024115,Swati Patel,Female,Civil Engineering,A,Semester 3
+STU2024160,Aadhya Kulkarni,Female,Electronics & Communication,A,Semester 3
+STU2024475,Ira Reddy,Female,Civil Engineering,B,Semester 3
+STU2024495,Naveen Chopra,Male,Computer Science,A,Semester 3
+STU2024189,Siddharth Shukla,Male,Civil Engineering,A,Semester 3
+STU2024203,Khushi Shah,Female,Electronics & Communication,B,Semester 3
+STU2024424,Muskan Kulkarni,Female,Information Technology,B,Semester 3
+STU2024074,Vihaan Gupta,Male,Mechanical Engineering,B,Semester 3
+STU2024101,Pankaj Saxena,Male,Computer Science,B,Semester 3
+STU2024393,Rashi Bhatia,Female,Civil Engineering,A,Semester 3
+STU2024436,Payal Rathore,Female,Civil Engineering,A,Semester 3
+STU2024028,Yash Trivedi,Male,Computer Science,B,Semester 3
+STU2024079,Simran Shah,Female,Computer Science,B,Semester 3
+STU2024230,Aditi Pandey,Female,Electronics & Communication,A,Semester 3
+STU2024004,Sakshi Sharma,Female,Civil Engineering,A,Semester 3
+STU2024231,Rishabh Choudhary,Male,Computer Science,B,Semester 3
+STU2024286,Preeti Kumar,Female,Electronics & Communication,A,Semester 3
+STU2024147,Divya Saxena,Female,Mechanical Engineering,A,Semester 3
+STU2024418,Pranav Iyer,Male,Mechanical Engineering,B,Semester 3
+STU2024155,Amit Kumar,Male,Electronics & Communication,A,Semester 3
+STU2024446,Simran Trivedi,Female,Electronics & Communication,A,Semester 3
+STU2024336,Karan Rathore,Male,Mechanical Engineering,A,Semester 3
+STU2024467,Chirag Saxena,Male,Computer Science,B,Semester 3
+STU2024237,Ishaan Trivedi,Male,Information Technology,B,Semester 3
+STU2024187,Kritika Kumar,Female,Mechanical Engineering,A,Semester 3
+STU2024333,Riya Dubey,Female,Civil Engineering,A,Semester 3
+STU2024033,Alok Sharma,Female,Computer Science,B,Semester 3
+STU2024498,Aditi Dagar,Female,Computer Science,A,Semester 3
+STU2024268,Kunal Malhotra,Male,Computer Science,A,Semester 3
+STU2024049,Swati Rathore,Male,Civil Engineering,A,Semester 3
+STU2024394,Rashmi Bansal,Female,Mechanical Engineering,B,Semester 3
+STU2024459,Payal Verma,Female,Computer Science,A,Semester 3
+STU2024046,Khushi Rathore,Male,Computer Science,A,Semester 3
+STU2024117,Shreya Patel,Female,Civil Engineering,B,Semester 3
+STU2024461,Riya Dagar,Female,Computer Science,B,Semester 3
+STU2024275,Garima Trivedi,Female,Mechanical Engineering,A,Semester 3
+STU2024372,Atharva Kulkarni,Male,Electronics & Communication,B,Semester 3
+STU2024054,Khushi Mehta,Female,Civil Engineering,A,Semester 3
+STU2024354,Sameer Chopra,Male,Information Technology,B,Semester 3
+STU2024168,Kunal Kumar,Male,Civil Engineering,A,Semester 3
+STU2024353,Kritika Pandey,Female,Civil Engineering,A,Semester 3
+STU2024131,Rajesh Choudhary,Male,Computer Science,A,Semester 3
+STU2024182,Tushar Dubey,Male,Electronics & Communication,A,Semester 3
+STU2024249,Anurag Nair,Male,Electronics & Communication,A,Semester 3
+STU2024392,Vivaan Shah,Male,Civil Engineering,B,Semester 3
+STU2024262,Tanvi Pandey,Female,Computer Science,B,Semester 3
+STU2024380,Muskan Verma,Female,Civil Engineering,A,Semester 3
+STU2024062,Harsh Agarwal,Male,Electronics & Communication,B,Semester 3
+STU2024154,Jyoti Kulkarni,Female,Electronics & Communication,B,Semester 3
+STU2024162,Varun Joshi,Male,Mechanical Engineering,B,Semester 3
+STU2024326,Sai Kumar,Male,Civil Engineering,B,Semester 3
+STU2024369,Akash Patel,Male,Information Technology,B,Semester 3
+STU2024451,Sai Shah,Male,Mechanical Engineering,B,Semester 3
+STU2024473,Megha Mishra,Female,Computer Science,B,Semester 3
+STU2024064,Myra Agarwal,Female,Information Technology,B,Semester 3
+STU2024322,Rashi Agarwal,Female,Mechanical Engineering,B,Semester 3
+STU2024173,Sneha Bansal,Female,Mechanical Engineering,A,Semester 3
+STU2024234,Anushka Goyal,Female,Electronics & Communication,B,Semester 3
+STU2024299,Diya Patel,Female,Information Technology,B,Semester 3
+STU2024441,Pankaj Yadav,Male,Computer Science,A,Semester 3
+STU2024161,Hemant Joshi,Male,Computer Science,A,Semester 3
+STU2024374,Prachi Nair,Female,Information Technology,B,Semester 3
+STU2024086,Tanvi Chopra,Female,Computer Science,A,Semester 3
+STU2024150,Alok Kulkarni,Male,Information Technology,B,Semester 3
+STU2024183,Atharva Joshi,Male,Civil Engineering,B,Semester 3
+STU2024414,Aarohi Malhotra,Female,Electronics & Communication,B,Semester 3
+STU2024022,Pooja Yadav,Female,Civil Engineering,B,Semester 3
+STU2024075,Swati Trivedi,Female,Information Technology,B,Semester 3
+STU2024251,Reyansh Agarwal,Male,Electronics & Communication,B,Semester 3
+STU2024289,Harsh Singh,Male,Information Technology,A,Semester 3
+STU2024100,Bhumika Mehta,Female,Civil Engineering,B,Semester 3
+STU2024259,Pooja Mishra,Female,Electronics & Communication,A,Semester 3
+STU2024328,Kunal Deshmukh,Male,Electronics & Communication,A,Semester 3
+STU2024442,Ayush Patel,Male,Mechanical Engineering,B,Semester 3
+STU2024218,Pooja Deshmukh,Female,Mechanical Engineering,A,Semester 3
+STU2024277,Kabir Bhatia,Male,Mechanical Engineering,A,Semester 3
+STU2024157,Jyoti Joshi,Female,Electronics & Communication,B,Semester 3
+STU2024373,Divya Agarwal,Female,Electronics & Communication,B,Semester 3
+STU2024169,Pankaj Malhotra,Male,Information Technology,A,Semester 3
+STU2024191,Preeti Pandey,Female,Mechanical Engineering,B,Semester 3
+STU2024292,Vihaan Sharma,Male,Information Technology,B,Semester 3
+STU2024337,Muskan Iyer,Female,Mechanical Engineering,B,Semester 3
+STU2024438,Bhumika Chopra,Female,Computer Science,A,Semester 3
+STU2024499,Harsh Pandey,Male,Computer Science,A,Semester 3
+STU2024247,Pankaj Bansal,Male,Civil Engineering,B,Semester 3
+STU2024340,Nikhil Kulkarni,Male,Computer Science,A,Semester 3
+STU2024472,Pooja Iyer,Female,Electronics & Communication,B,Semester 3
+STU2024104,Ishaan Sharma,Male,Computer Science,A,Semester 3
+STU2024335,Anurag Kumar,Male,Mechanical Engineering,A,Semester 3
+STU2024151,Alok Iyer,Male,Computer Science,A,Semester 3
+STU2024288,Amit Iyer,Male,Mechanical Engineering,B,Semester 3
+STU2024465,Krishna Shukla,Male,Civil Engineering,B,Semester 3
+STU2024308,Muskan Trivedi,Female,Civil Engineering,B,Semester 3
+STU2024282,Deepika Trivedi,Female,Electronics & Communication,B,Semester 3
+STU2024120,Kavita Kumar,Female,Mechanical Engineering,B,Semester 3
+STU2024416,Harsh Chopra,Male,Information Technology,B,Semester 3
+STU2024038,Yash Trivedi,Female,Mechanical Engineering,B,Semester 3
+STU2024091,Divya Nair,Female,Civil Engineering,A,Semester 3
+STU2024253,Meera Choudhary,Female,Civil Engineering,A,Semester 3
+STU2024364,Saanvi Rathore,Female,Information Technology,A,Semester 3
+STU2024011,Rishabh Pandey,Male,Electronics & Communication,A,Semester 3
+STU2024264,Navya Joshi,Female,Mechanical Engineering,A,Semester 3
+STU2024387,Pari Iyer,Female,Information Technology,B,Semester 3
+STU2024141,Deepak Sharma,Male,Mechanical Engineering,B,Semester 3
+STU2024186,Navya Shukla,Female,Information Technology,B,Semester 3
+STU2024417,Naveen Patel,Male,Information Technology,A,Semester 3
+STU2024433,Pranav Kulkarni,Male,Mechanical Engineering,B,Semester 3
+STU2024422,Reyansh Nair,Male,Information Technology,B,Semester 3
+STU2024492,Bhavna Iyer,Female,Mechanical Engineering,B,Semester 3
+STU2024063,Kabir Agarwal,Male,Electronics & Communication,A,Semester 3
+STU2024411,Kabir Patel,Male,Civil Engineering,A,Semester 3
+STU2024005,Suraj Kulkarni,Male,Mechanical Engineering,A,Semester 3
+STU2024276,Mayank Kumar,Male,Electronics & Communication,A,Semester 3
+STU2024305,Kartik Dubey,Male,Information Technology,A,Semester 3
+STU2024350,Naveen Pandey,Male,Civil Engineering,B,Semester 3
+STU2024404,Shruti Yadav,Female,Civil Engineering,B,Semester 3
+STU2024204,Divya Shukla,Female,Information Technology,A,Semester 3
+STU2024343,Rudra Dubey,Male,Mechanical Engineering,B,Semester 3
+STU2024452,Kabir Mehta,Male,Civil Engineering,B,Semester 3
+STU2024122,Amit Nair,Male,Mechanical Engineering,A,Semester 3
+STU2024309,Sameer Choudhary,Male,Civil Engineering,B,Semester 3
+STU2024179,Alok Iyer,Male,Computer Science,A,Semester 3
+STU2024255,Komal Kulkarni,Female,Information Technology,A,Semester 3
+STU2024180,Pankaj Patel,Male,Civil Engineering,B,Semester 3
+STU2024219,Anika Pandey,Female,Mechanical Engineering,A,Semester 3
+STU2024177,Sameer Dagar,Male,Electronics & Communication,B,Semester 3
+STU2024035,Sai Gupta,Female,Electronics & Communication,A,Semester 3
+STU2024402,Simran Pandey,Female,Civil Engineering,A,Semester 3
+STU2024034,Karan Chopra,Female,Information Technology,A,Semester 3
+STU2024360,Garima Choudhary,Female,Computer Science,B,Semester 3
+STU2024379,Pooja Trivedi,Female,Electronics & Communication,B,Semester 3
+STU2024238,Ayush Shah,Male,Computer Science,B,Semester 3
+STU2024479,Shivam Dubey,Male,Information Technology,A,Semester 3
+STU2024020,Muskan Goyal,Female,Electronics & Communication,A,Semester 3
+STU2024039,Garima Choudhary,Male,Electronics & Communication,B,Semester 3
+STU2024140,Nidhi Agarwal,Female,Electronics & Communication,A,Semester 3
+STU2024135,Pankaj Bansal,Male,Computer Science,A,Semester 3
+STU2024244,Ayaan Bhatia,Male,Computer Science,A,Semester 3
+STU2024096,Gaurav Reddy,Male,Electronics & Communication,A,Semester 3
+STU2024270,Megha Malhotra,Female,Electronics & Communication,B,Semester 3
+STU2024367,Barkha Verma,Female,Electronics & Communication,B,Semester 3
+STU2024450,Ishaan Kumar,Male,Computer Science,B,Semester 3
+STU2024477,Rudra Bhatia,Male,Mechanical Engineering,A,Semester 3
+STU2024316,Sameer Choudhary,Male,Information Technology,B,Semester 3
+STU2024205,Rudra Shukla,Male,Mechanical Engineering,A,Semester 3
+STU2024226,Sameer Kumar,Male,Electronics & Communication,A,Semester 3
+STU2024303,Ira Gupta,Female,Civil Engineering,A,Semester 3
+STU2024400,Prachi Chopra,Female,Electronics & Communication,B,Semester 3
+STU2024449,Yash Reddy,Male,Mechanical Engineering,B,Semester 3
+STU2024102,Rishabh Pandey,Male,Electronics & Communication,A,Semester 3
+STU2024339,Mayank Bhatia,Male,Electronics & Communication,A,Semester 3
+STU2024036,Yash Trivedi,Female,Electronics & Communication,A,Semester 3
+STU2024081,Harsh Pandey,Male,Computer Science,A,Semester 3
+STU2024148,Priya Patel,Female,Electronics & Communication,B,Semester 3
+STU2024210,Ishaan Gupta,Male,Mechanical Engineering,B,Semester 3
+STU2024050,Anushka Iyer,Female,Computer Science,B,Semester 3
+STU2024014,Saloni Dubey,Female,Electronics & Communication,A,Semester 3
+STU2024455,Dev Chopra,Male,Information Technology,A,Semester 3
+STU2024037,Ayush Saxena,Male,Mechanical Engineering,B,Semester 3
+STU2024006,Neha Rathore,Female,Computer Science,A,Semester 3
+STU2024126,Krishna Shukla,Male,Mechanical Engineering,A,Semester 3
+STU2024269,Tanvi Nair,Female,Electronics & Communication,B,Semester 3
+STU2024344,Harsh Verma,Male,Mechanical Engineering,B,Semester 3
+STU2024012,Aditya Agarwal,Male,Information Technology,B,Semester 3
+STU2024381,Nikhil Shah,Male,Mechanical Engineering,A,Semester 3
+STU2024430,Prachi Patel,Female,Mechanical Engineering,B,Semester 3
+STU2024121,Pankaj Kulkarni,Male,Civil Engineering,A,Semester 3
+STU2024127,Bhavna Patel,Female,Information Technology,B,Semester 3
+STU2024094,Pari Agarwal,Female,Electronics & Communication,B,Semester 3
+STU2024040,Mohit Malhotra,Female,Electronics & Communication,A,Semester 3
+STU2024285,Kabir Reddy,Male,Mechanical Engineering,B,Semester 3
+STU2024092,Muskan Mehta,Female,Electronics & Communication,A,Semester 3
+STU2024470,Sai Reddy,Male,Computer Science,A,Semester 3
+STU2024371,Naveen Nair,Male,Computer Science,B,Semester 3
+STU2024401,Rahul Mehta,Male,Civil Engineering,B,Semester 3
+STU2024246,Krishna Reddy,Male,Mechanical Engineering,B,Semester 3
+STU2024448,Naveen Singh,Male,Electronics & Communication,A,Semester 3
+STU2024245,Kritika Malhotra,Female,Computer Science,A,Semester 3
+STU2024463,Muskan Pandey,Female,Computer Science,B,Semester 3
